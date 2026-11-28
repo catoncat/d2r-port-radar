@@ -1871,21 +1871,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-11-28T17:35:16Z",
+  "pushed_at": "2026-11-28T17:43:24Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-28T17:35:15Z",
+    "last_commit": "2026-11-28T17:42:59Z",
     "subjects": [
+     "host/fps: recognize Unity NVN vblank timing",
+     "games/010006E0230AC000: add Tales of Eternia Remastered 2.0.0 and 2.1.0 profile (#2985)",
      "games/01000B20117B8000: add Re:ZERO - The Prophecy of the Throne 1.0.0 profile (#1687)",
      "ci/lint-python: drop resolved patch_nso findings",
      "nvn/tests: pass the color attachment flag in t_pfv",
      "host/fs: validate directory paths before lookup",
      "games/0100005027A18000: add Graveyard Keeper 2 1.0.5 profile",
-     "games/010049901D704000: add Shin chan: Shiro and the Coal Town 1.0.2 profile (#624)",
-     "tools/prewarm: import inbox seed lists",
-     "games/0100A0902789A000: add SpongeBob SquarePants: Titans of the Tide 1.4.0 profile (#719)"
+     "games/010049901D704000: add Shin chan: Shiro and the Coal Town 1.0.2 profile (#624)"
     ]
    }
   ]
@@ -1951,21 +1951,21 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-11-28T07:45:12Z",
+  "pushed_at": "2026-11-28T19:59:42Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-28T07:45:11Z",
+    "last_commit": "2026-11-28T19:59:41Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（213 个项目）",
      "chore: 自动同步 Star 地图（212 个项目）",
      "chore: 自动同步 Star 地图（212 个项目）",
      "chore: 自动同步 Star 地图（212 个项目）",
      "chore: 自动同步 Star 地图（211 个项目）",
      "chore: 自动同步 Star 地图（211 个项目）",
      "chore: 自动同步 Star 地图（211 个项目）",
-     "chore: 自动同步 Star 地图（211 个项目）",
-     "chore: 自动同步 Star 地图（208 个项目）"
+     "chore: 自动同步 Star 地图（211 个项目）"
     ]
    }
   ]
@@ -1979,12 +1979,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-11-28T07:58:24Z",
+  "pushed_at": "2026-11-28T17:37:58Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-28T07:58:23Z",
+    "last_commit": "2026-11-28T17:37:57Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4183,21 +4183,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-11-27T23:15:10Z",
+  "pushed_at": "2026-11-28T18:27:35Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-27T21:05:41Z",
+    "last_commit": "2026-11-28T18:24:17Z",
     "subjects": [
+     "Merge PR #2412: feat(present): supersample a render larger than the screen, averaging every covered pixel in linear light",
+     "fix(input): the Switch stick fallback is scaled by the stick's reach, in every game (#2417)",
+     "fix(hdr): the window's layer follows the HDR setting, not each frame (#2419)",
+     "Merge PR #2414: fix(hdr): draw the canvas for the display's current headroom; macOS no longer maps it again",
+     "Merge PR #2424: Skip read-only same-pass depth snapshots",
+     "Skip read-only same-pass depth snapshots",
      "fix: Odyssey carries its own relr.py, Start game opens versions without options, the app icon is optional",
-     "feat(vr): OOT window parallax and the room around the screens; items come out by the game's draw",
-     "feat(vr): OOT VR rows 3, 4, 18, 31, 68, 86, 90, and the hands reach the items",
-     "fix(vr): OOT legs step, back items hidden, string rest from the game's pose",
-     "feat(vr): OOT VR rows from HookshotVR, 2026-11-27",
-     "chore: one Bananza pipeline that reached the inbox during the 2026-11-27 merge",
-     "chore: shader lists from the site inbox (2026-11-27)",
-     "Merge PR #2408: Pokopia: enable NVN_DIRTY_SPLIT so overlapping memory pools stay tracked"
+     "feat(vr): OOT window parallax and the room around the screens; items come out by the game's draw"
     ]
    }
   ]
@@ -9539,21 +9539,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-11-28T14:50:41Z",
+  "pushed_at": "2026-11-28T21:56:23Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-28T13:47:42Z",
+    "last_commit": "2026-11-28T21:56:12Z",
     "subjects": [
+     "chore(release): prepare v1.5.2 (#1698)",
+     "fix(progress): prevent duplicate stage IDs and trapping dictionary builds (#1697)",
+     "ci(pages): simplify compatibility portal to text-only index with noindex (#1696)",
+     "win, ci: inject and verify XlateSourceSha for dmsh_xlate (#1692)",
+     "Add bilingual searchable GitHub Pages games portal (#1693)",
      "docs: refresh v1.5.1 release notes and changelogs through #1685 (#1686)",
      "patches: cap BotW narrow portrait output width at 1280px (#1685)",
-     "ios: fold portrait-full into DM_SCREEN_ASPECT and render portrait at 1280px (#1681)",
-     "Merge pull request #1682 from LNPANDY/fix/host-tests-and-pipefail",
-     "ci, patches: enable pipefail in tests.yml and fix masked host and gfx test failures",
-     "Merge pull request #1638 from Haseenesss/fix/1514-cjk-font-weight",
-     "Merge pull request #1677 from LNPANDY/fix/1652-seed-provisional-and-prefill",
-     "Merge pull request #1671 from LNPANDY/fix/1626-nlk-makefile-space-quote"
+     "ios: fold portrait-full into DM_SCREEN_ASPECT and render portrait at 1280px (#1681)"
     ]
    }
   ]
@@ -10418,12 +10418,12 @@
   "branches": []
  },
  "Carter54git/Greates-Games-Decompilations-List": {
-  "pushed_at": "2026-11-26T20:30:29Z",
+  "pushed_at": "2026-11-28T16:24:20Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-26T20:30:27Z",
+    "last_commit": "2026-11-28T16:24:18Z",
     "subjects": [
      "Add files via upload",
      "Add files via upload",
@@ -11260,21 +11260,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-11-28T16:39:21Z",
+  "pushed_at": "2026-11-28T19:56:07Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-11-28T16:39:19Z",
+    "last_commit": "2026-11-28T19:31:12Z",
     "subjects": [
-     "Merge pull request #274 from jmars125/claude/merge-255",
-     "Merge #255 (hair sparkle fixes) with master, keeping both sides of the known[] list in cfg.c",
-     "Accept XCX_NAN_MINMAX as a known xcx.ini key so the ini line no longer logs an unknown key",
-     "Merge pull request #269 from jmars125/claude/merge-209",
-     "Merge pull request #268 from jmars125/claude/merge-240",
-     "Merge pull request #270 from jmars125/claude/merge-241",
-     "Merge remote-tracking branch 'pr/241' into claude/merge-241",
-     "Merge remote-tracking branch 'pr/209' into claude/merge-209"
+     "Merge pull request #285 from jmars125/claude/dev-warp",
+     "Add XCX_DEV_WARP, a dev-only warp applied once after each save load",
+     "Merge pull request #284 from jmars125/claude/merge-194",
+     "Merge pull request #283 from jmars125/claude/merge-261",
+     "Merge pull request #282 from jmars125/claude/merge-258",
+     "Merge pull request #281 from jmars125/claude/merge-257",
+     "Merge pull request #278 from jmars125/version-0.1.22",
+     "mods_library_check: stubs for the Mod priority section's calls from #193"
     ]
    }
   ]
@@ -11621,21 +11621,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-11-28T05:15:58Z",
+  "pushed_at": "2026-11-28T23:25:48Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-28T05:15:57Z",
+    "last_commit": "2026-11-28T19:29:28Z",
     "subjects": [
-     "Merge pull request #244 from AksharDP/t3/host-coherent-buffer-helper",
-     "Create CPU-written draw buffers through one host-coherent helper.",
-     "Merge pull request #243 from ShannoonRuaaa/codex/xc2-scratch-flush",
-     "Merge pull request #241 from ShannoonRuaaa/codex/xc2-zero-instance",
-     "Merge pull request #240 from ShannoonRuaaa/codex/xc2-controls-key-edits",
-     "Merge pull request #239 from ShannoonRuaaa/codex/xc2-build-game-name",
-     "Require coherent memory for CPU-initialized draw buffers",
-     "Skip indexed draws with no instances"
+     "Merge pull request #253 from ShannoonRuaaa/codex/xc2-variable-animation-loop",
+     "Merge main into the pulse loop fix, keeping the QTE grade-by-ring split",
+     "Merge pull request #234 from AksharDP/t3/split-qte-grade-reopen-48",
+     "Merge pull request #251 from ShannoonRuaaa/codex/xc2-game-sharpening",
+     "Merge pull request #249 from ShannoonRuaaa/codex/xc2-preserve-update-language",
+     "Merge remote-tracking branch 'origin/main' into HEAD",
+     "Merge pull request #250 from ShannoonRuaaa/codex/xc2-scene-aa-options",
+     "Merge PR 250 into the game sharpening option and keep both display settings"
     ]
    }
   ]
@@ -12005,7 +12005,7 @@
   "branches": []
  },
  "Desm0nt/diablo3-port": {
-  "pushed_at": "2026-11-26T19:32:16Z",
+  "pushed_at": "2026-11-28T21:18:56Z",
   "branches": [
    {
     "branch": "main",
@@ -12188,21 +12188,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-11-28T17:30:43Z",
+  "pushed_at": "2026-11-28T23:29:13Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-28T17:26:52Z",
+    "last_commit": "2026-11-28T23:28:31Z",
     "subjects": [
-     "Merge fix/qfvy-zip-cert into main（gate2合组）",
-     "Merge contrib/pr2332 into main（gate2合组）",
-     "Merge fix/snap-audren-query into main（gate2）",
-     "Merge fix/ky7x-argenc-gate into main（gate2）",
-     "fix(ios): 手机上导入证书选成 zip 时直说先解压，不再报「.p12 读不了：-26275」（D-QFVY）",
-     "Merge fix/dmjs-cpatch-longline into main（gate2）",
-     "fix(snap): 音频渲染器纯查询（取采样率 / 采样数 / 混音缓冲数 / 状态 / 渲染时限）不进即时存档请求日志",
-     "Merge contrib/pr2324-rb into main（gate2）"
+     "Merge fix/ap-route-end-shot into main（gate2）",
+     "Merge diag/va-watch-step-ms into main（gate2）",
+     "自动玩家：S2A_AP_SPEED=route 录完路线当场截 ap_route_end.png",
+     "Merge test/cold-start-main into main（gate2）",
+     "vawin：地址余量巡检每 30 秒打一行分步耗时（走映射 / GAL 地址账 / 资源行）与 vm_region 次数",
+     "docs(tests): 真机契约补 S2A_COLD_START=2 / S2A_COLD_KEEP_CLOUD 两条（首装级冷启动进 main）",
+     "test(ios): 首装级冷启动可保留云端种子（S2A_COLD_KEEP_CLOUD=1，模拟清单满的第一次打开）",
+     "test(ios): 首装级冷启动 S2A_COLD_START=2——点开始后、取云端种子前清这一款的 wire/ 与容器 Metal 缓存"
     ]
    }
   ]
@@ -13147,21 +13147,21 @@
   ]
  },
  "Desm0nt/divinity-original-sin-2-port": {
-  "pushed_at": "2026-11-24T20:07:00Z",
+  "pushed_at": "2026-11-28T20:33:38Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-24T20:05:46Z",
+    "last_commit": "2026-11-28T20:33:14Z",
     "subjects": [
-     "Divinity Original Sin 2 Mobile 0.3.5",
-     "Save previews are no longer black",
-     "Divinity Original Sin 2 Mobile 0.3.4",
-     "Console menus: the selected slot is no longer a white square",
-     "Touch mode: health and armour bars in the console HUD's art",
-     "Divinity Original Sin 2 Mobile 0.3.3",
-     "Touch mode: opening a settings page no longer crashes the game (#12)",
-     "Divinity Original Sin 2 Mobile 0.3.2"
+     "Divinity Original Sin 2 Mobile 0.3.6",
+     "The game updates TouchUI.pak itself, no setup needed",
+     "Frame counter with a heat dot",
+     "Frame rate limit 45 (#16)",
+     "Touch mode: items can be taken from containers (#17)",
+     "Saves: no more 'insufficient storage' (#18)",
+     "Speed-ups adapted from peanuts-native; the port is GPL-3.0-or-later",
+     "Divinity Original Sin 2 Mobile 0.3.5"
     ]
    }
   ]
@@ -13640,5 +13640,25 @@
  "nuchthemeron/d2r-mobile": {
   "pushed_at": "2026-11-28T15:03:17Z",
   "branches": []
+ },
+ "Itsneslab/Eastward-Custom-Android": {
+  "pushed_at": "2026-11-21T05:46:33Z",
+  "branches": [
+   {
+    "branch": "main",
+    "mirror": false,
+    "last_commit": "2026-11-21T05:45:33Z",
+    "subjects": [
+     "v1.2.0: fast post-FX SPIR-V optimizer, dynamic swapchain fix for Mali/G99, Adreno <1.2 UBWC/FP16 guard, live 16:9/Wide Full, smart GPU UI & mod/update overhaul",
+     "v1.1.9-exp: mailbox/relaxed swapchain present, looper wake, HD-only scaling, recorder-off & mod overlay",
+     "v1.1.8: fix Uniform/Input FP16 glitch and simplify settings to user-facing display/pixel quality",
+     "v1.1.7: crisp 100% native pixel art + -O3 LTO, tight Vulkan deps, and broader FP16 fragment ALU",
+     "v1.1.6: GPU internal render scale (DM_VK_FB_SCALE) & lock-free present synchronization",
+     "v1.1.5: -O2 native build, Adreno KGSL GPU floor, FP16 shader fast math, TBDR batching & threaded recorder",
+     "v1.1.4: fix silent Force Close on ARMv8.0-A CPUs (SD680/685) & 16KB page safety",
+     "v1.1.3: cross-chipset GPU/CPU defaults, JNI startup order fix, upgrade-safe controller recovery"
+    ]
+   }
+  ]
  }
 }
