@@ -1871,21 +1871,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-11-28T07:56:34Z",
+  "pushed_at": "2026-11-28T17:35:16Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-28T07:56:25Z",
+    "last_commit": "2026-11-28T17:35:15Z",
     "subjects": [
-     "gfx/chain: ignore non-element device references in constant_reads",
-     "packing/shader_split: inflate Team Ninja's sized chunked zlib .ZL_ files (#3437)",
-     "nvn/shaders: reset depth state on device init and key cache by depth",
+     "games/01000B20117B8000: add Re:ZERO - The Prophecy of the Throne 1.0.0 profile (#1687)",
+     "ci/lint-python: drop resolved patch_nso findings",
+     "nvn/tests: pass the color attachment flag in t_pfv",
+     "host/fs: validate directory paths before lookup",
+     "games/0100005027A18000: add Graveyard Keeper 2 1.0.5 profile",
+     "games/010049901D704000: add Shin chan: Shiro and the Coal Town 1.0.2 profile (#624)",
      "tools/prewarm: import inbox seed lists",
-     "nvn/replay: cache per-draw state, pipelines, streams, and arg patches",
-     "gfx/nvn: back large sparse 3D textures with 16 KB placement sparse tiles (#3456)",
-     "nvn/alias: flush open pass before choosing uncompressed alias sync source",
-     "rewriter/jump_solver: summarize bounded non-escaping callees for stack slots"
+     "games/0100A0902789A000: add SpongeBob SquarePants: Titans of the Tide 1.4.0 profile (#719)"
     ]
    }
   ]
@@ -1979,12 +1979,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-11-27T23:31:16Z",
+  "pushed_at": "2026-11-28T07:58:24Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-27T23:31:15Z",
+    "last_commit": "2026-11-28T07:58:23Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -9539,21 +9539,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-11-28T07:34:20Z",
+  "pushed_at": "2026-11-28T14:50:41Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-28T05:46:54Z",
+    "last_commit": "2026-11-28T13:47:42Z",
     "subjects": [
+     "docs: refresh v1.5.1 release notes and changelogs through #1685 (#1686)",
+     "patches: cap BotW narrow portrait output width at 1280px (#1685)",
+     "ios: fold portrait-full into DM_SCREEN_ASPECT and render portrait at 1280px (#1681)",
      "Merge pull request #1682 from LNPANDY/fix/host-tests-and-pipefail",
      "ci, patches: enable pipefail in tests.yml and fix masked host and gfx test failures",
      "Merge pull request #1638 from Haseenesss/fix/1514-cjk-font-weight",
      "Merge pull request #1677 from LNPANDY/fix/1652-seed-provisional-and-prefill",
-     "Merge pull request #1671 from LNPANDY/fix/1626-nlk-makefile-space-quote",
-     "fix(mac): quote No Lag Kart PGO profile path in Makefile",
-     "fix(mng): heal broken Ocarina of Time app-icon.json URL (#1644) (#1672)",
-     "fix(ios): support separate romfs.img for Kid with Sword builds (#1675)"
+     "Merge pull request #1671 from LNPANDY/fix/1626-nlk-makefile-space-quote"
     ]
    }
   ]
@@ -11260,21 +11260,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-11-25T05:20:33Z",
+  "pushed_at": "2026-11-28T16:39:21Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-11-24T13:55:19Z",
+    "last_commit": "2026-11-28T16:39:19Z",
     "subjects": [
-     "Merge pull request #246 from WarpedEdge/docs/audune-prompts-credit",
-     "Update Audune Prompts attribution to CC BY 4.0",
-     "Merge pull request #160 from s-ilent/task/aniso-filtering",
-     "Shorten Russian anisotropy description.",
-     "Merge pull request #218 from jmars125/claude/merge-187",
-     "Merge pull request #217 from jmars125/claude/merge-188",
-     "Merge remote-tracking branch 'origin/master' into HEAD",
-     "Merge remote-tracking branch 'origin/master' into HEAD"
+     "Merge pull request #274 from jmars125/claude/merge-255",
+     "Merge #255 (hair sparkle fixes) with master, keeping both sides of the known[] list in cfg.c",
+     "Accept XCX_NAN_MINMAX as a known xcx.ini key so the ini line no longer logs an unknown key",
+     "Merge pull request #269 from jmars125/claude/merge-209",
+     "Merge pull request #268 from jmars125/claude/merge-240",
+     "Merge pull request #270 from jmars125/claude/merge-241",
+     "Merge remote-tracking branch 'pr/241' into claude/merge-241",
+     "Merge remote-tracking branch 'pr/209' into claude/merge-209"
     ]
    }
   ]
@@ -11756,21 +11756,21 @@
   ]
  },
  "AurelioB/totk-android": {
-  "pushed_at": "2026-11-28T04:36:57Z",
+  "pushed_at": "2026-11-28T13:27:29Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-28T01:08:20Z",
+    "last_commit": "2026-11-28T13:09:33Z",
     "subjects": [
-     "fix(bench): reconcile treatment admission across whole restart pools",
-     "fix(bench): support explicit switch treatments and pooled restart pairs",
-     "fix(map-warn): attribute cache rejection and soften startup wording",
-     "fix: select fast cadence for exhausted map warning guards",
-     "fix: add hysteresis to the map warning headroom guard",
-     "feat: adapt map warning scans to mapping pressure",
-     "fix: reuse fresh lag samples for map warnings",
-     "fix: normalize warning-only sampler scheduling"
+     "fix(saves): unify partial markers and retained manifest budgets",
+     "fix(saves): scope reserved metadata to save-set roots",
+     "fix(saves): exclude reserved metadata from save content",
+     "test(vulkan): restore unchanged GPU-write marker parity",
+     "fix(controls): extend rumble signal gain to 400% (#34)",
+     "fix(vulkan): detach released pool storage from image lookup",
+     "fix(saves): unify path admission and manifest bounds",
+     "fix(saves): bound manifest parser allocation"
     ]
    }
   ]
@@ -12188,21 +12188,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-11-28T07:27:26Z",
+  "pushed_at": "2026-11-28T17:30:43Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-28T07:24:19Z",
+    "last_commit": "2026-11-28T17:26:52Z",
     "subjects": [
-     "Merge fix/ns2-joycon-link into main（gate2）",
-     "Mac 手柄：连接程序日志落盘进诊断包；Joy-Con 2 在唤醒别的主机时不连、提示长按 SYNC（#2318）",
-     "Merge fix/hardcoded-path-lint into main（gate2）",
-     "Merge contrib/pr2306 into main（gate2）",
-     "门禁加写死机器路径检查：代码里不许把出包机路径当缺省值写死",
-     "Merge fix/win-runtime-zstd-path into main（gate2）",
-     "Windows 随包运行时：zstd 目录不再写死出包机盘符",
-     "Merge fix/snap-hid-vibration-query into main（gate2）"
+     "Merge fix/qfvy-zip-cert into main（gate2合组）",
+     "Merge contrib/pr2332 into main（gate2合组）",
+     "Merge fix/snap-audren-query into main（gate2）",
+     "Merge fix/ky7x-argenc-gate into main（gate2）",
+     "fix(ios): 手机上导入证书选成 zip 时直说先解压，不再报「.p12 读不了：-26275」（D-QFVY）",
+     "Merge fix/dmjs-cpatch-longline into main（gate2）",
+     "fix(snap): 音频渲染器纯查询（取采样率 / 采样数 / 混音缓冲数 / 状态 / 渲染时限）不进即时存档请求日志",
+     "Merge contrib/pr2324-rb into main（gate2）"
     ]
    }
   ]
@@ -13375,30 +13375,30 @@
   "branches": []
  },
  "kakario777-netizen/d2r-mobile": {
-  "pushed_at": "2026-11-28T06:21:36Z",
+  "pushed_at": "2026-11-28T15:55:25Z",
   "branches": [
    {
     "branch": "yupgoolg",
-    "ahead": 10,
+    "ahead": 18,
     "behind": 59,
-    "files": 12,
-    "real_files": 11,
+    "files": 22,
+    "real_files": 21,
     "dirs": [
      "dm/android",
      "dm/host",
      "yg/private.tgz.enc",
      "yg/tools"
     ],
-    "last_commit": "2026-11-28T06:16:34Z",
+    "last_commit": "2026-11-28T15:55:23Z",
     "subjects": [
-     "엽굵 세이브 내보내기/가져오기 (Download/S2X/D2R Mobile/yg/)",
-     "시작 선택: 오리지널 / 엽굵 모드 / 드랍율 엽굵 모드 + 저화질 체크",
-     "캐릭터 화면에 앱 버전·엽굵 데이터 버전 표시",
-     "드랍모드 도구: 수치 표 txt→bin 변환(드랍 테이블·아이템 등급 비율) [skip ci]",
-     "시작 선택에 저화질(720p, 3D 하한 0.5) 모드 추가",
-     "2단계-1: 엽굵 모드에서 엽굵 루트 필터(DmYg) 사용",
-     "캐릭터 선택 화면 왼쪽 위에 디아2 스타일 '업데이트' 버튼 (최신 릴리스 페이지 열기)",
-     "1단계: 앱 이름 '디아2 엽굵', 시작 시 일반/엽굵 모드 선택, 엽굵 전용 세이브와 덮어쓰기 묶음"
+     "yg: 속성 없는 룬워드(룬 역순 빼기) 제외 [skip ci]",
+     "yg: 깨진 엽굵 세이브 정리, 같은 save-import 반복 안내 없앰, 테스트 꾸러미",
+     "yg: 새 세트·마법 접사 변환 [skip ci]",
+     "yg: 숫자 칸 자동 덮어쓰기 도구(몬스터·지역·아이템 기본값) [skip ci]",
+     "yg: 유니크·세트·보스 드랍 변환기 [skip ci]",
+     "yg: 룬워드·큐브 조합 변환기 [skip ci]",
+     "yg: HUD 경험치 바를 엽굵 300레벨 표로 계산",
+     "세이브 내보내기: 폴더 이름 바꾸기가 막히면 복사로 대신"
     ]
    }
   ]
@@ -13537,21 +13537,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-11-27T12:46:34Z",
+  "pushed_at": "2026-11-28T12:11:50Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-27T12:46:33Z",
+    "last_commit": "2026-11-28T12:11:49Z",
     "subjects": [
+     "chore: daily refresh 2026-11-28",
      "chore: daily refresh 2026-11-27",
      "chore: daily refresh 2026-11-26",
      "chore: daily refresh 2026-11-25",
      "chore: daily refresh 2026-11-24",
      "chore: daily refresh 2026-11-23",
      "chore: daily refresh 2026-11-22",
-     "chore: daily refresh 2026-11-21",
-     "chore: daily refresh 2026-11-20"
+     "chore: daily refresh 2026-11-21"
     ]
    }
   ]
@@ -13635,6 +13635,10 @@
  },
  "0xBEEBAD/d2r-mobile": {
   "pushed_at": "2026-11-26T18:12:17Z",
+  "branches": []
+ },
+ "nuchthemeron/d2r-mobile": {
+  "pushed_at": "2026-11-28T15:03:17Z",
   "branches": []
  }
 }
