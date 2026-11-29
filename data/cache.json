@@ -1438,7 +1438,7 @@
   "branches": []
  },
  "zjwww/d2r-mobile": {
-  "pushed_at": "2026-11-01T12:26:38Z",
+  "pushed_at": "2026-11-29T15:14:19Z",
   "branches": []
  },
  "zzren2020/d2r-mobile": {
@@ -1871,21 +1871,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-11-29T06:50:42Z",
+  "pushed_at": "2026-11-29T17:56:06Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-29T06:49:11Z",
+    "last_commit": "2026-11-29T17:56:03Z",
     "subjects": [
-     "gfx/vk: use single-aspect depth/stencil pitch in buffer-to-image copies",
-     "tools/pack_dump: preserve edition program IDs and resolve NACP add-on base",
      "tools/prewarm: import inbox seed lists",
-     "gfx/gl: eliminate overlapping translation jobs for untyped and typed sources",
-     "game: Battlefront Classic Collection 60 fps verification",
-     "host/fs: release save mount names on unmount",
-     "game: Battlefront Classic Collection 1.0.4 profile",
-     "vulkan/upload: advertise a tight buffer copy pitch hint"
+     "host/thread: store thread handle at ThreadLocalRegion+0x110",
+     "tools/prewarm: import inbox seed lists",
+     "nvn/pso: suppress prebuild timer flushes, capture C/M directly, and bound tool waits (PR #3491)",
+     "host/switch2: request low-latency BLE interval and adapt clock/rest rate (PR #2422)",
+     "packing/jit: play a profile route during boot captures",
+     "vulkan/blit: handle nearest scaled depth-only image blits",
+     "game: port Sega Mega Drive Classics 1.0.2"
     ]
    }
   ]
@@ -1979,12 +1979,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-11-28T23:44:22Z",
+  "pushed_at": "2026-11-29T07:38:37Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-28T23:44:21Z",
+    "last_commit": "2026-11-29T07:38:36Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -2281,7 +2281,7 @@
   ]
  },
  "XiongDax1a/d2r-mobile": {
-  "pushed_at": "2026-11-20T05:57:11Z",
+  "pushed_at": "2026-11-29T13:25:23Z",
   "branches": []
  },
  "pinemilk/d2r-mobile": {
@@ -4183,21 +4183,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-11-28T18:27:35Z",
+  "pushed_at": "2026-11-29T11:48:16Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-28T18:24:17Z",
+    "last_commit": "2026-11-29T11:22:58Z",
     "subjects": [
+     "chore: Donkey Kong Bananza rows from the website inbox (3,136 / 15,365 -> 3,137 / 15,475)",
+     "chore: inbox rows that came in during the 2026-11-28 merge",
+     "chore: shaders and pipelines from the website inbox (2026-11-28)",
      "Merge PR #2412: feat(present): supersample a render larger than the screen, averaging every covered pixel in linear light",
      "fix(input): the Switch stick fallback is scaled by the stick's reach, in every game (#2417)",
      "fix(hdr): the window's layer follows the HDR setting, not each frame (#2419)",
      "Merge PR #2414: fix(hdr): draw the canvas for the display's current headroom; macOS no longer maps it again",
-     "Merge PR #2424: Skip read-only same-pass depth snapshots",
-     "Skip read-only same-pass depth snapshots",
-     "fix: Odyssey carries its own relr.py, Start game opens versions without options, the app icon is optional",
-     "feat(vr): OOT window parallax and the room around the screens; items come out by the game's draw"
+     "Merge PR #2424: Skip read-only same-pass depth snapshots"
     ]
    }
   ]
@@ -9539,21 +9539,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-11-29T00:58:08Z",
+  "pushed_at": "2026-11-29T15:09:56Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-28T21:56:12Z",
+    "last_commit": "2026-11-29T15:09:53Z",
     "subjects": [
+     "fix(build-seed): prioritize regional derived profiles and guard unkeyed shader packages (#1705)",
+     "engine: bump upstream pin to 2c3702e913c5 (#1706)",
+     "fix(win): accept exact c1_full.tsv header without trailing suffix (#1704)",
      "chore(release): prepare v1.5.2 (#1698)",
      "fix(progress): prevent duplicate stage IDs and trapping dictionary builds (#1697)",
      "ci(pages): simplify compatibility portal to text-only index with noindex (#1696)",
      "win, ci: inject and verify XlateSourceSha for dmsh_xlate (#1692)",
-     "Add bilingual searchable GitHub Pages games portal (#1693)",
-     "docs: refresh v1.5.1 release notes and changelogs through #1685 (#1686)",
-     "patches: cap BotW narrow portrait output width at 1280px (#1685)",
-     "ios: fold portrait-full into DM_SCREEN_ASPECT and render portrait at 1280px (#1681)"
+     "Add bilingual searchable GitHub Pages games portal (#1693)"
     ]
    }
   ]
@@ -10509,21 +10509,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-11-29T04:02:02Z",
+  "pushed_at": "2026-11-29T14:54:37Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-27T18:10:57Z",
+    "last_commit": "2026-11-29T12:01:27Z",
     "subjects": [
+     "0.5.4-beta: versionCode 57, README release lines (game code rebuilt once)",
+     "Merge pull request #614 from mamcjr/claude/fervent-mendel-a89db9",
+     "vk_driver_is_mali: ARM's vendor id too - Huawei's Maleoon reports ARM's driver id (#240 #301)",
+     "game code: stale actors at nine sites, Native mode too, by SavageWind's heap check (#611 #415 #401)",
+     "Code mods: a mod's own modules (exefs/subsdkN) only when the player turns them on (#602, #560)",
+     "ADPF: a hint session the system won't create isn't asked for every frame (#544)",
      "0.5.3-beta: versionCode 56, README release lines",
-     "Driver compatibility > 16-bit depth: D16, D32 or D24 (#516, #240)",
-     "0.5.2-beta: versionCode 55, README release lines (game code rebuilt once)",
-     "Mod import: a folder with exefs/ too (code mods)",
-     "codemods: the files listed once per change, a line when no main is there",
-     "Code mods: a mod's exefs IPS patches and extra modules (#390)",
-     "game code: the stale-actor check also takes the link's + 0x88 (#401)",
-     "0.5.1-beta: versionCode 54, README release lines (game code rebuilt once)"
+     "Driver compatibility > 16-bit depth: D16, D32 or D24 (#516, #240)"
     ]
    }
   ]
@@ -10725,7 +10725,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-11-27T18:41:08Z",
+  "pushed_at": "2026-11-29T17:18:08Z",
   "branches": [
    {
     "branch": "main",
@@ -11260,7 +11260,7 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-11-29T06:43:16Z",
+  "pushed_at": "2026-11-29T08:45:46Z",
   "branches": [
    {
     "branch": "master",
@@ -11756,21 +11756,21 @@
   ]
  },
  "AurelioB/totk-android": {
-  "pushed_at": "2026-11-29T03:42:54Z",
+  "pushed_at": "2026-11-29T11:16:50Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-29T00:42:26Z",
+    "last_commit": "2026-11-29T11:15:39Z",
     "subjects": [
+     "docs: add Samsung controller slowdown tip",
+     "chore(release): 1.1.0",
      "fix(android): expire restored focus intent with its display",
      "fix(android): bound restored focus returns to canceled callbacks",
      "fix(android): requeue ordinary focus return after presentation replacement",
      "fix(android): preserve cover recovery across panel window replacement",
      "debug(android): trace second-screen wake focus ordering",
-     "fix(android): own live display observers and log sleep decisions (#9)",
-     "fix(android): track display moves and spare external output (#9)",
-     "fix(android): pause when the game display sleeps (#9)"
+     "fix(android): own live display observers and log sleep decisions (#9)"
     ]
    }
   ]
@@ -12188,21 +12188,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-11-29T07:35:08Z",
+  "pushed_at": "2026-11-29T17:55:06Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-29T07:11:35Z",
+    "last_commit": "2026-11-29T17:40:31Z",
     "subjects": [
-     "Merge feat/patchlib-nxnative into main（gate2）",
-     "feat(patches): 社区补丁库收 nxnative 逐款档案的 CUTS（按构建号生成 pchtxt）；0100ACD0163D0000 任务环屏障修补表",
-     "Merge perf/launcher-hook-parallel into main（gate2）",
-     "Merge contrib/pr2348b into main（gate2）",
-     "perf(launcher hook): 前端包与主包的编译和用例同时跑，关键路径从两者之和变成两者取长",
-     "Merge fix/present-settings-link-gpu-busy into main（gate2）",
-     "上屏设置链接清单补 nvn_gpu_busy.h（#2348 新加的头被链进来的静态库成员读到，清单过期致 present_settings_test / present_settings_env_test 红）",
-     "Merge fix/mesh-pblend-state into main（gate2）"
+     "Merge contrib/pr2371-focus into main（gate2合组）",
+     "Merge contrib/pr2352 into main（gate2合组）",
+     "Merge android/three-lines into main（gate2合组）",
+     "Merge fix/pb-spec-off-submit into main（gate2）",
+     "Merge contrib/pr2368 into main（gate2）",
+     "fix(nvn): 可编程混合的片元特化不在提交线程上同步做（只查缓存，特化随管线在后台建）",
+     "fix(mac): recover focus and cancel controller panel assignment after blur",
+     "Merge contrib/pr2369 into main（gate2）"
     ]
    }
   ]
@@ -12785,7 +12785,7 @@
   "branches": []
  },
  "langslove/d2r-mobile": {
-  "pushed_at": "2026-11-25T08:32:09Z",
+  "pushed_at": "2026-11-29T12:03:48Z",
   "branches": [
    {
     "branch": "feature/android-fullscreen-v2.3.3",
@@ -12900,6 +12900,30 @@
      "Restore Android rumble for the verified type-zero selector",
      "Preserve verified 2.3.3 release source snapshot",
      "feat: integrate native D2 rumble and streamline vibration support"
+    ]
+   },
+   {
+    "branch": "release/v2.3.5-custom-plus",
+    "ahead": 34,
+    "behind": 0,
+    "files": 51,
+    "real_files": 49,
+    "dirs": [
+     "dm/android",
+     "dm/host",
+     "dm/ios",
+     "dm/tools"
+    ],
+    "last_commit": "2026-11-29T11:31:48Z",
+    "subjects": [
+     "Merge branch 'feature/charm-inventory' into release/v2.3.5-custom-plus",
+     "Support native cursor swaps in the charm inventory",
+     "Apply native inventory sort coordinates to charm grid",
+     "Prepare D2R Mobile v2.3.5 Custom Plus release",
+     "Replay verified native rumble after successful charm drops",
+     "Switch to the charm page on cube charm hover",
+     "Emit native drop feedback for successful page 5 drops",
+     "Drop page 5 charms with the native ground placement path"
     ]
    }
   ]
@@ -13207,21 +13231,21 @@
   ]
  },
  "CyriacFR/Kalamar": {
-  "pushed_at": "2026-11-17T22:15:34Z",
+  "pushed_at": "2026-11-29T17:54:12Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-17T20:46:21Z",
+    "last_commit": "2026-11-29T17:45:38Z",
     "subjects": [
-     "Bundle the engine of pull requests 18 and 19, and set version 0.3.10",
-     "Merge pull request #18: faster start of auto-matched games",
-     "Merge pull request #19: hold the captured cursor at the window's center so it never wakes the taskbar",
-     "Give releases the opt-in Discord presence, see a round start on the stage of the round before, and set version 0.3.9",
-     "Hold the captured cursor at the window's center so it never wakes the taskbar",
-     "Press the team screen's Downs 12 frames apart instead of 30",
-     "Gate the lobby's presses on the game's own menu and dialog states",
-     "Open the match menu before confirming at a guest's later pre-match screens"
+     "Offer Chinese and Korean without the console's fonts, correct the Linux guide and bundle the engine (#21)",
+     "Merge pull request #28: document manual Linux builds and current support limits",
+     "Merge pull request #26: repair stale texture-memory probe fixtures",
+     "Merge pull request #25: handle failed and changing Vulkan device enumeration",
+     "Document the manual Linux build path and support limits (#8, #12)",
+     "Align texture memory probe fixtures with runtime invariants",
+     "Handle failed and changing Vulkan device enumeration (#22)",
+     "Bundle the engine of pull requests 18 and 19, and set version 0.3.10"
     ]
    }
   ]
@@ -13375,30 +13399,30 @@
   "branches": []
  },
  "kakario777-netizen/d2r-mobile": {
-  "pushed_at": "2026-11-29T05:17:59Z",
+  "pushed_at": "2026-11-29T16:33:17Z",
   "branches": [
    {
     "branch": "yupgoolg",
-    "ahead": 21,
+    "ahead": 22,
     "behind": 59,
-    "files": 23,
-    "real_files": 22,
+    "files": 24,
+    "real_files": 23,
     "dirs": [
      "dm/android",
      "dm/host",
      "yg/private.tgz.enc",
      "yg/tools"
     ],
-    "last_commit": "2026-11-29T05:14:09Z",
+    "last_commit": "2026-11-29T16:28:07Z",
     "subjects": [
+     "yg: 엽굵 전용 룬은 주머니·창고 룬 페이지로 안 옮김",
      "yg: 테스트 꾸러미 목록을 testkit 파일 첫 줄로 바꿀 수 있게",
      "yg: 엽굵 전용 룬 87종 추가 변환기 [skip ci]",
      "yg: 테스트 꾸러미를 소켓 장비 4개 + 필요한 룬만으로 줄임",
      "yg: 속성 없는 룬워드(룬 역순 빼기) 제외 [skip ci]",
      "yg: 깨진 엽굵 세이브 정리, 같은 save-import 반복 안내 없앰, 테스트 꾸러미",
      "yg: 새 세트·마법 접사 변환 [skip ci]",
-     "yg: 숫자 칸 자동 덮어쓰기 도구(몬스터·지역·아이템 기본값) [skip ci]",
-     "yg: 유니크·세트·보스 드랍 변환기 [skip ci]"
+     "yg: 숫자 칸 자동 덮어쓰기 도구(몬스터·지역·아이템 기본값) [skip ci]"
     ]
    }
   ]
@@ -13537,21 +13561,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-11-28T12:11:50Z",
+  "pushed_at": "2026-11-29T12:25:39Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-28T12:11:49Z",
+    "last_commit": "2026-11-29T12:25:38Z",
     "subjects": [
+     "chore: daily refresh 2026-11-29",
      "chore: daily refresh 2026-11-28",
      "chore: daily refresh 2026-11-27",
      "chore: daily refresh 2026-11-26",
      "chore: daily refresh 2026-11-25",
      "chore: daily refresh 2026-11-24",
      "chore: daily refresh 2026-11-23",
-     "chore: daily refresh 2026-11-22",
-     "chore: daily refresh 2026-11-21"
+     "chore: daily refresh 2026-11-22"
     ]
    }
   ]
