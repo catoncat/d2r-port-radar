@@ -1771,21 +1771,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-11-28T07:23:10Z",
+  "pushed_at": "2026-11-29T06:56:00Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-28T07:23:09Z",
+    "last_commit": "2026-11-29T06:55:59Z",
     "subjects": [
+     "radar 2026-11-29",
      "radar 2026-11-28",
      "radar 2026-11-27",
      "radar 2026-11-26",
      "radar 2026-11-25",
      "radar 2026-11-24",
      "radar 2026-11-23",
-     "radar 2026-11-22",
-     "radar 2026-11-21"
+     "radar 2026-11-22"
     ]
    }
   ]
@@ -1871,21 +1871,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-11-28T17:43:24Z",
+  "pushed_at": "2026-11-29T06:50:42Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-28T17:42:59Z",
+    "last_commit": "2026-11-29T06:49:11Z",
     "subjects": [
-     "host/fps: recognize Unity NVN vblank timing",
-     "games/010006E0230AC000: add Tales of Eternia Remastered 2.0.0 and 2.1.0 profile (#2985)",
-     "games/01000B20117B8000: add Re:ZERO - The Prophecy of the Throne 1.0.0 profile (#1687)",
-     "ci/lint-python: drop resolved patch_nso findings",
-     "nvn/tests: pass the color attachment flag in t_pfv",
-     "host/fs: validate directory paths before lookup",
-     "games/0100005027A18000: add Graveyard Keeper 2 1.0.5 profile",
-     "games/010049901D704000: add Shin chan: Shiro and the Coal Town 1.0.2 profile (#624)"
+     "gfx/vk: use single-aspect depth/stencil pitch in buffer-to-image copies",
+     "tools/pack_dump: preserve edition program IDs and resolve NACP add-on base",
+     "tools/prewarm: import inbox seed lists",
+     "gfx/gl: eliminate overlapping translation jobs for untyped and typed sources",
+     "game: Battlefront Classic Collection 60 fps verification",
+     "host/fs: release save mount names on unmount",
+     "game: Battlefront Classic Collection 1.0.4 profile",
+     "vulkan/upload: advertise a tight buffer copy pitch hint"
     ]
    }
   ]
@@ -1951,18 +1951,18 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-11-28T19:59:42Z",
+  "pushed_at": "2026-11-29T07:24:26Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-28T19:59:41Z",
+    "last_commit": "2026-11-29T07:24:24Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（215 个项目）",
      "chore: 自动同步 Star 地图（213 个项目）",
      "chore: 自动同步 Star 地图（212 个项目）",
      "chore: 自动同步 Star 地图（212 个项目）",
      "chore: 自动同步 Star 地图（212 个项目）",
-     "chore: 自动同步 Star 地图（211 个项目）",
      "chore: 自动同步 Star 地图（211 个项目）",
      "chore: 自动同步 Star 地图（211 个项目）",
      "chore: 自动同步 Star 地图（211 个项目）"
@@ -1979,12 +1979,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-11-28T17:37:58Z",
+  "pushed_at": "2026-11-28T23:44:22Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-28T17:37:57Z",
+    "last_commit": "2026-11-28T23:44:21Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -9539,7 +9539,7 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-11-28T21:56:23Z",
+  "pushed_at": "2026-11-29T00:58:08Z",
   "branches": [
    {
     "branch": "main",
@@ -10509,7 +10509,7 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-11-27T18:13:42Z",
+  "pushed_at": "2026-11-29T04:02:02Z",
   "branches": [
    {
     "branch": "main",
@@ -11260,21 +11260,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-11-28T19:56:07Z",
+  "pushed_at": "2026-11-29T06:43:16Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-11-28T19:31:12Z",
+    "last_commit": "2026-11-29T06:43:12Z",
     "subjects": [
+     "Merge pull request #287 from jmars125/claude/anim-262-265",
+     "Event actors' animations get the event step, not 1.0 per update",
      "Merge pull request #285 from jmars125/claude/dev-warp",
      "Add XCX_DEV_WARP, a dev-only warp applied once after each save load",
      "Merge pull request #284 from jmars125/claude/merge-194",
      "Merge pull request #283 from jmars125/claude/merge-261",
      "Merge pull request #282 from jmars125/claude/merge-258",
-     "Merge pull request #281 from jmars125/claude/merge-257",
-     "Merge pull request #278 from jmars125/version-0.1.22",
-     "mods_library_check: stubs for the Mod priority section's calls from #193"
+     "Merge pull request #281 from jmars125/claude/merge-257"
     ]
    }
   ]
@@ -11621,7 +11621,7 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-11-28T23:25:48Z",
+  "pushed_at": "2026-11-29T01:35:23Z",
   "branches": [
    {
     "branch": "main",
@@ -11756,21 +11756,21 @@
   ]
  },
  "AurelioB/totk-android": {
-  "pushed_at": "2026-11-28T13:27:29Z",
+  "pushed_at": "2026-11-29T03:42:54Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-28T13:09:33Z",
+    "last_commit": "2026-11-29T00:42:26Z",
     "subjects": [
-     "fix(saves): unify partial markers and retained manifest budgets",
-     "fix(saves): scope reserved metadata to save-set roots",
-     "fix(saves): exclude reserved metadata from save content",
-     "test(vulkan): restore unchanged GPU-write marker parity",
-     "fix(controls): extend rumble signal gain to 400% (#34)",
-     "fix(vulkan): detach released pool storage from image lookup",
-     "fix(saves): unify path admission and manifest bounds",
-     "fix(saves): bound manifest parser allocation"
+     "fix(android): expire restored focus intent with its display",
+     "fix(android): bound restored focus returns to canceled callbacks",
+     "fix(android): requeue ordinary focus return after presentation replacement",
+     "fix(android): preserve cover recovery across panel window replacement",
+     "debug(android): trace second-screen wake focus ordering",
+     "fix(android): own live display observers and log sleep decisions (#9)",
+     "fix(android): track display moves and spare external output (#9)",
+     "fix(android): pause when the game display sleeps (#9)"
     ]
    }
   ]
@@ -12188,21 +12188,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-11-28T23:29:13Z",
+  "pushed_at": "2026-11-29T07:35:08Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-28T23:28:31Z",
+    "last_commit": "2026-11-29T07:11:35Z",
     "subjects": [
-     "Merge fix/ap-route-end-shot into main（gate2）",
-     "Merge diag/va-watch-step-ms into main（gate2）",
-     "自动玩家：S2A_AP_SPEED=route 录完路线当场截 ap_route_end.png",
-     "Merge test/cold-start-main into main（gate2）",
-     "vawin：地址余量巡检每 30 秒打一行分步耗时（走映射 / GAL 地址账 / 资源行）与 vm_region 次数",
-     "docs(tests): 真机契约补 S2A_COLD_START=2 / S2A_COLD_KEEP_CLOUD 两条（首装级冷启动进 main）",
-     "test(ios): 首装级冷启动可保留云端种子（S2A_COLD_KEEP_CLOUD=1，模拟清单满的第一次打开）",
-     "test(ios): 首装级冷启动 S2A_COLD_START=2——点开始后、取云端种子前清这一款的 wire/ 与容器 Metal 缓存"
+     "Merge feat/patchlib-nxnative into main（gate2）",
+     "feat(patches): 社区补丁库收 nxnative 逐款档案的 CUTS（按构建号生成 pchtxt）；0100ACD0163D0000 任务环屏障修补表",
+     "Merge perf/launcher-hook-parallel into main（gate2）",
+     "Merge contrib/pr2348b into main（gate2）",
+     "perf(launcher hook): 前端包与主包的编译和用例同时跑，关键路径从两者之和变成两者取长",
+     "Merge fix/present-settings-link-gpu-busy into main（gate2）",
+     "上屏设置链接清单补 nvn_gpu_busy.h（#2348 新加的头被链进来的静态库成员读到，清单过期致 present_settings_test / present_settings_env_test 红）",
+     "Merge fix/mesh-pblend-state into main（gate2）"
     ]
    }
   ]
@@ -13375,30 +13375,30 @@
   "branches": []
  },
  "kakario777-netizen/d2r-mobile": {
-  "pushed_at": "2026-11-28T15:55:25Z",
+  "pushed_at": "2026-11-29T05:17:59Z",
   "branches": [
    {
     "branch": "yupgoolg",
-    "ahead": 18,
+    "ahead": 21,
     "behind": 59,
-    "files": 22,
-    "real_files": 21,
+    "files": 23,
+    "real_files": 22,
     "dirs": [
      "dm/android",
      "dm/host",
      "yg/private.tgz.enc",
      "yg/tools"
     ],
-    "last_commit": "2026-11-28T15:55:23Z",
+    "last_commit": "2026-11-29T05:14:09Z",
     "subjects": [
+     "yg: 테스트 꾸러미 목록을 testkit 파일 첫 줄로 바꿀 수 있게",
+     "yg: 엽굵 전용 룬 87종 추가 변환기 [skip ci]",
+     "yg: 테스트 꾸러미를 소켓 장비 4개 + 필요한 룬만으로 줄임",
      "yg: 속성 없는 룬워드(룬 역순 빼기) 제외 [skip ci]",
      "yg: 깨진 엽굵 세이브 정리, 같은 save-import 반복 안내 없앰, 테스트 꾸러미",
      "yg: 새 세트·마법 접사 변환 [skip ci]",
      "yg: 숫자 칸 자동 덮어쓰기 도구(몬스터·지역·아이템 기본값) [skip ci]",
-     "yg: 유니크·세트·보스 드랍 변환기 [skip ci]",
-     "yg: 룬워드·큐브 조합 변환기 [skip ci]",
-     "yg: HUD 경험치 바를 엽굵 300레벨 표로 계산",
-     "세이브 내보내기: 폴더 이름 바꾸기가 막히면 복사로 대신"
+     "yg: 유니크·세트·보스 드랍 변환기 [skip ci]"
     ]
    }
   ]
