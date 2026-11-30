@@ -1871,21 +1871,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-11-29T17:56:06Z",
+  "pushed_at": "2026-11-30T00:13:35Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-29T17:56:03Z",
+    "last_commit": "2026-11-30T00:13:21Z",
     "subjects": [
+     "game/torna: default to 60 fps with matched camera timing",
+     "game: ACE COMBAT 7 targets 60 fps",
      "tools/prewarm: import inbox seed lists",
-     "host/thread: store thread handle at ThreadLocalRegion+0x110",
-     "tools/prewarm: import inbox seed lists",
-     "nvn/pso: suppress prebuild timer flushes, capture C/M directly, and bound tool waits (PR #3491)",
-     "host/switch2: request low-latency BLE interval and adapt clock/rest rate (PR #2422)",
-     "packing/jit: play a profile route during boot captures",
-     "vulkan/blit: handle nearest scaled depth-only image blits",
-     "game: port Sega Mega Drive Classics 1.0.2"
+     "game: ACE COMBAT 7 adds a provisional Mac profile",
+     "chain/unreal: read standalone GLSLC outputs in paks",
+     "chain/unreal: probe zlib shader headers before full inflation",
+     "game: port Xenoblade Chronicles 2 Torna 2.0.1",
+     "game: port LEGO Harry Potter Collection 1.0.1"
     ]
    }
   ]
@@ -1951,19 +1951,19 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-11-29T07:24:26Z",
+  "pushed_at": "2026-11-29T20:29:22Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-29T07:24:24Z",
+    "last_commit": "2026-11-29T20:29:21Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（215 个项目）",
      "chore: 自动同步 Star 地图（215 个项目）",
      "chore: 自动同步 Star 地图（213 个项目）",
      "chore: 自动同步 Star 地图（212 个项目）",
      "chore: 自动同步 Star 地图（212 个项目）",
      "chore: 自动同步 Star 地图（212 个项目）",
-     "chore: 自动同步 Star 地图（211 个项目）",
      "chore: 自动同步 Star 地图（211 个项目）",
      "chore: 自动同步 Star 地图（211 个项目）"
     ]
@@ -1979,12 +1979,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-11-29T07:38:37Z",
+  "pushed_at": "2026-11-29T17:57:05Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-29T07:38:36Z",
+    "last_commit": "2026-11-29T17:57:05Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4183,21 +4183,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-11-29T11:48:16Z",
+  "pushed_at": "2026-11-29T23:33:52Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-29T11:22:58Z",
+    "last_commit": "2026-11-29T22:52:37Z",
     "subjects": [
-     "chore: Donkey Kong Bananza rows from the website inbox (3,136 / 15,365 -> 3,137 / 15,475)",
-     "chore: inbox rows that came in during the 2026-11-28 merge",
-     "chore: shaders and pipelines from the website inbox (2026-11-28)",
-     "Merge PR #2412: feat(present): supersample a render larger than the screen, averaging every covered pixel in linear light",
-     "fix(input): the Switch stick fallback is scaled by the stick's reach, in every game (#2417)",
-     "fix(hdr): the window's layer follows the HDR setting, not each frame (#2419)",
-     "Merge PR #2414: fix(hdr): draw the canvas for the display's current headroom; macOS no longer maps it again",
-     "Merge PR #2424: Skip read-only same-pass depth snapshots"
+     "fix(ra2): --resolution auto uses the screen's points on a Retina screen only (after PR #2440)",
+     "fix(totk): the 1.0.0 aspect patch stays out of the iOS export (after PR #2432)",
+     "Merge PR #2440: feat(ra2): --resolution auto on a Mac runs at the screen's size in points",
+     "Merge PR #2432: feat: enable aspect ratio controls for Tears of the Kingdom 1.0.0 on Mac",
+     "Merge PR #2443: feat(acnh): save sync through a folder the player chooses, on Mac, iPhone and iPad",
+     "Merge PR #2427: feat(mac): HDR and MetalFX frame interpolation run together",
+     "Merge PR #2438: feat(ra2): full screen on the Mac keeps the Dock, the menu bar and hot corners out of a match",
+     "Merge PR #2437: fix(ra2): one pointer on the Mac in a match"
     ]
    }
   ]
@@ -9539,21 +9539,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-11-29T15:09:56Z",
+  "pushed_at": "2026-11-29T23:47:50Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-29T15:09:53Z",
+    "last_commit": "2026-11-29T22:37:54Z",
     "subjects": [
-     "fix(build-seed): prioritize regional derived profiles and guard unkeyed shader packages (#1705)",
-     "engine: bump upstream pin to 2c3702e913c5 (#1706)",
-     "fix(win): accept exact c1_full.tsv header without trailing suffix (#1704)",
-     "chore(release): prepare v1.5.2 (#1698)",
-     "fix(progress): prevent duplicate stage IDs and trapping dictionary builds (#1697)",
-     "ci(pages): simplify compatibility portal to text-only index with noindex (#1696)",
-     "win, ci: inject and verify XlateSourceSha for dmsh_xlate (#1692)",
-     "Add bilingual searchable GitHub Pages games portal (#1693)"
+     "docs(readme): refresh bilingual hero feature banners with liquid glass Bento design (#1722)",
+     "chore(release): prepare v1.5.3 version, changelog, and release notes (#1721)",
+     "fix(launcher): accept plaintext NCA headers, filter non-key .keys caches, and forward DMSH_CAS (#1720)",
+     "build(patches): harden seed pkg validation and prefill compiler pre-check (#1713, #1710) (#1718)",
+     "fix(win): stub Swift prewarm and cheat scanner hooks for iOS builds (#1708) (#1716)",
+     "feat(pages): enable search indexing, GSC verification, and non-SPA beacon (#1717)",
+     "docs(pages): link bilingual compatibility portal and add optional analytics beacon (#1714)",
+     "fix(build-seed): prioritize regional derived profiles and guard unkeyed shader packages (#1705)"
     ]
    }
   ]
@@ -10725,7 +10725,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-11-29T17:18:08Z",
+  "pushed_at": "2026-11-29T19:22:19Z",
   "branches": [
    {
     "branch": "main",
@@ -11260,21 +11260,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-11-29T08:45:46Z",
+  "pushed_at": "2026-11-29T20:11:53Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-11-29T06:43:12Z",
+    "last_commit": "2026-11-29T20:11:52Z",
     "subjects": [
-     "Merge pull request #287 from jmars125/claude/anim-262-265",
-     "Event actors' animations get the event step, not 1.0 per update",
-     "Merge pull request #285 from jmars125/claude/dev-warp",
-     "Add XCX_DEV_WARP, a dev-only warp applied once after each save load",
-     "Merge pull request #284 from jmars125/claude/merge-194",
-     "Merge pull request #283 from jmars125/claude/merge-261",
-     "Merge pull request #282 from jmars125/claude/merge-258",
-     "Merge pull request #281 from jmars125/claude/merge-257"
+     "Merge pull request #299 from TechnoOerba/pr/emit-cache",
+     "Merge pull request #298 from TechnoOerba/pr/fix-check-platform",
+     "Merge pull request #297 from TechnoOerba/pr/fix-glyph-test-compare",
+     "Merge pull request #296 from TechnoOerba/pr/fix-worktree-links-linux",
+     "Merge pull request #295 from TechnoOerba/pr/fix-release-test-layout",
+     "Merge pull request #294 from TechnoOerba/pr/fix-linux-dev-layout",
+     "Merge remote-tracking branch 'origin/master' into pr/emit-cache",
+     "Merge pull request #301 from TechnoOerba/pr/review-hardening"
     ]
    }
   ]
@@ -11621,21 +11621,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-11-29T01:35:23Z",
+  "pushed_at": "2026-11-29T19:14:03Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-28T19:29:28Z",
+    "last_commit": "2026-11-29T19:14:03Z",
     "subjects": [
-     "Merge pull request #253 from ShannoonRuaaa/codex/xc2-variable-animation-loop",
-     "Merge main into the pulse loop fix, keeping the QTE grade-by-ring split",
-     "Merge pull request #234 from AksharDP/t3/split-qte-grade-reopen-48",
-     "Merge pull request #251 from ShannoonRuaaa/codex/xc2-game-sharpening",
-     "Merge pull request #249 from ShannoonRuaaa/codex/xc2-preserve-update-language",
-     "Merge remote-tracking branch 'origin/main' into HEAD",
-     "Merge pull request #250 from ShannoonRuaaa/codex/xc2-scene-aa-options",
-     "Merge PR 250 into the game sharpening option and keep both display settings"
+     "Merge pull request #255 from ShannoonRuaaa/codex/xc2-image-memory-query",
+     "Merge pull request #254 from ShannoonRuaaa/codex/xc2-mixed-input-clocks",
+     "Merge pull request #271 from ShannoonRuaaa/codex/present-mode-enumeration",
+     "Merge pull request #270 from ShannoonRuaaa/codex/xc2-vertex-bind-reuse",
+     "Merge pull request #269 from ShannoonRuaaa/codex/recorder-cache-lines",
+     "Merge pull request #268 from ShannoonRuaaa/codex/xc2-recorder-descriptor-writes",
+     "Merge pull request #260 from ShannoonRuaaa/codex/xc2-immediate-process-exit",
+     "Read complete successful Vulkan present mode lists"
     ]
    }
   ]
@@ -11789,7 +11789,7 @@
   ]
  },
  "simipoB/Galar-Native-Android": {
-  "pushed_at": "2026-11-27T20:39:08Z",
+  "pushed_at": "2026-11-30T00:16:35Z",
   "branches": [
    {
     "branch": "main",
@@ -12188,21 +12188,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-11-29T17:55:06Z",
+  "pushed_at": "2026-11-30T00:17:00Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-29T17:40:31Z",
+    "last_commit": "2026-11-30T00:10:57Z",
     "subjects": [
-     "Merge contrib/pr2371-focus into main（gate2合组）",
-     "Merge contrib/pr2352 into main（gate2合组）",
-     "Merge android/three-lines into main（gate2合组）",
-     "Merge fix/pb-spec-off-submit into main（gate2）",
-     "Merge contrib/pr2368 into main（gate2）",
-     "fix(nvn): 可编程混合的片元特化不在提交线程上同步做（只查缓存，特化随管线在后台建）",
-     "fix(mac): recover focus and cancel controller panel assignment after blur",
-     "Merge contrib/pr2369 into main（gate2）"
+     "Merge contrib/pr2377 into main（gate2）",
+     "Merge ux/make-dirs-split-2 into main（gate2）",
+     "android: 局内 FPS 浮层旁显示本进程内存（PSS），写法同 iOS 简版性能浮层（#528 第 15 项第二片）",
+     "fix(jobs): make_dirs 与位置根登记都按真实路径比",
+     "Reapply \"Merge ux/make-dirs-split into main（gate2）\"（gate2 守望自动撤回）",
+     "Revert \"Merge ux/make-dirs-split into main（gate2）\"（gate2 守望自动撤回）",
+     "Merge fix/merge-release-v0.6.11 into main（gate2）",
+     "notes: v0.6.11 — #2361 wording: second and later launches no longer wait for shader warm-up"
     ]
    }
   ]
@@ -12403,12 +12403,12 @@
   ]
  },
  "icechriszen/d2r-mobile": {
-  "pushed_at": "2026-11-11T02:58:14Z",
+  "pushed_at": "2026-11-29T21:42:42Z",
   "branches": [
    {
     "branch": "codex/readme-r2-guide-20261111",
     "ahead": 9,
-    "behind": 0,
+    "behind": 59,
     "files": 86,
     "real_files": 84,
     "dirs": [
@@ -12435,7 +12435,7 @@
    {
     "branch": "codex/upstream-merge-20261111",
     "ahead": 7,
-    "behind": 0,
+    "behind": 59,
     "files": 84,
     "real_files": 84,
     "dirs": [
@@ -12459,30 +12459,61 @@
     ]
    },
    {
-    "branch": "main",
-    "ahead": 10,
+    "branch": "integration/upstream-20261130",
+    "ahead": 25,
     "behind": 0,
-    "files": 86,
-    "real_files": 84,
+    "files": 137,
+    "real_files": 132,
     "dirs": [
      "dm/android",
      "dm/gfx",
+     "dm/growth",
      "dm/host",
      "dm/i18n",
      "dm/ios",
      "dm/sync",
+     "dm/tools",
      "services/save-sync"
     ],
-    "last_commit": "2026-11-11T02:58:14Z",
+    "last_commit": "2026-11-29T21:39:56Z",
     "subjects": [
-     "Merge pull request #2 from icechriszen/codex/readme-r2-guide-20261111",
-     "docs: surface cross-platform R2 save setup in project READMEs",
-     "Merge upstream r45 with R2 save sync and unified cloud UI",
-     "Give language restart hints readable spacing",
-     "Fix language grid alignment and full-row focus bounds",
-     "Stop controller auto-scroll from undoing manual Custom page scrolling",
-     "Fix Portuguese options, document private R2 setup and isolate device tests",
-     "Restore graphics test linking after upstream camera additions"
+     "Merge upstream v2.3.5 with R2 saves, leveling guides and Android device support",
+     "Preserve runeword base validation and crafting regressions",
+     "Enable rendering for the four non-overlapping stat border edges",
+     "Render the recommendation above the native stat sheet",
+     "Keep the recommended attribute marked independently of input focus",
+     "Show the native attribute highlight on pointer locate",
+     "Show the default confirmation action on handheld touch screens",
+     "Keep equipment detail scroll stable across controller navigation"
+    ]
+   },
+   {
+    "branch": "main",
+    "ahead": 26,
+    "behind": 0,
+    "files": 137,
+    "real_files": 132,
+    "dirs": [
+     "dm/android",
+     "dm/gfx",
+     "dm/growth",
+     "dm/host",
+     "dm/i18n",
+     "dm/ios",
+     "dm/sync",
+     "dm/tools",
+     "services/save-sync"
+    ],
+    "last_commit": "2026-11-29T21:42:41Z",
+    "subjects": [
+     "Merge pull request #3 from icechriszen/integration/upstream-20261130",
+     "Merge upstream v2.3.5 with R2 saves, leveling guides and Android device support",
+     "Preserve runeword base validation and crafting regressions",
+     "Enable rendering for the four non-overlapping stat border edges",
+     "Render the recommendation above the native stat sheet",
+     "Keep the recommended attribute marked independently of input focus",
+     "Show the native attribute highlight on pointer locate",
+     "Show the default confirmation action on handheld touch screens"
     ]
    }
   ]
@@ -12508,7 +12539,7 @@
   ]
  },
  "simipoB/Arceus-Native-Android": {
-  "pushed_at": "2026-11-25T18:18:19Z",
+  "pushed_at": "2026-11-30T00:18:12Z",
   "branches": [
    {
     "branch": "main",
@@ -12785,7 +12816,7 @@
   "branches": []
  },
  "langslove/d2r-mobile": {
-  "pushed_at": "2026-11-29T12:03:48Z",
+  "pushed_at": "2026-11-29T23:44:10Z",
   "branches": [
    {
     "branch": "feature/android-fullscreen-v2.3.3",
@@ -12862,6 +12893,30 @@
      "Keep Android output stable and center frontend and loading UI",
      "Keep the Android loading resolution until notification 31 is read",
      "Use the Android window aspect on the main menu and character select"
+    ]
+   },
+   {
+    "branch": "feature/potion-stack",
+    "ahead": 46,
+    "behind": 0,
+    "files": 58,
+    "real_files": 56,
+    "dirs": [
+     "dm/android",
+     "dm/host",
+     "dm/ios",
+     "dm/tools"
+    ],
+    "last_commit": "2026-11-29T23:31:26Z",
+    "subjects": [
+     "Show potion quantities on ordinary inventory cells",
+     "Consolidate matching potion stacks on the server tick",
+     "Compact identical bag potion stacks on server tick",
+     "Split held potion stacks before occupied belt exchanges",
+     "Preserve stock potion request identity when splitting",
+     "Split carried potion stacks before manual belt placement",
+     "Initialize only compact legacy potion records",
+     "Apply potion tables over the complete Custom Plus runtime"
     ]
    },
    {
@@ -13231,21 +13286,21 @@
   ]
  },
  "CyriacFR/Kalamar": {
-  "pushed_at": "2026-11-29T17:54:12Z",
+  "pushed_at": "2026-11-29T18:20:11Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-29T17:45:38Z",
+    "last_commit": "2026-11-29T18:06:44Z",
     "subjects": [
+     "Set version 0.3.11",
      "Offer Chinese and Korean without the console's fonts, correct the Linux guide and bundle the engine (#21)",
      "Merge pull request #28: document manual Linux builds and current support limits",
      "Merge pull request #26: repair stale texture-memory probe fixtures",
      "Merge pull request #25: handle failed and changing Vulkan device enumeration",
      "Document the manual Linux build path and support limits (#8, #12)",
      "Align texture memory probe fixtures with runtime invariants",
-     "Handle failed and changing Vulkan device enumeration (#22)",
-     "Bundle the engine of pull requests 18 and 19, and set version 0.3.10"
+     "Handle failed and changing Vulkan device enumeration (#22)"
     ]
    }
   ]
