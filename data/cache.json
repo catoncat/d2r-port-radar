@@ -1771,21 +1771,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-11-29T06:56:00Z",
+  "pushed_at": "2026-11-30T07:42:07Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-29T06:55:59Z",
+    "last_commit": "2026-11-30T07:42:06Z",
     "subjects": [
+     "radar 2026-11-30",
      "radar 2026-11-29",
      "radar 2026-11-28",
      "radar 2026-11-27",
      "radar 2026-11-26",
      "radar 2026-11-25",
      "radar 2026-11-24",
-     "radar 2026-11-23",
-     "radar 2026-11-22"
+     "radar 2026-11-23"
     ]
    }
   ]
@@ -1871,21 +1871,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-11-30T00:13:35Z",
+  "pushed_at": "2026-11-30T13:41:44Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-30T00:13:21Z",
+    "last_commit": "2026-11-30T13:41:08Z",
     "subjects": [
-     "game/torna: default to 60 fps with matched camera timing",
-     "game: ACE COMBAT 7 targets 60 fps",
-     "tools/prewarm: import inbox seed lists",
-     "game: ACE COMBAT 7 adds a provisional Mac profile",
-     "chain/unreal: read standalone GLSLC outputs in paks",
-     "chain/unreal: probe zlib shader headers before full inflation",
-     "game: port Xenoblade Chronicles 2 Torna 2.0.1",
-     "game: port LEGO Harry Potter Collection 1.0.1"
+     "game: enable native 60 fps for WRC Generations",
+     "game: port Danganronpa S: Ultimate Summer Camp",
+     "game: port WRC Generations",
+     "host/frontends: add opt-in DM_EVENTS session lifecycle stream",
+     "chain: read PAK2 shader resources for Splintered Fate",
+     "game: add provisional Mac profile for Splatoon 3 12.0.0 (PR #3140)",
+     "tools/engine_patches: add REDengine 3 histogram clear barrier",
+     "tools/prewarm: import inbox seed lists"
     ]
    }
   ]
@@ -1951,20 +1951,20 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-11-29T20:29:22Z",
+  "pushed_at": "2026-11-30T08:18:02Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-29T20:29:21Z",
+    "last_commit": "2026-11-30T08:18:01Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（216 个项目）",
      "chore: 自动同步 Star 地图（215 个项目）",
      "chore: 自动同步 Star 地图（215 个项目）",
      "chore: 自动同步 Star 地图（213 个项目）",
      "chore: 自动同步 Star 地图（212 个项目）",
      "chore: 自动同步 Star 地图（212 个项目）",
      "chore: 自动同步 Star 地图（212 个项目）",
-     "chore: 自动同步 Star 地图（211 个项目）",
      "chore: 自动同步 Star 地图（211 个项目）"
     ]
    }
@@ -1979,12 +1979,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-11-29T17:57:05Z",
+  "pushed_at": "2026-11-30T00:24:57Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-29T17:57:05Z",
+    "last_commit": "2026-11-30T00:24:55Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4183,21 +4183,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-11-29T23:33:52Z",
+  "pushed_at": "2026-11-30T12:36:33Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-29T22:52:37Z",
+    "last_commit": "2026-11-30T11:46:30Z",
     "subjects": [
-     "fix(ra2): --resolution auto uses the screen's points on a Retina screen only (after PR #2440)",
-     "fix(totk): the 1.0.0 aspect patch stays out of the iOS export (after PR #2432)",
-     "Merge PR #2440: feat(ra2): --resolution auto on a Mac runs at the screen's size in points",
-     "Merge PR #2432: feat: enable aspect ratio controls for Tears of the Kingdom 1.0.0 on Mac",
-     "Merge PR #2443: feat(acnh): save sync through a folder the player chooses, on Mac, iPhone and iPad",
-     "Merge PR #2427: feat(mac): HDR and MetalFX frame interpolation run together",
-     "Merge PR #2438: feat(ra2): full screen on the Mac keeps the Dock, the menu bar and hot corners out of a match",
-     "Merge PR #2437: fix(ra2): one pointer on the Mac in a match"
+     "chore: three Tears of the Kingdom pipelines from the inbox (92,149 -> 92,152)",
+     "test(shaders): the mark test keeps what it prints, so run.sh still reads the tests' result as their last line",
+     "fix(shaders): the merge sets aside the inbox rows it does not take, with the reason, instead of leaving them waiting",
+     "chore: one more Pokopia pipeline from the inbox",
+     "chore: shader lists from the inbox and issues (TotK +20 variants +387 pipelines, BotW +162, Bananza +305 +2,183, Pokopia +2 +19, OoT +19 +50)",
+     "feat(mac): start in full screen with --fullscreen, MNG_FULLSCREEN or fullscreen.txt (TotK, BotW, Bananza, Pokopia, OoT; #2357)",
+     "fix(oot): a .zs file without the zstd header stops the build, even from a package that vouches for it (#2386, #2420)",
+     "perf(mesh): build a mesh program's pipelines before its first draw, from the moment the game sets its shaders"
     ]
    }
   ]
@@ -9539,21 +9539,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-11-29T23:47:50Z",
+  "pushed_at": "2026-11-30T10:42:03Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-29T22:37:54Z",
+    "last_commit": "2026-11-30T10:42:00Z",
     "subjects": [
+     "ci(tests): parallelize tool tests and reuse precompiled MTL_T_SRC objects in gfx build check (#1729)",
+     "feat(pages): auto-redirect Chinese browsers to /zh/ with zero-flash head script (#1731)",
+     "fix(ios,win,engine): restore Switch 2 Bluetooth plist key, Joy-Con guards, and cross-game teardown resets (#1727)",
+     "fix(win): isolate SDK git fallback environment and surface zip failure (#1726)",
+     "feat(win): complete end-to-end cheats fetch, selective bake, fast bake, and in-game menu (#1724)",
      "docs(readme): refresh bilingual hero feature banners with liquid glass Bento design (#1722)",
      "chore(release): prepare v1.5.3 version, changelog, and release notes (#1721)",
-     "fix(launcher): accept plaintext NCA headers, filter non-key .keys caches, and forward DMSH_CAS (#1720)",
-     "build(patches): harden seed pkg validation and prefill compiler pre-check (#1713, #1710) (#1718)",
-     "fix(win): stub Swift prewarm and cheat scanner hooks for iOS builds (#1708) (#1716)",
-     "feat(pages): enable search indexing, GSC verification, and non-SPA beacon (#1717)",
-     "docs(pages): link bilingual compatibility portal and add optional analytics beacon (#1714)",
-     "fix(build-seed): prioritize regional derived profiles and guard unkeyed shader packages (#1705)"
+     "fix(launcher): accept plaintext NCA headers, filter non-key .keys caches, and forward DMSH_CAS (#1720)"
     ]
    }
   ]
@@ -10233,21 +10233,21 @@
   "branches": []
  },
  "Xc1Ym/LumaNX": {
-  "pushed_at": "2026-11-28T05:48:18Z",
+  "pushed_at": "2026-11-30T03:14:39Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-28T05:47:36Z",
+    "last_commit": "2026-11-30T03:14:38Z",
     "subjects": [
-     "chore: prepare LumaNX 0.4.6 release",
      "chore: sync tested nxnative snapshot",
-     "Merge pull request #57 from Xc1Ym/codex/fix-nxnative-sync-20261127",
-     "Merge pull request #58 from Xc1Ym/codex/fix-worker-result-delivery-20261127",
-     "Merge pull request #56 from Xc1Ym/codex/fix-engine-extraction-20261127",
-     "fix: drain worker output before finalizing its task",
-     "test: cover the current and legacy engine extraction calls",
-     "test: stub the stick motion service in the controller harness"
+     "Merge pull request #60 from Xc1Ym/codex/fix-nxnative-metalfx-sync",
+     "test: validate dyld cache classification on virtual Macs",
+     "chore: prepare LumaNX 0.4.7 release",
+     "chore: sync tested nxnative cf43fe4",
+     "fix: support current nxnative SDK guards and generated shader maps",
+     "chore: prepare LumaNX 0.4.6 release",
+     "chore: sync tested nxnative snapshot"
     ]
    }
   ]
@@ -10509,7 +10509,7 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-11-29T14:54:37Z",
+  "pushed_at": "2026-11-30T08:12:48Z",
   "branches": [
    {
     "branch": "main",
@@ -10725,7 +10725,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-11-29T19:22:19Z",
+  "pushed_at": "2026-11-30T09:33:30Z",
   "branches": [
    {
     "branch": "main",
@@ -11260,21 +11260,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-11-29T20:11:53Z",
+  "pushed_at": "2026-11-30T04:35:14Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-11-29T20:11:52Z",
+    "last_commit": "2026-11-30T04:35:10Z",
     "subjects": [
+     "Merge pull request #304 from jmars125/claude/uw-275",
+     "Merge pull request #303 from jmars125/claude/cheats-243b",
+     "Merge pull request #302 from jmars125/claude/skell-gauge-250",
      "Merge pull request #299 from TechnoOerba/pr/emit-cache",
      "Merge pull request #298 from TechnoOerba/pr/fix-check-platform",
      "Merge pull request #297 from TechnoOerba/pr/fix-glyph-test-compare",
      "Merge pull request #296 from TechnoOerba/pr/fix-worktree-links-linux",
-     "Merge pull request #295 from TechnoOerba/pr/fix-release-test-layout",
-     "Merge pull request #294 from TechnoOerba/pr/fix-linux-dev-layout",
-     "Merge remote-tracking branch 'origin/master' into pr/emit-cache",
-     "Merge pull request #301 from TechnoOerba/pr/review-hardening"
+     "Merge pull request #295 from TechnoOerba/pr/fix-release-test-layout"
     ]
    }
   ]
@@ -12005,21 +12005,21 @@
   "branches": []
  },
  "Desm0nt/diablo3-port": {
-  "pushed_at": "2026-11-28T21:18:56Z",
+  "pushed_at": "2026-11-30T03:56:08Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-26T19:30:43Z",
+    "last_commit": "2026-11-30T03:54:18Z",
     "subjects": [
+     "VERSION 0.2.27: fix Adreno 740 / 8G2-OneUI UBWC hint regression from 0.2.26",
+     "turnip-ubwc-hint: do not force =0 on v < 700 (fixes 8G2-OneUI on OnePlus 12R V@0676)",
      "README: CRLF line endings back (the license edit had rewritten them)",
      "VERSION 0.2.26: peanuts speed-ups (GPU clock floor, frame-cap pacing, command thread, stock-driver tile rules, fps counter with throttle dot), Adreno two-digit models + 'allow unsupported drivers', PanVK without in-driver BC emulation, GPL-3.0-or-later",
      "License: the port is GPL-3.0-or-later (owner 26.11): peanuts-native code (GPL-3.0-or-later) is in; d3hack code used under GPL-3 (its repo names no GPL version, GPL-2 section 9); the d2r-mobile MIT notice kept in LICENSE-MIT; README / THIRD_PARTY updated, peanuts-native row",
      "Merge branch 'drv12-panvk-no-bc-emu'",
      "Merge branch 'pc/vk-enc' into peanuts-d3",
-     "Merge branch 'pc/fps-counter' into peanuts-d3",
-     "Merge branch 'pc/longframe' into peanuts-d3",
-     "Merge branch 'pc/stock-tile' into peanuts-d3"
+     "Merge branch 'pc/fps-counter' into peanuts-d3"
     ]
    }
   ]
@@ -12188,21 +12188,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-11-30T00:17:00Z",
+  "pushed_at": "2026-11-30T13:47:05Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-30T00:10:57Z",
+    "last_commit": "2026-11-30T13:13:02Z",
     "subjects": [
-     "Merge contrib/pr2377 into main（gate2）",
-     "Merge ux/make-dirs-split-2 into main（gate2）",
-     "android: 局内 FPS 浮层旁显示本进程内存（PSS），写法同 iOS 简版性能浮层（#528 第 15 项第二片）",
-     "fix(jobs): make_dirs 与位置根登记都按真实路径比",
-     "Reapply \"Merge ux/make-dirs-split into main（gate2）\"（gate2 守望自动撤回）",
-     "Revert \"Merge ux/make-dirs-split into main（gate2）\"（gate2 守望自动撤回）",
-     "Merge fix/merge-release-v0.6.11 into main（gate2）",
-     "notes: v0.6.11 — #2361 wording: second and later launches no longer wait for shader warm-up"
+     "Merge fix/dsh-zero-keys-runtime-only into main（gate2）",
+     "直连库离线一支都翻不了时出运行时现编空库，不挡出包（D-ASSQ / #2049）",
+     "Merge fix/state-location-test-let into main（gate2）",
+     "test(macos): S2ArmControlTests 构造 GameSummary 时直接给 location（location 是 let，原写法赋值编不过，main 上 macos_swift_build_test 自 a0a6da805 起红）",
+     "Merge contrib/harmony-compute-warm-diag into main（gate2）",
+     "Merge contrib/harmony-compute-warm-diag into main（gate2）",
+     "计算预热：本局预热集里计算程序 / 计算配方排最前",
+     "Merge fix/mac-state-game-location into main（gate2）"
     ]
    }
   ]
@@ -13286,33 +13286,34 @@
   ]
  },
  "CyriacFR/Kalamar": {
-  "pushed_at": "2026-11-29T18:20:11Z",
+  "pushed_at": "2026-11-30T08:31:00Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-29T18:06:44Z",
+    "last_commit": "2026-11-29T22:04:03Z",
     "subjects": [
+     "Move to Splatoon 3 12.0.1 and set version 0.4.0",
+     "Merge pull request #31: Enable address-binding debug messages after device creation",
+     "Merge pull request #30: Use the system archiver when Linux lacks an LLVM alias",
+     "Enable address-binding debug messages after device creation",
+     "Fall back to the system archiver for Linux runtime builds (#8)",
      "Set version 0.3.11",
      "Offer Chinese and Korean without the console's fonts, correct the Linux guide and bundle the engine (#21)",
-     "Merge pull request #28: document manual Linux builds and current support limits",
-     "Merge pull request #26: repair stale texture-memory probe fixtures",
-     "Merge pull request #25: handle failed and changing Vulkan device enumeration",
-     "Document the manual Linux build path and support limits (#8, #12)",
-     "Align texture memory probe fixtures with runtime invariants",
-     "Handle failed and changing Vulkan device enumeration (#22)"
+     "Merge pull request #28: document manual Linux builds and current support limits"
     ]
    }
   ]
  },
  "AIshihzong/awesome-switch-recomp": {
-  "pushed_at": "2026-11-23T12:38:06Z",
+  "pushed_at": "2026-11-30T13:39:05Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-23T12:38:05Z",
+    "last_commit": "2026-11-30T13:39:04Z",
     "subjects": [
+     "Refresh star counts",
      "Refresh star counts",
      "Refresh star counts",
      "Refresh star counts",
@@ -13454,30 +13455,30 @@
   "branches": []
  },
  "kakario777-netizen/d2r-mobile": {
-  "pushed_at": "2026-11-29T16:33:17Z",
+  "pushed_at": "2026-11-30T13:52:39Z",
   "branches": [
    {
     "branch": "yupgoolg",
-    "ahead": 22,
+    "ahead": 23,
     "behind": 59,
-    "files": 24,
-    "real_files": 23,
+    "files": 27,
+    "real_files": 26,
     "dirs": [
      "dm/android",
      "dm/host",
      "yg/private.tgz.enc",
      "yg/tools"
     ],
-    "last_commit": "2026-11-29T16:28:07Z",
+    "last_commit": "2026-11-30T13:52:36Z",
     "subjects": [
+     "yg: 창고 엽굵 룬 페이지(룬 탭 되살림, 87칸) + 엽굵 룬도 주머니·창고로",
      "yg: 엽굵 전용 룬은 주머니·창고 룬 페이지로 안 옮김",
      "yg: 테스트 꾸러미 목록을 testkit 파일 첫 줄로 바꿀 수 있게",
      "yg: 엽굵 전용 룬 87종 추가 변환기 [skip ci]",
      "yg: 테스트 꾸러미를 소켓 장비 4개 + 필요한 룬만으로 줄임",
      "yg: 속성 없는 룬워드(룬 역순 빼기) 제외 [skip ci]",
      "yg: 깨진 엽굵 세이브 정리, 같은 save-import 반복 안내 없앰, 테스트 꾸러미",
-     "yg: 새 세트·마법 접사 변환 [skip ci]",
-     "yg: 숫자 칸 자동 덮어쓰기 도구(몬스터·지역·아이템 기본값) [skip ci]"
+     "yg: 새 세트·마법 접사 변환 [skip ci]"
     ]
    }
   ]
