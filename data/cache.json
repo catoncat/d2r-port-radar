@@ -346,24 +346,24 @@
   ]
  },
  "n1zjqo/d2r-mobile": {
-  "pushed_at": "2026-11-24T11:11:48Z",
+  "pushed_at": "2026-12-01T17:35:30Z",
   "branches": [
    {
     "branch": "main",
-    "ahead": 20,
+    "ahead": 21,
     "behind": 0,
     "files": 1,
     "real_files": 0,
     "dirs": [],
-    "last_commit": "2026-11-24T11:11:47Z",
+    "last_commit": "2026-12-01T17:35:29Z",
     "subjects": [
+     "Merge branch 'jhaizhou-ops:main' into main",
      "Merge branch 'jhaizhou-ops:main' into main",
      "Merge branch 'jhaizhou-ops:main' into main",
      "Merge branch 'jhaizhou-ops:main' into main",
      "Merge upstream v2.3.2 into main, preserving fork changes",
      "Merge upstream v2.3.1 into main, preserving fork changes",
      "Merge upstream v2.3.0 into main, preserving fork changes",
-     "Merge branch 'jhaizhou-ops:main' into main",
      "Merge branch 'jhaizhou-ops:main' into main"
     ]
    }
@@ -1299,7 +1299,7 @@
   "branches": []
  },
  "1lifedo1thing/d2r-mobile": {
-  "pushed_at": "2026-11-24T13:50:26Z",
+  "pushed_at": "2026-12-01T21:15:35Z",
   "branches": []
  },
  "lcr1017/d2r-mobile": {
@@ -1771,21 +1771,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-11-30T07:42:07Z",
+  "pushed_at": "2026-12-01T15:35:27Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-30T07:42:06Z",
+    "last_commit": "2026-12-01T15:35:25Z",
     "subjects": [
+     "radar 2026-12-01",
      "radar 2026-11-30",
      "radar 2026-11-29",
      "radar 2026-11-28",
      "radar 2026-11-27",
      "radar 2026-11-26",
      "radar 2026-11-25",
-     "radar 2026-11-24",
-     "radar 2026-11-23"
+     "radar 2026-11-24"
     ]
    }
   ]
@@ -1871,21 +1871,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-01T05:51:44Z",
+  "pushed_at": "2026-12-02T02:23:14Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-01T05:50:55Z",
+    "last_commit": "2026-12-02T02:22:14Z",
     "subjects": [
-     "game: port Curious Expedition 2",
-     "gfx/gl: retain framebuffer texture and renderbuffer attachments",
-     "gfx/gl: flush deferred clear before deleting framebuffer",
-     "packing/unityfs: read prefixed UnityFS shader bundles",
-     "host/fs: publish one atomic committed save snapshot",
-     "nvn/present: preserve queued present texture lifetime through GPU completion",
-     "game: port Curious Expedition",
-     "host/fs: prevent competing save writers with OS store lock"
+     "gfx/nvn: add opt-in host frame generation for 30 fps NVN",
+     "host/ro: load registered online SDK NROs offline",
+     "tools/bench: synchronize synthetic host startup in tests",
+     "host/tests: stop the LDN test when the scan finds no room",
+     "tools/prewarm: import inbox seed lists",
+     "game: register Immortals Fenyx Rising 1.3.4",
+     "host/ldn: add AP/Station local wireless and pctl/friends opt-in under DM_NETWORK=lan",
+     "game: port Voice of Cards: The Beasts of Burden 1.0.1"
     ]
    }
   ]
@@ -1951,19 +1951,19 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-01T01:59:09Z",
+  "pushed_at": "2026-12-02T02:23:24Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-01T01:59:07Z",
+    "last_commit": "2026-12-02T02:23:23Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（216 个项目）",
      "chore: 自动同步 Star 地图（216 个项目）",
      "chore: 自动同步 Star 地图（216 个项目）",
      "chore: 自动同步 Star 地图（215 个项目）",
      "chore: 自动同步 Star 地图（215 个项目）",
      "chore: 自动同步 Star 地图（213 个项目）",
-     "chore: 自动同步 Star 地图（212 个项目）",
      "chore: 自动同步 Star 地图（212 个项目）",
      "chore: 自动同步 Star 地图（212 个项目）"
     ]
@@ -1979,12 +1979,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-11-30T13:54:24Z",
+  "pushed_at": "2026-12-01T05:52:24Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-30T13:54:23Z",
+    "last_commit": "2026-12-01T05:52:23Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4183,21 +4183,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-11-30T15:29:28Z",
+  "pushed_at": "2026-12-01T18:17:09Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-30T15:29:26Z",
+    "last_commit": "2026-12-01T18:16:55Z",
     "subjects": [
-     "fix(shaders): Wonder, Mario vs. Donkey Kong, Smash Bros., TMNT and Mario Kart World contribute the compute pipelines they build (after 68c61df4)",
-     "chore: shader lists from the inbox, and 97 Ocarina of Time mesh pipelines this Mac drew (TotK +2 variants +32 pipelines, BotW +30, Bananza +48 +376, Pokopia +2 +16, OoT +97 M)",
-     "fix(shaders): mesh and compute pipelines built in play go to the contribution file, and the merge takes them",
-     "chore: three Tears of the Kingdom pipelines from the inbox (92,149 -> 92,152)",
-     "test(shaders): the mark test keeps what it prints, so run.sh still reads the tests' result as their last line",
-     "fix(shaders): the merge sets aside the inbox rows it does not take, with the reason, instead of leaving them waiting",
-     "chore: one more Pokopia pipeline from the inbox",
-     "chore: shader lists from the inbox and issues (TotK +20 variants +387 pipelines, BotW +162, Bananza +305 +2,183, Pokopia +2 +19, OoT +19 +50)"
+     "feat: Pokémon Violet, Pokémon Legends: Arceus, Unicorn Overlord, Bayonetta 3, Astral Chain, Luigi's Mansion 3 and Persona 5 Royal build from MNG Launcher",
+     "fix: MNG Launcher shows the steps of every port built through tools/port_app, and ports that build in a copy of their folder get the files their links name",
+     "feat: Super Smash Bros. Ultimate, Octopath Traveler 0 and Ori and the Blind Forest build from MNG Launcher",
+     "feat: MNG Launcher is open source again in launcher/, its cases flat and without game art, and four more games build from it",
+     "ci: the source tests check out the whole history, so the inbox merge tests that read older commits pass (after 5a0c896f)",
+     "Merge pull request #2451: fix: A nil monospaced system font on macOS 27 no longer ends the game in the corner box and graphs that 21 games keep in their own code",
+     "Merge pull request #2450: fix: A nil monospaced system font on macOS 27 no longer ends the game in the shared HUD (FPS graph and corner box) or in the settings panel's row measure",
+     "Merge pull request #2446: fix(botw): edge smoothing no longer leaves floating particles trailing"
     ]
    }
   ]
@@ -8606,7 +8606,7 @@
   ]
  },
  "zhiqiangj217/d2r-mobile": {
-  "pushed_at": "2026-10-21T08:54:00Z",
+  "pushed_at": "2026-12-01T13:45:10Z",
   "branches": []
  },
  "sky266/d2r-mobile-build": {
@@ -9539,21 +9539,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-01T04:42:07Z",
+  "pushed_at": "2026-12-01T22:57:01Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-01T00:12:59Z",
+    "last_commit": "2026-12-01T22:56:51Z",
     "subjects": [
-     "feat(mac): localize in-game menu bar across 10 languages and add live settings parity (#1743)",
-     "docs(release): refresh v1.5.3 release notes and changelogs through #1740 (#1741)",
-     "feat(ios,nfc): add in-game Amiibo .bin picker and set default nickname to NX2Apple (#1740)",
-     "Merge pull request #1739 from LNPANDY/sync/upstream-b2dbe1d4272b",
-     "fix(patches): add missing DuoHarness runtime stubs for portrait_narrow and boot_failed",
-     "fix(patches): fix RT unit test fixtures and native_functions RunPass call",
-     "engine: bump upstream pin to b2dbe1d4272b",
-     "fix(patches): heal missing shader_map, same-chain NVN seed reuse, and Windows prefill paths (#1734)"
+     "docs(release): refresh v1.5.3 release notes and changelogs through #1765 (#1768)",
+     "chore(patches): update Upstream-Status headers after upstream PRs (#1765)",
+     "refactor(patches): split 0055 into 4 orthogonal patches and extract nvn_rt_recycle.inc (#1764)",
+     "refactor(patches): split 0051 and decouple 0084 with runtime Mac l10n (#1763)",
+     "refactor(patches): extract 0041 teardown .inc files and split DuoRuntimeStubs (#1762)",
+     "refactor(patches): decouple 0053 build seed hooks from build_ipa_from_nsp.py (#1760)",
+     "chore(engine): bump upstream nxnative pin to 2b67b381940b (#1758)",
+     "fix(win): use response file for long metallib command lines (WinError 206) (#1728)"
     ]
    }
   ]
@@ -10418,12 +10418,12 @@
   "branches": []
  },
  "Carter54git/Greates-Games-Decompilations-List": {
-  "pushed_at": "2026-11-30T18:21:42Z",
+  "pushed_at": "2026-12-01T16:26:47Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-30T18:21:40Z",
+    "last_commit": "2026-12-01T16:26:45Z",
     "subjects": [
      "Add files via upload",
      "Add files via upload",
@@ -10509,21 +10509,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-01T05:23:05Z",
+  "pushed_at": "2026-12-02T02:44:07Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-01T02:20:57Z",
+    "last_commit": "2026-12-02T02:37:42Z",
     "subjects": [
-     "Merge pull request #628 from mamcjr/claude/touch-direct-camera-1385bc",
-     "Merge pull request #631 from mamcjr/fix/touch-map-button",
-     "Touch icons: a map button (Minus) while there is no minimap up top (#623 #629)",
-     "Direct camera: the option's hint (11 languages)",
-     "Direct camera: the game's Camera speed option taken out of the finger's turn",
-     "Touch controls: the camera turns by the finger's travel (direct camera), 1.8.2 and 1.9.0",
-     "docs: add Discord badge to README.pt-BR.md",
-     "docs: add Discord badge to README.md"
+     "Merge remote-tracking branch 'origin/main' into release/0.6.0",
+     "Merge pull request #543 from Propinbo/fix/narrow-shadow-539",
+     "Merge pull request #632 from mamcjr/feat/romfs-dlc-notice",
+     "Merge pull request #633 from mamcjr/perf/hle-calls",
+     "Merge pull request #638 from mamcjr/fix/bc-shadow-test",
+     "Merge origin/main into fix/narrow-shadow-539: main's stale-actor and camera lists, plus the two frustum fovy lines",
+     "test_fullscreen_narrow: links again (rt_coop_persp stand-in)",
+     "Merge PR #632 (feat/romfs-dlc-notice) into release/0.6.0: the DLC notice on the v2 start screen and setup page"
     ]
    }
   ]
@@ -10725,7 +10725,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-11-30T19:08:15Z",
+  "pushed_at": "2026-12-01T18:20:29Z",
   "branches": [
    {
     "branch": "main",
@@ -11260,21 +11260,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-01T05:49:46Z",
+  "pushed_at": "2026-12-01T16:36:06Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-11-30T18:21:32Z",
+    "last_commit": "2026-12-01T16:36:05Z",
     "subjects": [
-     "Merge pull request #289 from TechnoOerba/pr/shader-census",
-     "Read XCX_TEST_PREPARE_SHADERS from the environment only",
-     "Merge remote-tracking branch 'origin/master' into pr/shader-census",
-     "Merge pull request #309 from TechnoOerba/pr/test-hooks",
-     "Merge remote-tracking branch 'origin/master' into pr/test-hooks",
-     "Merge pull request #307 from TechnoOerba/pr/quest-loot",
-     "Merge pull request #200 from TechnoOerba/grass-rescan",
-     "Merge pull request #291 from TechnoOerba/pr/mod-state"
+     "Merge pull request #288 from TechnoOerba/pr/deck-profile-measured",
+     "Merge pull request #311 from TechnoOerba/pr/test-run",
+     "Merge pull request #300 from TechnoOerba/pr/dev-build",
+     "Merge pull request #312 from TechnoOerba/pr/cutscene-realtime",
+     "Test run_game.py's checks that need no game",
+     "Answer the second review notes on the Steam Deck guide",
+     "Merge pull request #316 from jmars125/claude/am-263",
+     "Merge pull request #315 from jmars125/claude/grass-220"
     ]
    }
   ]
@@ -11621,21 +11621,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-01T04:02:43Z",
+  "pushed_at": "2026-12-01T23:08:22Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-01T02:05:54Z",
+    "last_commit": "2026-12-01T23:08:22Z",
     "subjects": [
-     "Merge pull request #278 from AksharDP/t3/workflows-pull-request-only",
-     "Merge pull request #277 from AksharDP/t3/fix-issue-235",
-     "Run the test workflows on push only for main, so a pull request branch runs each check once instead of twice.",
-     "Offer the game every language of its table again, so the Japanese voice pack plays on the Americas and Europe release.",
-     "Merge pull request #276 from AksharDP/t3/check-issue-262-feasibility",
-     "Run the title screen at the frame limit. The game raises its cutscene flag on the title screen, so the 30 fps cutscene rule capped it; the title has no lip sync and its animation follows the game's step (its idle loop repeats after the same game seconds at 30 and at 120 fps), so the rule now skips it while the title is up.",
-     "Merge pull request #274 from AksharDP/t3/fix-issue-258",
-     "Draw the standalone Plus prompt for the controller input bound to Plus"
+     "Merge pull request #282 from AksharDP/t3/fix-startup-hang-preempt",
+     "Read the CIE id and an FDE's CIE pointer as four bytes in a record with a 64-bit length too, as .eh_frame keeps them; keep the FDE encoding of the last good CIE when one fails to parse; and read the executable base once at init, since on Linux plat_exe_base calls dladdr, which takes the loader lock that a stopped owner may hold.",
+     "Read lifted game code's ranges from the Linux executable's .eh_frame_hdr as well, so a Linux build with a PGO profile keeps asynchronous preemption on too. The unwind-table walk moves into the platform layer (plat_exe_functions: .pdata on Windows, .eh_frame_hdr on Linux through the new platform/eh_frame.c, which reads only mapped memory and builds on every OS), and the selftest checks that the table is ascending and holds a known function.",
+     "Find lifted game code through the executable's unwind table, so asynchronous preemption stays on in ThinLTO builds with a PGO profile. The profile lays hot and cold lifted functions out among the runtime's, the span from the first lifted function to the last then held host code, and that check switched the interruption off: a job worker polling without an SVC kept its virtual core while the main thread waited for one, which now and then hung the start before the window opened.",
+     "Merge pull request #286 from AksharDP/t3/debug-console",
+     "Merge pull request #283 from AksharDP/t3/fix-issue-229-jiggle-guard",
+     "Merge pull request #284 from AksharDP/t3/fsr-jitter-page-offset",
+     "Merge pull request #285 from AksharDP/t3/log-guest-chain-on-assert"
     ]
    }
   ]
@@ -11756,21 +11756,21 @@
   ]
  },
  "AurelioB/totk-android": {
-  "pushed_at": "2026-12-01T04:40:20Z",
+  "pushed_at": "2026-12-02T00:44:49Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-01T03:22:39Z",
+    "last_commit": "2026-12-02T00:44:48Z",
     "subjects": [
+     "perf(gfx): enable display lock and automatic margin by default",
+     "perf(gfx): adapt display-lock lead to late reservations",
      "perf(setup): enable display-locked thirty fps on thor",
      "merge: integrate display-locked clock for thor rollout",
      "test(runtime): exercise atomic clock publication in lifecycle fixtures",
      "fix(gfx): publish display-lock clocks without producer mutexes",
      "fix(gfx): require whole-refresh targets for display locking",
-     "fix(gfx): read display-lock policy after Android launch setup",
-     "perf(gfx): lock opt-in own-clock pacing to measured display periods",
-     "perf(runtime): follow the 40 fps producer period in ADPF by default"
+     "fix(gfx): read display-lock policy after Android launch setup"
     ]
    }
   ]
@@ -12005,7 +12005,7 @@
   "branches": []
  },
  "Desm0nt/diablo3-port": {
-  "pushed_at": "2026-11-30T16:42:59Z",
+  "pushed_at": "2026-12-01T11:10:17Z",
   "branches": [
    {
     "branch": "main",
@@ -12082,7 +12082,7 @@
   "branches": []
  },
  "xyzl1789/d2r-mobile": {
-  "pushed_at": "2026-11-23T17:57:03Z",
+  "pushed_at": "2026-12-01T10:14:20Z",
   "branches": []
  },
  "myzzzqqwa/private4": {
@@ -12131,7 +12131,7 @@
   ]
  },
  "lucienlmy/d2r-mobile": {
-  "pushed_at": "2026-11-24T07:40:05Z",
+  "pushed_at": "2026-12-01T10:18:52Z",
   "branches": []
  },
  "Gu3hi/gushi-apps": {
@@ -12188,27 +12188,27 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-01T05:50:28Z",
+  "pushed_at": "2026-12-02T02:53:08Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-01T05:29:21Z",
+    "last_commit": "2026-12-02T02:29:58Z",
     "subjects": [
-     "Merge fix/save-bad-backup-text into main（gate2）",
-     "Merge ci/android-vk-case-count into main（gate2）",
-     "Merge ci/android-vk-ccache into main（gate2）",
-     "android-vk：模拟档绿行打出判了多少项检查，一项没判就报红",
-     "fix(saves): 坏的 .s2asave 说「这份备份读不出来」，不再说成只选了一个存档文件",
-     "android-vk 工作流跑得完：编译走 ccache（Linux 档）、4 → 8 片、main 上不取消在跑的",
-     "Merge fix/save-pick-known into main（gate2）",
-     "fix(ios): 存档管理选到多款容器的文档目录，按已知结构找各款存档位置里的 .s2asave（#2216）"
+     "Merge fix/widen-patch-narrow-height into main（gate2）",
+     "Merge contrib/pr2438-r into main（gate2）",
+     "fix(replay): 按录制快照保存各阶段程序绑定",
+     "宽屏：安卓读真屏那支同样放行补丁要的屏高；单测三例显式给宽高（安卓编法下没给就读真屏）",
+     "Merge fix/pr2434-old-pack-mesh into main（gate2）",
+     "宽屏：开着社区宽屏补丁时，比 16:9 窄的屏照报屏高，不再被我方名单门挡回 1080",
+     "Merge fix/fi-keep-on-size-jitter into main（gate2）",
+     "Merge contrib/pr2423-r into main（gate2）"
     ]
    }
   ]
  },
  "neohob/d2r-mobile": {
-  "pushed_at": "2026-12-01T01:23:10Z",
+  "pushed_at": "2026-12-02T01:24:03Z",
   "branches": []
  },
  "Diablo-chia619/d2r-mobile-evidence": {
@@ -12263,21 +12263,21 @@
   ]
  },
  "jmars125/xc3-recomp": {
-  "pushed_at": "2026-11-25T07:31:10Z",
+  "pushed_at": "2026-12-01T14:35:54Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-11-23T02:57:22Z",
+    "last_commit": "2026-12-01T14:35:53Z",
     "subjects": [
-     "Merge pull request #99 from jmars125/task/mod-case",
-     "Mod files added to the RomFS now open in any case, so a mod's Battle.bin reaches the game.",
-     "Merge pull request #72 from jmars125/task/dlaa-flash",
-     "Merge remote-tracking branch 'origin/master' into task/dlaa-flash",
-     "Merge pull request #88 from PDEYVID/task/mod-archive",
-     "Add language packs: a translation into a language XC3 does not ship, picked like one it does.",
-     "Add a Brazilian Portuguese menu and overlay.",
-     "Show the mod archive switch in the menu's Game tab and reword the mods texts."
+     "Merge pull request #141 from jmars125/task/run-game-deadline",
+     "Merge pull request #131 from oakosb/fix/async-fence-and-usnap",
+     "Merge pull request #128 from oakosb/fix/gs-pipeline-cache",
+     "Merge pull request #125 from oakosb/fix/xlate-no-propagate-mutable-loads",
+     "Merge pull request #122 from oakosb/fix/tup-prep-motion-sign-alpha",
+     "Merge pull request #121 from oakosb/fix/render-scale-align-4",
+     "Merge pull request #120 from oakosb/fix/tup-fixup-resolve-rt",
+     "run_game.py kills the game after a wall-clock deadline and runs one game at a time by default."
     ]
    }
   ]
@@ -13161,7 +13161,7 @@
   ]
  },
  "mumuwanglin/d2r-mobile": {
-  "pushed_at": "2026-11-24T09:59:38Z",
+  "pushed_at": "2026-12-01T16:11:52Z",
   "branches": []
  },
  "jayxuz/d2r-mobile": {
@@ -13286,7 +13286,7 @@
   ]
  },
  "CyriacFR/Kalamar": {
-  "pushed_at": "2026-11-30T08:31:00Z",
+  "pushed_at": "2026-12-01T14:20:20Z",
   "branches": [
    {
     "branch": "main",
@@ -13455,30 +13455,30 @@
   "branches": []
  },
  "kakario777-netizen/d2r-mobile": {
-  "pushed_at": "2026-11-30T13:56:47Z",
+  "pushed_at": "2026-12-02T00:58:00Z",
   "branches": [
    {
     "branch": "yupgoolg",
-    "ahead": 23,
+    "ahead": 28,
     "behind": 78,
-    "files": 27,
-    "real_files": 26,
+    "files": 31,
+    "real_files": 30,
     "dirs": [
      "dm/android",
      "dm/host",
      "yg/private.tgz.enc",
      "yg/tools"
     ],
-    "last_commit": "2026-11-30T13:52:36Z",
+    "last_commit": "2026-12-02T00:57:58Z",
     "subjects": [
+     "yg: 신규템 그림을 퀘스트템이 아닌 것으로, 수량형 룬(a계열) 제외 [skip ci]",
+     "yg: 신규 아이템 HD 그림 연결(items.json), 퀘스트템 바탕 대신 모드 값(크기·퀘스트·겹치기) [skip ci]",
+     "yg: 엽굵 신규 아이템·몬스터 색 구분(이름 색·색 변환), 다시 만들기 스크립트 [skip ci]",
+     "yg: 도감·인형 큐브(PC 전용 속성만 빼고), 신규 몬스터 247종(그림 재활용) 변환기 [skip ci]",
+     "yg: 엽굵 전용 아이템 475종·종류 32개 추가 변환기 [skip ci]",
      "yg: 창고 엽굵 룬 페이지(룬 탭 되살림, 87칸) + 엽굵 룬도 주머니·창고로",
      "yg: 엽굵 전용 룬은 주머니·창고 룬 페이지로 안 옮김",
-     "yg: 테스트 꾸러미 목록을 testkit 파일 첫 줄로 바꿀 수 있게",
-     "yg: 엽굵 전용 룬 87종 추가 변환기 [skip ci]",
-     "yg: 테스트 꾸러미를 소켓 장비 4개 + 필요한 룬만으로 줄임",
-     "yg: 속성 없는 룬워드(룬 역순 빼기) 제외 [skip ci]",
-     "yg: 깨진 엽굵 세이브 정리, 같은 save-import 반복 안내 없앰, 테스트 꾸러미",
-     "yg: 새 세트·마법 접사 변환 [skip ci]"
+     "yg: 테스트 꾸러미 목록을 testkit 파일 첫 줄로 바꿀 수 있게"
     ]
    }
   ]
@@ -13617,21 +13617,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-11-30T14:07:40Z",
+  "pushed_at": "2026-12-01T21:34:30Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-30T14:07:38Z",
+    "last_commit": "2026-12-01T21:34:29Z",
     "subjects": [
+     "chore: daily refresh 2026-12-01",
      "chore: daily refresh 2026-11-30",
      "chore: daily refresh 2026-11-29",
      "chore: daily refresh 2026-11-28",
      "chore: daily refresh 2026-11-27",
      "chore: daily refresh 2026-11-26",
      "chore: daily refresh 2026-11-25",
-     "chore: daily refresh 2026-11-24",
-     "chore: daily refresh 2026-11-23"
+     "chore: daily refresh 2026-11-24"
     ]
    }
   ]
