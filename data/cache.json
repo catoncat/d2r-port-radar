@@ -1871,21 +1871,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-04T14:48:20Z",
+  "pushed_at": "2026-12-04T18:42:45Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T14:46:43Z",
+    "last_commit": "2026-12-04T18:42:27Z",
     "subjects": [
-     "chain/ampere: translate 64-bit float ALU instructions (#3696)",
-     "tools/prewarm: import inbox seed lists",
-     "game: port Untitled Goose Game 1.1.2",
-     "gfx/gl: answer blend, depth and stencil state queries (#3688)",
-     "game: default Shadowrun Dragonfall to 60 fps",
-     "game: port ENDER MAGNOLIA 1.1.1",
-     "game: port Dispatch 1.0.19657",
-     "game: port Shadowrun Dragonfall 1.3.0"
+     "host/mac: add Reassign Players (⌘⇧P) to Controls menu (#3702)",
+     "game: enable native 60 fps in Beyond Good & Evil",
+     "game: port SANABI 1.0.11",
+     "game: port Beyond Good & Evil - 20th Anniversary Edition 1.0.1",
+     "tools: prepare FINAL FANTASY VII at 60 fps on Mac",
+     "rewriter: narrow the FINAL FANTASY VII path case patch",
+     "game: port Fitness Boxing 2: Rhythm & Exercise 1.2.0",
+     "gfx/shader_split: pair MVGL _vp/_fp shaders by archive stem"
     ]
    }
   ]
@@ -1979,12 +1979,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-04T04:29:48Z",
+  "pushed_at": "2026-12-04T14:59:17Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T04:29:47Z",
+    "last_commit": "2026-12-04T14:59:15Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4183,21 +4183,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-04T14:21:35Z",
+  "pushed_at": "2026-12-04T18:55:43Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T14:21:33Z",
+    "last_commit": "2026-12-04T18:45:54Z",
     "subjects": [
+     "feat(oot): mods for Ocarina of Time: data mods on the Mods page, code mods through the build",
      "fix(botw): no black frames when the quick select opens at high fps (#2138)",
      "Merge PR #1906: Odyssey: skip the draws of a program with a geometry stage instead of aborting (Ruined Kingdom) (KriTiCal007)",
      "docs(launcher): MNG Launcher 1.2.1's notes (the user's wording, approved in approve_notes.py)",
      "feat(launcher): the window opens the first time at 1280 x 1086, the size the user had it",
      "feat(launcher): the home page no longer says \"Covers: GameTDB\" (both Launchers)",
      "chore: shaders and pipelines from the website inbox (2026-12-04)",
-     "feat(launcher): the games in the order the user set (Donkey Kong 4th, Persona 5 Royal and Fortune's Weave 9th / 10th, Dread and TMNT last)",
-     "fix(fefw): a finalized texture made again takes its GPU rendering not yet written back (after PR #2471)"
+     "feat(launcher): the games in the order the user set (Donkey Kong 4th, Persona 5 Royal and Fortune's Weave 9th / 10th, Dread and TMNT last)"
     ]
    }
   ]
@@ -9499,21 +9499,21 @@
   "branches": []
  },
  "xinerqu/ns2ios-shell": {
-  "pushed_at": "2026-11-30T18:08:35Z",
+  "pushed_at": "2026-12-04T20:26:58Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-30T17:58:47Z",
+    "last_commit": "2026-12-04T20:26:55Z",
     "subjects": [
-     "Release notes: the last three rows (revert, docs sync, the main.c move)",
-     "main.c: define dm_boot_tid above its first use",
-     "Sync the docs upstream changed under the bot's sync",
-     "Revert the CI check against the base: the packer sync keeps the tree level with upstream's head",
-     "Release notes: Chinese rows for the base move and the four fixes after it",
-     "host: the game's own title ID at run time, so a library is not refused as \"built for game X, not 0000000000000000\"",
-     "Sync the packer's copies with upstream",
-     "ci: check the tree against the fork's base, not upstream's head"
+     "nometal_run: the Popen shim answers the Metal tools only (the rest is a real process)",
+     "nometal_run: answer subprocess.Popen too, which upstream's shader chain now uses",
+     "nometal_run: answer 'xcrun -f metal' with the real executable when the tools are installed",
+     "nxn_pack: the translation step's child inherits the environment (it spawns xcrun by name now)",
+     "tool_lock: find dmsh_xlate.exe on Windows when registering a machine",
+     "nvn_mtl: big_of declared before pool_res_note, which the restored body calls",
+     "nvn_mtl: pool_res_note's definition came back (its forward declaration stayed, the body did not)",
+     "git rm the scratch file that slipped into the last commit"
     ]
    }
   ]
@@ -9539,21 +9539,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-04T13:50:30Z",
+  "pushed_at": "2026-12-04T21:34:39Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T13:03:46Z",
+    "last_commit": "2026-12-04T21:24:37Z",
     "subjects": [
-     "feat(ios): add a Stretch choice to Picture (Fit / Fill / Stretch) (#1779)",
-     "feat(library): add toolbar refresh button, Cmd+R shortcut, and folder change detection (#1775)",
-     "feat(export): support custom shared-shell Bundle ID and App ID mismatch warning (#1817)",
-     "feat(saves): support JKSV/Checkpoint folder layouts, snapshots, and Title ID checks (#1776)",
-     "fix(launcher): read Joy-Con battery from HID 0x30 (pair shows lower half) (#1814)",
-     "fix(patches): validate shader_facts.tsv on seed refresh and prefer SDK usr/lib for dmhost (#1816)",
-     "docs(it): update Italian documentation to v1.5.4 (#1780)",
-     "chore(release): prepare v1.5.4 version, changelog, and release notes (#1795)"
+     "queue: edit waiting/retryable builds in place and enqueue from library when staged (#1825)",
+     "l10n: localize Reassign Players in Mac Controls menu (#1828)",
+     "l10n: add Keyboard mode (DM_KBD_PLAYER) and per-choice notes (#1827)",
+     "iOS: localize in-game screenshot toast notifications across 10 languages",
+     "feat(launcher,ios): integrate upstream multi-user accounts and input remapping (#1826)",
+     "Merge pull request #1822 from LNPANDY/sync/upstream-9b1d34a8098a",
+     "fix(patches): update test_botw_screen_shape for upstream BotW patches API",
+     "engine: bump upstream nxnative to 9b1d34a8098a"
     ]
    }
   ]
@@ -10658,12 +10658,12 @@
   "branches": []
  },
  "Carter54git/Greates-Games-Decompilations-List": {
-  "pushed_at": "2026-12-03T16:51:52Z",
+  "pushed_at": "2026-12-04T17:51:54Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-03T16:51:50Z",
+    "last_commit": "2026-12-04T17:51:52Z",
     "subjects": [
      "Add files via upload",
      "Add files via upload",
@@ -10749,21 +10749,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-04T14:25:09Z",
+  "pushed_at": "2026-12-04T21:14:01Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T14:25:09Z",
+    "last_commit": "2026-12-04T20:49:08Z",
     "subjects": [
-     "Merge pull request #665 from mamcjr/fix/maleoon-crash",
-     "Merge pull request #662 from mamcjr/feat/saves-backup-before-import",
-     "Merge remote-tracking branch 'origin/main' into feat/saves-backup-before-import",
-     "Merge pull request #664 from mamcjr/fix/map-footprints-hud",
-     "Merge pull request #663 from mamcjr/feat/controller-search",
-     "Debug: log what the settings file gives for center_world_map; LARECOMP_CENTER_WORLD_MAP=1 forces it on (#620)",
-     "Debug: LARECOMP_LOG_MAP logs the centred map's inputs and the full-width panes in menus (#620)",
-     "Maleoon: classic render passes on Automatic; the last passes in a crash report (#240 #301)"
+     "Prepare BOTWRecompAndroid 0.6.4-beta",
+     "Merge pull request #672 from mamcjr/feat/coop-pc-035",
+     "Merge pull request #669 from mamcjr/fix/coop-chest-watch",
+     "Co-op: PC mode speaks Savage Wind Co-op 0.3.5; players on the minimap and map, on by default",
+     "Co-op: a freed chest keeps its lid up instead of playing a closing AS",
+     "Co-op: a chest locked open for another player closes again when its flag never comes",
+     "Merge pull request #666 from mamcjr/fix/invite-paste",
+     "Menus: a pasted invite comes in whole (it was cut to 31 letters per paste)"
     ]
    }
   ]
@@ -10965,7 +10965,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-04T14:43:08Z",
+  "pushed_at": "2026-12-04T17:14:02Z",
   "branches": [
    {
     "branch": "main",
@@ -11500,21 +11500,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-04T06:14:22Z",
+  "pushed_at": "2026-12-04T20:02:29Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-04T06:14:21Z",
+    "last_commit": "2026-12-04T20:02:28Z",
     "subjects": [
-     "Merge pull request #290 from TechnoOerba/pr/shader-setup",
-     "Give the mod packaging test's fake install what Prepare now reads",
-     "Merge master into pr/shader-setup",
-     "Merge pull request #317 from TechnoOerba/pr/test-world-probe-m",
-     "Say in the spot log when spots go to the profile's own folder",
-     "Merge master into pr/test-world-probe-m",
-     "Merge pull request #313 from TechnoOerba/pr/test-world-pins",
-     "Say in test_hooks.h that the weather patch sites stay in every build"
+     "Merge pull request #356 from TechnoOerba/pr/cheat-clash",
+     "Merge pull request #355 from TechnoOerba/pr/battle-music",
+     "Merge pull request #358 from TechnoOerba/pr/release-notes-merge-lines",
+     "Merge remote-tracking branch 'origin/master' into pr/battle-music",
+     "Merge pull request #338 from TechnoOerba/pr/regions",
+     "Fit a cheat's whole clash list in the description pane",
+     "Address the review of the clashing cheats",
+     "Merge pull request #339 from TechnoOerba/fix/mod-state-patch-guard"
     ]
    }
   ]
@@ -11861,21 +11861,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-04T05:22:04Z",
+  "pushed_at": "2026-12-04T22:26:43Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T05:22:04Z",
+    "last_commit": "2026-12-04T16:47:13Z",
     "subjects": [
-     "Merge pull request #301 from AksharDP/t3/launcher-keys-docs",
-     "The RecompLauncher section of the installer docs says prod.keys is a file picked for this game, as the launcher asks for it from 0.95 on, instead of a copy the launcher keeps.",
-     "Merge pull request #295 from Xarishark/recomplauncher-keys",
-     "Merge pull request #300 from AksharDP/t3/smaa-issue-182",
-     "A draw that the draw ops turn down before preparing it (no vertices, an unknown index type, unbacked indirect arguments or indices, a transform feedback mismatch) now clears the anti-aliasing's wait for the tone map too, as a draw skipped while its pipeline builds already did, so the filter cannot be armed on a later draw's target.",
-     "Add SMAA 1x as a post-process anti-aliasing choice (XC2_AA=smaa), for issue 182's request of non-temporal anti-aliasing other than FXAA. Iryoku's reference shader (MIT) runs in three compute passes on the tone-mapped picture, at the same point as FXAA; its area and search textures are packed into runtime/smaa_textures.h by tools/smaa_textures.py. Should SMAA not set up, FXAA runs in its place. tools/build_shaders.py now hashes a shader's included files with its source, so the FSR 1 headers record new hashes for the same SPIR-V.",
-     "Merge pull request #296 from AksharDP/t3/add-option-issue-182",
-     "Merge pull request #294 from AksharDP/t3/add-30fps-option"
+     "Merge pull request #163 from AksharDP/t3/fix-issue-158",
+     "Merge pull request #167 from AksharDP/t3/crash-report",
+     "Merge pull request #303 from AksharDP/t3/fix-issue-172-recurrence",
+     "Record the mirror write-backs in flight without staged captures too, so live captures leave their bytes out.",
+     "The descriptor signature of a draw that may take the glow scale holds the 3D scene size, so a reused descriptor set cannot keep an unscaled glow block after the scene size changes.",
+     "The glow size check tests the full size before the half one, so at a 50 % render scale a scene-size target stays under the full case's quad check and XC2_GLOW_FULL, and the glow log, dump note and audit name scene-sized targets as such.",
+     "Copy back only the bytes the GPU changed from a VRAM mirror, so CPU writes made in flight survive (issue 158).",
+     "Address the review of the crash reports."
     ]
    }
   ]
@@ -12428,21 +12428,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-04T14:52:14Z",
+  "pushed_at": "2026-12-04T22:28:34Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T14:50:21Z",
+    "last_commit": "2026-12-04T22:19:54Z",
     "subjects": [
-     "Merge notes/v0.7.0 into main（gate2）",
-     "Merge notes/v0.7.0 into main（gate2）",
-     "notes: v0.7.0 删安卓片头视频粉屏的已知问题（根修已合入）",
-     "notes: v0.7.0 安卓一节加已实测能进游戏清单（按程序号列）",
-     "Merge fix/android-avc-preflight into main（gate2）",
-     "安卓 H.264 预检：NAL 末尾的防竞争 0x03（cabac_zero_word 尾巴）按规范接受",
-     "Merge feat/android-universal-two-file into main（gate2）",
-     "Merge notes/v0.7.0 into main（gate2）"
+     "Merge fix/repack-suggest-not-auto into main（gate2）",
+     "Merge perf/android-import-relaunch into main（gate2）",
+     "Merge fix/exportflow-test-android-default into main（gate2合组）",
+     "Merge take/pr2497 into main（gate2合组）",
+     "Merge fix/gva-extend-adjacent into main（gate2）",
+     "Windows：整款重出没排上时的提示改成「再点一次『重新出包』」（动作已从更新这款换成重新出包）",
+     "「更新这款」要整款重出时不再自动排批次：按钮下给建议 +「重新出包」，玩家点了才排（Mac / Windows 两端，六语）",
+     "Merge fix/gl-uniform-block-reflect into main（gate2）"
     ]
    }
   ]
@@ -13705,12 +13705,12 @@
   "branches": []
  },
  "kakario777-netizen/d2r-mobile": {
-  "pushed_at": "2026-12-04T14:11:08Z",
+  "pushed_at": "2026-12-04T17:37:55Z",
   "branches": [
    {
     "branch": "yupgoolg",
-    "ahead": 55,
-    "behind": 90,
+    "ahead": 59,
+    "behind": 112,
     "files": 57,
     "real_files": 56,
     "dirs": [
@@ -13720,16 +13720,16 @@
      "yg/private.tgz.enc",
      "yg/tools"
     ],
-    "last_commit": "2026-12-04T14:05:34Z",
+    "last_commit": "2026-12-04T17:32:44Z",
     "subjects": [
+     "yg: 인벤토리 진짜 10×8 하나(시스템 격자도 10×8), 숨은 칸·실행 중 剪口 끔",
+     "yg: 인벤토리 10×8 하나로(부적 효과는 어디서나), 부적함 없앰. 숨은 아래 8줄은 못 놓게 하고 남은 아이템은 빈 자리로 자동으로 올림",
+     "yg: 인벤은 다시 10×8 한 칸 + 「부적함」으로 맞바꿔 보기, 섞임 막는 규칙은 유지(부적함 보는 중엔 위 8줄이 부적 칸, 줍기는 공간 부족)",
+     "yg: 인벤 격자는 cellSize 대신 scale 로 줄임(아이템 그림도 같이 작아지게)",
      "yg: 가방·부적 칸 완전 분리 — 10×16 한 화면(위 가방/아래 부적), 경계·부적 칸 규칙, 줍기는 가방만",
      "yg: 터치 인벤토리 화면을 원본 터치 레이아웃 뼈대 + 엽굵 위치·배경·8줄 격자로(엽굵 PC 파일 통째로는 게임이 버림) [skip ci]",
      "yg: 아이템 옵션 문자열에 넣던 엽굵 스킬·NPC·UI 키는 우리 표가 쓰는 5개만(나머지는 글자 표 전체를 깨뜨림) [skip ci]",
-     "yg: 문자열 키 영문만, 원본 키의 %자리 수가 바뀐 글자는 원본으로 [skip ci]",
-     "yg: 문자열 줄 모양을 원본과 똑같이(언어 14개·필드 순서), 한 언어 1500바이트 이하로 [skip ci]",
-     "yg: 문자열 파일을 원본처럼 id 오름차순으로 [skip ci]",
-     "yg: 엽굵 문자열 id 를 원본 최대(27022) 아래 빈 번호로 — 위로 넘기면 메뉴 글자가 깨짐 [skip ci]",
-     "yg: 문자열 id — 원본 키는 원본 id(base_manifest 로 직접 읽음), 엽굵 키는 27023–32767 (32768 이상이면 글자 전체가 깨짐) [skip ci]"
+     "yg: 문자열 키 영문만, 원본 키의 %자리 수가 바뀐 글자는 원본으로 [skip ci]"
     ]
    }
   ]
