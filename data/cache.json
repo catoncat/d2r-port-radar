@@ -1871,21 +1871,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-04T04:11:42Z",
+  "pushed_at": "2026-12-04T14:48:20Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T04:11:11Z",
+    "last_commit": "2026-12-04T14:46:43Z",
     "subjects": [
-     "game/star-ocean: select 60 Hz updates and presents together",
-     "host/mac: add DM_KEYMAP and DM_PAD_MAP remapping with saved launcher choices",
-     "ios/input: add physical keyboard support via GCKeyboard (PR #179)",
-     "games/profiles: drop re-committed shader split tables and guard against regressions",
-     "tools/shaders: close dead Oodle server host immediately (PR #3652)",
-     "host/fs: resolve sibling RomFS and NVN shader libraries via DM_PROGRAMS",
-     "nvn/dirty: protect overlapping ranges together and rescan racing releases",
-     "game: default LEGO CITY UNDERCOVER to 60 fps"
+     "chain/ampere: translate 64-bit float ALU instructions (#3696)",
+     "tools/prewarm: import inbox seed lists",
+     "game: port Untitled Goose Game 1.1.2",
+     "gfx/gl: answer blend, depth and stencil state queries (#3688)",
+     "game: default Shadowrun Dragonfall to 60 fps",
+     "game: port ENDER MAGNOLIA 1.1.1",
+     "game: port Dispatch 1.0.19657",
+     "game: port Shadowrun Dragonfall 1.3.0"
     ]
    }
   ]
@@ -1951,21 +1951,21 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-03T07:14:28Z",
+  "pushed_at": "2026-12-04T07:54:36Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-03T07:14:27Z",
+    "last_commit": "2026-12-04T07:54:35Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（218 个项目）",
      "chore: 自动同步 Star 地图（217 个项目）",
      "chore: 自动同步 Star 地图（216 个项目）",
      "chore: 自动同步 Star 地图（216 个项目）",
      "chore: 自动同步 Star 地图（216 个项目）",
      "chore: 自动同步 Star 地图（215 个项目）",
      "chore: 自动同步 Star 地图（215 个项目）",
-     "chore: 自动同步 Star 地图（213 个项目）",
-     "chore: 自动同步 Star 地图（212 个项目）"
+     "chore: 自动同步 Star 地图（213 个项目）"
     ]
    }
   ]
@@ -1979,12 +1979,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-03T02:33:26Z",
+  "pushed_at": "2026-12-04T04:29:48Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-03T02:33:25Z",
+    "last_commit": "2026-12-04T04:29:47Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4183,21 +4183,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-03T16:29:52Z",
+  "pushed_at": "2026-12-04T14:21:35Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-03T16:29:50Z",
+    "last_commit": "2026-12-04T14:21:33Z",
     "subjects": [
-     "fix: after the player chooses another sync folder, saves upload to it again (#2460)",
-     "fix: a finalized texture made again takes its GPU rendering not yet written back, not the pool bytes (OOT ground streaks)",
-     "feat(oot): diagnostics carry the terrain tile normal map log (DM_NVN_TILELOG=260x260), so ground streaks are traced in the game they appear in",
-     "feat: the Mac's uncapped ceiling is 165 fps by default (TOTK_UNCAPPED_HZ still up to 240)",
-     "feat: the red band across a case's top names the game; MNG Launcher 1.2.0's notes",
-     "feat: an add-on may give a case its own picture and cut (CoverAddOn.picturePath, pictureCenter)",
-     "feat: a 45 fps frame lock in Tears of the Kingdom, Breath of the Wild, Ocarina of Time, Bananza and Pokopia",
-     "fix: on the display link a picture held to two or more refreshes stays up its whole period, so a locked rate no longer stutters in short/long pairs (#2389)"
+     "fix(botw): no black frames when the quick select opens at high fps (#2138)",
+     "Merge PR #1906: Odyssey: skip the draws of a program with a geometry stage instead of aborting (Ruined Kingdom) (KriTiCal007)",
+     "docs(launcher): MNG Launcher 1.2.1's notes (the user's wording, approved in approve_notes.py)",
+     "feat(launcher): the window opens the first time at 1280 x 1086, the size the user had it",
+     "feat(launcher): the home page no longer says \"Covers: GameTDB\" (both Launchers)",
+     "chore: shaders and pipelines from the website inbox (2026-12-04)",
+     "feat(launcher): the games in the order the user set (Donkey Kong 4th, Persona 5 Royal and Fortune's Weave 9th / 10th, Dread and TMNT last)",
+     "fix(fefw): a finalized texture made again takes its GPU rendering not yet written back (after PR #2471)"
     ]
    }
   ]
@@ -9539,21 +9539,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-03T10:28:09Z",
+  "pushed_at": "2026-12-04T13:50:30Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-03T10:27:58Z",
+    "last_commit": "2026-12-04T13:03:46Z",
     "subjects": [
-     "chore(release): prepare v1.5.4 version, changelog, and release notes (#1795)",
-     "engine: bump upstream nxnative to eac92f34fd6a (#1791)",
-     "feat(launcher): add AmiiboAPI virtual NTAG215 library and device sync (#1788)",
-     "feat(ios,mac): hoist Amiibo menu, add quick local .bin scan, and open amiibo folder (#1789)",
-     "fix(ios): keep Amiibo picker delegate alive during async presentation (#1786)",
-     "Merge pull request #1784 from LNPANDY/fix/ios-amiibo-picker-and-nfp",
-     "fix(win): full iOS in-game gear menu parity (DM_SHELL_MENU live settings + cheat memory scanner) (#1781)",
-     "fix(ios,nfp): fix late-attached NFP events, safe Amiibo picker presentation, and load toast"
+     "feat(ios): add a Stretch choice to Picture (Fit / Fill / Stretch) (#1779)",
+     "feat(library): add toolbar refresh button, Cmd+R shortcut, and folder change detection (#1775)",
+     "feat(export): support custom shared-shell Bundle ID and App ID mismatch warning (#1817)",
+     "feat(saves): support JKSV/Checkpoint folder layouts, snapshots, and Title ID checks (#1776)",
+     "fix(launcher): read Joy-Con battery from HID 0x30 (pair shows lower half) (#1814)",
+     "fix(patches): validate shader_facts.tsv on seed refresh and prefer SDK usr/lib for dmhost (#1816)",
+     "docs(it): update Italian documentation to v1.5.4 (#1780)",
+     "chore(release): prepare v1.5.4 version, changelog, and release notes (#1795)"
     ]
    }
   ]
@@ -10196,7 +10196,7 @@
   ]
  },
  "moongrant/d2r-mobile": {
-  "pushed_at": "2026-12-04T03:29:29Z",
+  "pushed_at": "2026-12-04T09:08:42Z",
   "branches": [
    {
     "branch": "android-red-zone",
@@ -10238,6 +10238,63 @@
     "last_commit": "2026-12-04T03:28:49Z",
     "subjects": [
      "android: enable async NVN translation and completion-aware fence waits"
+    ]
+   },
+   {
+    "branch": "feat/android-async-pipelines-default",
+    "ahead": 1,
+    "behind": 0,
+    "files": 1,
+    "real_files": 1,
+    "dirs": [
+     "dm/android"
+    ],
+    "last_commit": "2026-12-04T04:37:13Z",
+    "subjects": [
+     "android: enable DM_GFX_ASYNC_PIPELINES by default to eliminate first-seen effect hitches"
+    ]
+   },
+   {
+    "branch": "feat/android-async-present-queue",
+    "ahead": 1,
+    "behind": 0,
+    "files": 3,
+    "real_files": 3,
+    "dirs": [
+     "dm/android",
+     "dm/gfx"
+    ],
+    "last_commit": "2026-12-04T04:36:23Z",
+    "subjects": [
+     "android: offload vkQueuePresentKHR to async thread with dedicated present queue"
+    ]
+   },
+   {
+    "branch": "feat/android-vk-display-timing",
+    "ahead": 1,
+    "behind": 0,
+    "files": 1,
+    "real_files": 1,
+    "dirs": [
+     "dm/android"
+    ],
+    "last_commit": "2026-12-04T07:34:03Z",
+    "subjects": [
+     "feat(android): pace presents with VK_GOOGLE_display_timing PLL"
+    ]
+   },
+   {
+    "branch": "feat/vk-warm-compute-shaders",
+    "ahead": 1,
+    "behind": 0,
+    "files": 1,
+    "real_files": 1,
+    "dirs": [
+     "dm/gfx"
+    ],
+    "last_commit": "2026-12-04T08:28:07Z",
+    "subjects": [
+     "perf(vulkan): pre-rewrite compute shaders in warm workers"
     ]
    },
    {
@@ -10285,6 +10342,76 @@
     ]
    },
    {
+    "branch": "perf/android-aaudio-buffer-size",
+    "ahead": 1,
+    "behind": 0,
+    "files": 1,
+    "real_files": 1,
+    "dirs": [
+     "dm/host"
+    ],
+    "last_commit": "2026-12-04T09:08:40Z",
+    "subjects": [
+     "perf(android): request AAudio exclusive mode and 2-burst buffer size"
+    ]
+   },
+   {
+    "branch": "perf/android-touch-overlay-rendernode",
+    "ahead": 1,
+    "behind": 0,
+    "files": 1,
+    "real_files": 1,
+    "dirs": [
+     "dm/android"
+    ],
+    "last_commit": "2026-12-04T04:38:52Z",
+    "subjects": [
+     "android: cache static TouchOverlay HUD in RenderNode and throttle joystick thumb redraws"
+    ]
+   },
+   {
+    "branch": "perf/android-unbuffered-touch",
+    "ahead": 1,
+    "behind": 0,
+    "files": 1,
+    "real_files": 1,
+    "dirs": [
+     "dm/android"
+    ],
+    "last_commit": "2026-12-04T09:08:30Z",
+    "subjects": [
+     "perf(android): enable unbuffered touch dispatch on TouchOverlay"
+    ]
+   },
+   {
+    "branch": "perf/vk-desc-static-gen-fast-path",
+    "ahead": 1,
+    "behind": 0,
+    "files": 1,
+    "real_files": 1,
+    "dirs": [
+     "dm/gfx"
+    ],
+    "last_commit": "2026-12-04T07:34:17Z",
+    "subjects": [
+     "perf(vk): O(1) static-generation fast path for descriptors() memo_front"
+    ]
+   },
+   {
+    "branch": "perf/vk-early-pipe-memo-and-lean-draw",
+    "ahead": 1,
+    "behind": 0,
+    "files": 1,
+    "real_files": 1,
+    "dirs": [
+     "dm/gfx"
+    ],
+    "last_commit": "2026-12-04T04:38:02Z",
+    "subjects": [
+     "vulkan: short-circuit pipe_memo before pipeline state build and streamline draw/desc_memo hot paths"
+    ]
+   },
+   {
     "branch": "perf/vk-flat-snapshot-and-memo-image-prep",
     "ahead": 1,
     "behind": 0,
@@ -10296,6 +10423,34 @@
     "last_commit": "2026-12-04T03:29:27Z",
     "subjects": [
      "vulkan: use flat epoch snapshot table and direct desc_memo image prepare"
+    ]
+   },
+   {
+    "branch": "perf/vk-image-memory-pool",
+    "ahead": 1,
+    "behind": 0,
+    "files": 1,
+    "real_files": 1,
+    "dirs": [
+     "dm/gfx"
+    ],
+    "last_commit": "2026-12-04T09:07:51Z",
+    "subjects": [
+     "perf(vulkan): sub-allocate <=1 MB images from 4 MB device-local slabs"
+    ]
+   },
+   {
+    "branch": "perf/vk-warm-prepared-shaders",
+    "ahead": 1,
+    "behind": 0,
+    "files": 1,
+    "real_files": 1,
+    "dirs": [
+     "dm/gfx"
+    ],
+    "last_commit": "2026-12-04T09:08:13Z",
+    "subjects": [
+     "perf(vulkan): pre-analyse shaders and reuse VkShaderModule from warm workers"
     ]
    }
   ]
@@ -10318,21 +10473,21 @@
   "branches": []
  },
  "Xc1Ym/LumaNX": {
-  "pushed_at": "2026-12-01T04:21:10Z",
+  "pushed_at": "2026-12-04T09:46:16Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-01T04:21:10Z",
+    "last_commit": "2026-12-04T09:46:16Z",
     "subjects": [
-     "Merge pull request #54 from aniceberg/feat/selective-nup-performance-and-storage",
-     "Merge remote-tracking branch 'origin/main' into HEAD",
-     "Preserve compressed assets on sync and clean up NAS code copies",
-     "chore: sync tested nxnative snapshot",
-     "Verify local game code before NAS playback",
-     "Merge upstream main into selective import and storage work",
-     "chore: sync tested nxnative snapshot",
-     "Merge pull request #60 from Xc1Ym/codex/fix-nxnative-metalfx-sync"
+     "Merge pull request #68 from Xc1Ym/codex/fix-nxnative-sync-20261204",
+     "Merge pull request #62 from aniceberg/codex/romfs-directory-markers",
+     "Merge pull request #63 from aniceberg/codex/finder-compression-metadata",
+     "Exercise the compression patch for the installed engine fixture",
+     "Initialize and link the current native controller fixture",
+     "Fix nxnative synchronization for current upstream APIs",
+     "Ignore untracked Finder metadata during asset compression",
+     "Track nxnative runtime revisions and accept RomFS directory markers"
     ]
    }
   ]
@@ -10594,21 +10749,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-03T20:05:21Z",
+  "pushed_at": "2026-12-04T14:25:09Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-03T20:03:01Z",
+    "last_commit": "2026-12-04T14:25:09Z",
     "subjects": [
-     "Prepare BOTWRecompAndroid 0.6.2-beta",
-     "Separate game music and effects volume and suppress voice noise",
-     "Add open microphone and a themed co-op touch button",
-     "Fix Turnip overlay corruption on Adreno 740 with One UI 9",
-     "Connect co-op voice on join and move controls into player rows",
-     "Integrate encrypted co-op voice and host moderation",
-     "Add a local microphone test to the co-op menu",
-     "Ignore PC auxiliary packets while admission is pending"
+     "Merge pull request #665 from mamcjr/fix/maleoon-crash",
+     "Merge pull request #662 from mamcjr/feat/saves-backup-before-import",
+     "Merge remote-tracking branch 'origin/main' into feat/saves-backup-before-import",
+     "Merge pull request #664 from mamcjr/fix/map-footprints-hud",
+     "Merge pull request #663 from mamcjr/feat/controller-search",
+     "Debug: log what the settings file gives for center_world_map; LARECOMP_CENTER_WORLD_MAP=1 forces it on (#620)",
+     "Debug: LARECOMP_LOG_MAP logs the centred map's inputs and the full-width panes in menus (#620)",
+     "Maleoon: classic render passes on Automatic; the last passes in a crash report (#240 #301)"
     ]
    }
   ]
@@ -10704,12 +10859,12 @@
   ]
  },
  "tib-kpl/d2r-mobile": {
-  "pushed_at": "2026-12-03T13:26:17Z",
+  "pushed_at": "2026-12-04T08:10:46Z",
   "branches": [
    {
     "branch": "main",
-    "ahead": 31,
-    "behind": 1,
+    "ahead": 32,
+    "behind": 0,
     "files": 69,
     "real_files": 62,
     "dirs": [
@@ -10723,16 +10878,16 @@
      "dm/ios",
      "dm/tools"
     ],
-    "last_commit": "2026-12-03T13:19:53Z",
+    "last_commit": "2026-12-04T08:05:34Z",
     "subjects": [
+     "Merge branch 'jhaizhou-ops:main' into main",
      "CI: link dm_port.c into the i18n test",
      "CI: link dm_port.c into the no-xattr test (dm_ga after merge)",
      "Merge upstream/main (keep 1.0.33 profile alongside 1.0.34/1.0.35)",
      "Merge remote-tracking branch 'upstream/main'",
      "Merge branch 'jhaizhou-ops:main' into main",
      "Merge branch 'jhaizhou-ops:main' into main",
-     "Fix LANG_N assertion after merge",
-     "Merge upstream/main (jhaizhou-ops/d2r-mobile)"
+     "Fix LANG_N assertion after merge"
     ]
    }
   ]
@@ -10810,7 +10965,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-03T16:31:00Z",
+  "pushed_at": "2026-12-04T14:43:08Z",
   "branches": [
    {
     "branch": "main",
@@ -11345,21 +11500,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-03T22:02:58Z",
+  "pushed_at": "2026-12-04T06:14:22Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-03T22:02:57Z",
+    "last_commit": "2026-12-04T06:14:21Z",
     "subjects": [
-     "Merge pull request #292 from TechnoOerba/pr/pr-checks",
-     "Merge pull request #323 from TechnoOerba/pr/deck-gpl",
-     "Merge pull request #328 from TechnoOerba/fix/installer-test-utf8",
-     "Merge pull request #335 from TechnoOerba/pr/bdat-tables",
-     "Merge pull request #321 from Zey0829/zh-hans-menu",
-     "Merge master after 0.1.23 and translate the new mirror row's hint",
-     "Merge remote-tracking branch 'upstream/master' into zh-hans-menu",
-     "Add the missing platform stubs to the mods tests and follow the resolved menu language in the self-test"
+     "Merge pull request #290 from TechnoOerba/pr/shader-setup",
+     "Give the mod packaging test's fake install what Prepare now reads",
+     "Merge master into pr/shader-setup",
+     "Merge pull request #317 from TechnoOerba/pr/test-world-probe-m",
+     "Say in the spot log when spots go to the profile's own folder",
+     "Merge master into pr/test-world-probe-m",
+     "Merge pull request #313 from TechnoOerba/pr/test-world-pins",
+     "Say in test_hooks.h that the weather patch sites stay in every build"
     ]
    }
   ]
@@ -11706,21 +11861,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-04T02:42:56Z",
+  "pushed_at": "2026-12-04T05:22:04Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T02:42:36Z",
+    "last_commit": "2026-12-04T05:22:04Z",
     "subjects": [
+     "Merge pull request #301 from AksharDP/t3/launcher-keys-docs",
+     "The RecompLauncher section of the installer docs says prod.keys is a file picked for this game, as the launcher asks for it from 0.95 on, instead of a copy the launcher keeps.",
      "Merge pull request #295 from Xarishark/recomplauncher-keys",
      "Merge pull request #300 from AksharDP/t3/smaa-issue-182",
      "A draw that the draw ops turn down before preparing it (no vertices, an unknown index type, unbacked indirect arguments or indices, a transform feedback mismatch) now clears the anti-aliasing's wait for the tone map too, as a draw skipped while its pipeline builds already did, so the filter cannot be armed on a later draw's target.",
      "Add SMAA 1x as a post-process anti-aliasing choice (XC2_AA=smaa), for issue 182's request of non-temporal anti-aliasing other than FXAA. Iryoku's reference shader (MIT) runs in three compute passes on the tone-mapped picture, at the same point as FXAA; its area and search textures are packed into runtime/smaa_textures.h by tools/smaa_textures.py. Should SMAA not set up, FXAA runs in its place. tools/build_shaders.py now hashes a shader's included files with its source, so the FSR 1 headers record new hashes for the same SPIR-V.",
      "Merge pull request #296 from AksharDP/t3/add-option-issue-182",
-     "Merge pull request #294 from AksharDP/t3/add-30fps-option",
-     "Merge pull request #298 from AksharDP/t3/verify-close-fixed-issues",
-     "A VRAM mirror capture keeps the CPU's bytes in the ranges its own submission writes back (issue 189)."
+     "Merge pull request #294 from AksharDP/t3/add-30fps-option"
     ]
    }
   ]
@@ -12273,21 +12428,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-04T04:26:17Z",
+  "pushed_at": "2026-12-04T14:52:14Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T03:45:43Z",
+    "last_commit": "2026-12-04T14:50:21Z",
     "subjects": [
-     "Merge fix/restore-firstuse-miss into main（gate2合组）",
-     "Merge contrib/pr2496 into main（gate2合组）",
-     "fix(nvn): 快照恢复的局，首用的着色器补登记首遇现编（#2316 恢复局整支画不出）",
-     "android: 金手指面板的版本口径向服务层看齐（评审）",
-     "Merge fix/xstack-argcopy-fault into main（gate2）",
-     "fix(xstack): stop the stack-argument copy at an unreadable page (D-PNN6)",
-     "Merge perf/devpush-fast into main（gate2）",
-     "Merge fix/guest-rec-lowerbound into main（gate2）"
+     "Merge notes/v0.7.0 into main（gate2）",
+     "Merge notes/v0.7.0 into main（gate2）",
+     "notes: v0.7.0 删安卓片头视频粉屏的已知问题（根修已合入）",
+     "notes: v0.7.0 安卓一节加已实测能进游戏清单（按程序号列）",
+     "Merge fix/android-avc-preflight into main（gate2）",
+     "安卓 H.264 预检：NAL 末尾的防竞争 0x03（cabac_zero_word 尾巴）按规范接受",
+     "Merge feat/android-universal-two-file into main（gate2）",
+     "Merge notes/v0.7.0 into main（gate2）"
     ]
    }
   ]
@@ -12705,12 +12860,12 @@
   ]
  },
  "Diablo-chia619/d2r-mobile": {
-  "pushed_at": "2026-11-24T07:41:33Z",
+  "pushed_at": "2026-12-04T10:51:54Z",
   "branches": [
    {
     "branch": "ammo-2.3.1",
     "ahead": 2,
-    "behind": 53,
+    "behind": 84,
     "files": 8,
     "real_files": 8,
     "dirs": [
@@ -12726,7 +12881,7 @@
    {
     "branch": "ammo-guard",
     "ahead": 13,
-    "behind": 52,
+    "behind": 83,
     "files": 27,
     "real_files": 23,
     "dirs": [
@@ -12750,7 +12905,7 @@
    {
     "branch": "android/turnip-and-stick",
     "ahead": 7,
-    "behind": 59,
+    "behind": 90,
     "files": 20,
     "real_files": 18,
     "dirs": [
@@ -12774,7 +12929,7 @@
    {
     "branch": "chest-marks",
     "ahead": 5,
-    "behind": 21,
+    "behind": 52,
     "files": 5,
     "real_files": 5,
     "dirs": [
@@ -12792,35 +12947,33 @@
    },
    {
     "branch": "main",
-    "ahead": 26,
+    "ahead": 78,
     "behind": 0,
-    "files": 35,
-    "real_files": 33,
+    "files": 53,
+    "real_files": 49,
     "dirs": [
-     "NOTICE.md",
-     "OWN-CHANGES.zh-CN.md",
      "dm/android",
-     "dm/gfx",
      "dm/host",
      "dm/i18n",
-     "dm/ios"
+     "dm/ios",
+     "dm/tools"
     ],
-    "last_commit": "2026-11-23T18:06:13Z",
+    "last_commit": "2026-12-04T10:48:54Z",
     "subjects": [
-     "同步上游 v2.3.5（文档线）",
-     "README: 小地图容器标记的说明补全（护甲架/武器架/尸体/石棺/囚困灵魂/地狱柱等）",
-     "Merge remote-tracking branch 'origin/main'",
-     "README: 特性表补上「未开的箱子/篮子在小地图上标金块」",
-     "Merge remote-tracking branch 'upstream/main'",
-     "符文升级：缺哪颗符文点那颗，自动凑料进魔盒合成（dm_runeup）",
-     "README: 功能清单补上编年史自动比较（测试中）",
-     "README: 功能清单补上编年史自动比较（测试中）"
+     "Merge remote-tracking branch 'origin/main' into runeup",
+     "README：增强表补上伤害飘字（双语）",
+     "伤害飘字：位置插值，跑动时不再一跳一跳",
+     "伤害飘字：改跟随世界坐标（每拍按 id 重投影），不再黏在屏幕上",
+     "伤害飘字：显示时间 1.5s → 0.8s，上飘幅度相应收小，合并总时长上限 1.2s",
+     "伤害飘字：佣兵类号补 742、只给真怪、不足 1 点不飘",
+     "伤害飘字：同一目标 400ms 内的连续掉血合并成一个数字",
+     "合并上游 v2.3.8（1.0.35 支持）+ 伤害飘字按血量差落地"
     ]
    },
    {
     "branch": "rescue-20261123",
-    "ahead": 70,
-    "behind": 20,
+    "ahead": 67,
+    "behind": 48,
     "files": 58,
     "real_files": 54,
     "dirs": [
@@ -12847,35 +13000,33 @@
    },
    {
     "branch": "runeup",
-    "ahead": 69,
+    "ahead": 78,
     "behind": 0,
     "files": 53,
     "real_files": 49,
     "dirs": [
      "dm/android",
-     "dm/gfx",
      "dm/host",
      "dm/i18n",
      "dm/ios",
-     "dm/tools",
-     "dm/verify"
+     "dm/tools"
     ],
-    "last_commit": "2026-11-24T07:38:55Z",
+    "last_commit": "2026-12-04T10:48:54Z",
     "subjects": [
-     "珍宝匣：0x63 子操作码改回 0（原版双击实测值）——修好符文/宝石存不进、误报「这一格已放满」；加 DM_TROVE_DIAG 录包开关",
-     "Android: version 2.4.4 (20404)",
-     "小地图容器标记：上限三处统一 96（DM_CHEST_MAX 提到 dm_world.h）、去掉两个 OperateFn=0 的类号（178→176）、表头注释与表内实际 OperateFn 对齐",
-     "小地图容器标记：补 79 个类号（护甲架/武器架/雪地木箱/墓/尸体/囚困灵魂/地狱柱等），上限 96 点，加 DM_CHEST_DIAG 现场诊断",
-     "同步上游 v2.3.5：Adreno 720/735/6xx 启动修复、掉落震动落地安卓",
-     "发布 2.4.2：合入编年史比较的 review 修正（7b7f459），版本号 2.4.2 / 20402",
-     "编年史比较：按 review 改两处——带参数词条按物品自己的 stat 表逐对读（0x5b9290 第三参是参数不是层号）；结果带上物品 id，超时换件不会串",
-     "小地图容器标记：补上武器架/骷髅/鼠窝/残骸/空心木/棺材等 23 个类号"
+     "Merge remote-tracking branch 'origin/main' into runeup",
+     "README：增强表补上伤害飘字（双语）",
+     "伤害飘字：位置插值，跑动时不再一跳一跳",
+     "伤害飘字：改跟随世界坐标（每拍按 id 重投影），不再黏在屏幕上",
+     "伤害飘字：显示时间 1.5s → 0.8s，上飘幅度相应收小，合并总时长上限 1.2s",
+     "伤害飘字：佣兵类号补 742、只给真怪、不足 1 点不飘",
+     "伤害飘字：同一目标 400ms 内的连续掉血合并成一个数字",
+     "合并上游 v2.3.8（1.0.35 支持）+ 伤害飘字按血量差落地"
     ]
    },
    {
     "branch": "touch-stick-travel",
     "ahead": 2,
-    "behind": 53,
+    "behind": 84,
     "files": 5,
     "real_files": 5,
     "dirs": [
@@ -12891,7 +13042,7 @@
    {
     "branch": "vault-compare",
     "ahead": 3,
-    "behind": 52,
+    "behind": 83,
     "files": 2,
     "real_files": 2,
     "dirs": [
@@ -13554,14 +13705,14 @@
   "branches": []
  },
  "kakario777-netizen/d2r-mobile": {
-  "pushed_at": "2026-12-04T02:28:19Z",
+  "pushed_at": "2026-12-04T14:11:08Z",
   "branches": [
    {
     "branch": "yupgoolg",
-    "ahead": 50,
+    "ahead": 55,
     "behind": 90,
-    "files": 55,
-    "real_files": 54,
+    "files": 57,
+    "real_files": 56,
     "dirs": [
      "dm/android",
      "dm/host",
@@ -13569,16 +13720,16 @@
      "yg/private.tgz.enc",
      "yg/tools"
     ],
-    "last_commit": "2026-12-04T02:28:17Z",
+    "last_commit": "2026-12-04T14:05:34Z",
     "subjects": [
+     "yg: 가방·부적 칸 완전 분리 — 10×16 한 화면(위 가방/아래 부적), 경계·부적 칸 규칙, 줍기는 가방만",
+     "yg: 터치 인벤토리 화면을 원본 터치 레이아웃 뼈대 + 엽굵 위치·배경·8줄 격자로(엽굵 PC 파일 통째로는 게임이 버림) [skip ci]",
+     "yg: 아이템 옵션 문자열에 넣던 엽굵 스킬·NPC·UI 키는 우리 표가 쓰는 5개만(나머지는 글자 표 전체를 깨뜨림) [skip ci]",
+     "yg: 문자열 키 영문만, 원본 키의 %자리 수가 바뀐 글자는 원본으로 [skip ci]",
+     "yg: 문자열 줄 모양을 원본과 똑같이(언어 14개·필드 순서), 한 언어 1500바이트 이하로 [skip ci]",
      "yg: 문자열 파일을 원본처럼 id 오름차순으로 [skip ci]",
      "yg: 엽굵 문자열 id 를 원본 최대(27022) 아래 빈 번호로 — 위로 넘기면 메뉴 글자가 깨짐 [skip ci]",
-     "yg: 문자열 id — 원본 키는 원본 id(base_manifest 로 직접 읽음), 엽굵 키는 27023–32767 (32768 이상이면 글자 전체가 깨짐) [skip ci]",
-     "yg: 새 문자열 id 를 낮은 빈 번호 대신 모드 원래 id / 높은 빈 구간(37038–46534)으로 — 원본 메뉴 글자 id 와 겹쳐 글자 전체가 깨지고 렉 걸리던 문제 [skip ci]",
-     "yg: 새 무기·방어구 코드 공백 채움(\\0 → 게임이 도박 표 읽다 중단 = 모드 선택 튕김 원인), 선택창 레벨 다시 켬",
-     "yg: 지난 실행 로그를 Download/S2X/D2R Mobile/yg/boot_last.log 로 복사, 선택창 레벨 덮어쓰기는 일단 끔(모드 선택 튕김 조사)",
-     "yg: 부적 소지품 — 8·9번째 줄 경계에 아예 못 놓게(놓기 판정 svc #0x91/#0x92), 바꾸기 전 자리 계산(꽉 차면 안 건드림)",
-     "yg: 부적 소지품 — 경계에 걸친 물건은 안내 없이 반대쪽 빈 자리로"
+     "yg: 문자열 id — 원본 키는 원본 id(base_manifest 로 직접 읽음), 엽굵 키는 27023–32767 (32768 이상이면 글자 전체가 깨짐) [skip ci]"
     ]
    }
   ]
@@ -13717,21 +13868,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-12-03T02:46:25Z",
+  "pushed_at": "2026-12-04T04:44:02Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-03T02:46:23Z",
+    "last_commit": "2026-12-04T04:44:01Z",
     "subjects": [
+     "chore: daily refresh 2026-12-04",
      "chore: daily refresh 2026-12-03",
      "chore: daily refresh 2026-12-01",
      "chore: daily refresh 2026-11-30",
      "chore: daily refresh 2026-11-29",
      "chore: daily refresh 2026-11-28",
      "chore: daily refresh 2026-11-27",
-     "chore: daily refresh 2026-11-26",
-     "chore: daily refresh 2026-11-25"
+     "chore: daily refresh 2026-11-26"
     ]
    }
   ]
