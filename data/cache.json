@@ -1422,7 +1422,7 @@
   "branches": []
  },
  "MichaelC001/d2r-mobile": {
-  "pushed_at": "2026-12-04T02:31:24Z",
+  "pushed_at": "2026-12-05T02:31:27Z",
   "branches": []
  },
  "tinytub/d2r-mobile": {
@@ -1771,21 +1771,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-04T00:47:47Z",
+  "pushed_at": "2026-12-05T07:14:14Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T00:47:45Z",
+    "last_commit": "2026-12-05T07:14:13Z",
     "subjects": [
+     "radar 2026-12-05",
      "radar 2026-12-04",
      "radar 2026-12-02",
      "radar 2026-12-01",
      "radar 2026-11-30",
      "radar 2026-11-29",
      "radar 2026-11-28",
-     "radar 2026-11-27",
-     "radar 2026-11-26"
+     "radar 2026-11-27"
     ]
    }
   ]
@@ -1871,21 +1871,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-04T18:42:45Z",
+  "pushed_at": "2026-12-05T07:54:10Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T18:42:27Z",
+    "last_commit": "2026-12-05T07:54:07Z",
     "subjects": [
-     "host/mac: add Reassign Players (⌘⇧P) to Controls menu (#3702)",
-     "game: enable native 60 fps in Beyond Good & Evil",
-     "game: port SANABI 1.0.11",
-     "game: port Beyond Good & Evil - 20th Anniversary Edition 1.0.1",
-     "tools: prepare FINAL FANTASY VII at 60 fps on Mac",
-     "rewriter: narrow the FINAL FANTASY VII path case patch",
-     "game: port Fitness Boxing 2: Rhythm & Exercise 1.2.0",
-     "gfx/shader_split: pair MVGL _vp/_fp shaders by archive stem"
+     "gui/mac: add minimal SwiftUI macOS GUI and DMG auto-release",
+     "nvn/sampler: use unnormalized Metal samplers for rectangle textures",
+     "ci: document DM_NVN_B2T_SNAP and fix B023 in capture_nro",
+     "game: run INSIDE at 60 fps by default",
+     "nvn/owner: pack alias seen timestamps and sync treg_ep in pool_walk",
+     "game: port INSIDE 1.0.3",
+     "nvn/owner: idle sharing takeovers by frames and drop evicted ghosts",
+     "host/time: anchor steady clock to a fixed epoch across launches (PR #3713)"
     ]
    }
   ]
@@ -1951,21 +1951,21 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-04T07:54:36Z",
+  "pushed_at": "2026-12-05T07:43:20Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T07:54:35Z",
+    "last_commit": "2026-12-05T07:43:19Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（219 个项目）",
+     "chore: 自动同步 Star 地图（219 个项目）",
+     "chore(ci): actions/checkout 升级到 v5（Node 24），消除 Node 20 弃用警告",
+     "chore: 自动同步 Star 地图（219 个项目）",
+     "fix(ci): 拉取 Star 列表改用 GITHUB_TOKEN 认证，避免匿名 API 限流 403",
      "chore: 自动同步 Star 地图（218 个项目）",
      "chore: 自动同步 Star 地图（217 个项目）",
-     "chore: 自动同步 Star 地图（216 个项目）",
-     "chore: 自动同步 Star 地图（216 个项目）",
-     "chore: 自动同步 Star 地图（216 个项目）",
-     "chore: 自动同步 Star 地图（215 个项目）",
-     "chore: 自动同步 Star 地图（215 个项目）",
-     "chore: 自动同步 Star 地图（213 个项目）"
+     "chore: 自动同步 Star 地图（216 个项目）"
     ]
    }
   ]
@@ -1979,12 +1979,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-04T14:59:17Z",
+  "pushed_at": "2026-12-04T22:34:20Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T14:59:15Z",
+    "last_commit": "2026-12-04T22:34:19Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -2069,7 +2069,7 @@
   "branches": []
  },
  "hyhou/d2r-mobile": {
-  "pushed_at": "2026-12-04T01:44:46Z",
+  "pushed_at": "2026-12-05T02:10:16Z",
   "branches": []
  },
  "austery/d2r-mobile": {
@@ -9539,21 +9539,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-04T21:34:39Z",
+  "pushed_at": "2026-12-05T07:47:11Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T21:24:37Z",
+    "last_commit": "2026-12-05T07:47:08Z",
     "subjects": [
+     "fix(ios): inject DM_CONTROL_NACP in shared-shell EngineLaunchPlan (#1830)",
+     "docs(release): update v1.5.4 release notes and changelog for rc2 (#1829)",
      "queue: edit waiting/retryable builds in place and enqueue from library when staged (#1825)",
      "l10n: localize Reassign Players in Mac Controls menu (#1828)",
      "l10n: add Keyboard mode (DM_KBD_PLAYER) and per-choice notes (#1827)",
      "iOS: localize in-game screenshot toast notifications across 10 languages",
      "feat(launcher,ios): integrate upstream multi-user accounts and input remapping (#1826)",
-     "Merge pull request #1822 from LNPANDY/sync/upstream-9b1d34a8098a",
-     "fix(patches): update test_botw_screen_shape for upstream BotW patches API",
-     "engine: bump upstream nxnative to 9b1d34a8098a"
+     "Merge pull request #1822 from LNPANDY/sync/upstream-9b1d34a8098a"
     ]
    }
   ]
@@ -10473,21 +10473,21 @@
   "branches": []
  },
  "Xc1Ym/LumaNX": {
-  "pushed_at": "2026-12-04T09:46:16Z",
+  "pushed_at": "2026-12-05T02:46:15Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T09:46:16Z",
+    "last_commit": "2026-12-05T02:46:15Z",
     "subjects": [
-     "Merge pull request #68 from Xc1Ym/codex/fix-nxnative-sync-20261204",
-     "Merge pull request #62 from aniceberg/codex/romfs-directory-markers",
-     "Merge pull request #63 from aniceberg/codex/finder-compression-metadata",
-     "Exercise the compression patch for the installed engine fixture",
-     "Initialize and link the current native controller fixture",
-     "Fix nxnative synchronization for current upstream APIs",
-     "Ignore untracked Finder metadata during asset compression",
-     "Track nxnative runtime revisions and accept RomFS directory markers"
+     "Merge pull request #65 from aniceberg/codex/builtin-app-updater",
+     "Merge pull request #67 from aniceberg/codex/retire-superseded-runtimes",
+     "Merge pull request #64 from aniceberg/codex/compact-cache-storage",
+     "Merge pull request #48 from zhongbiran/fix/dlc-shader-derivation",
+     "Merge pull request #69 from Xc1Ym/codex/fix-nxnative-sync-20261205",
+     "Integrate the storage and retention changes before the updater",
+     "Keep runtime cleanup limited to supported local builds",
+     "Integrate the cache compaction PR before runtime cleanup"
     ]
    }
   ]
@@ -10540,13 +10540,17 @@
   ]
  },
  "NicholasDominici/totk-ios": {
-  "pushed_at": "2026-10-24T00:01:35Z",
+  "pushed_at": "2026-12-05T02:18:47Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-10-23T23:58:26Z",
+    "last_commit": "2026-12-05T02:18:44Z",
     "subjects": [
+     "iOS: add bespoke Tears of the Kingdom DS-mode controller skin for iPhone Duo",
+     "iOS: picture above the controls on a half-folded Duo and in portrait; top-row shoulders ignore side insets",
+     "Hold the prepared fallback so an intermittent HUD pane cannot flicker the picture shape",
+     "Take iOS 27 device motion in the pad view's frame (Duo inner display)",
      "Enable paired Duo display profiles and preserve mobile features",
      "Publish source-only TOTK iPad and iPhone port tooling"
     ]
@@ -10965,7 +10969,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-04T17:14:02Z",
+  "pushed_at": "2026-12-05T05:34:57Z",
   "branches": [
    {
     "branch": "main",
@@ -11861,21 +11865,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-04T22:26:43Z",
+  "pushed_at": "2026-12-04T23:59:11Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T16:47:13Z",
+    "last_commit": "2026-12-04T23:59:11Z",
     "subjects": [
-     "Merge pull request #163 from AksharDP/t3/fix-issue-158",
-     "Merge pull request #167 from AksharDP/t3/crash-report",
-     "Merge pull request #303 from AksharDP/t3/fix-issue-172-recurrence",
-     "Record the mirror write-backs in flight without staged captures too, so live captures leave their bytes out.",
-     "The descriptor signature of a draw that may take the glow scale holds the 3D scene size, so a reused descriptor set cannot keep an unscaled glow block after the scene size changes.",
-     "The glow size check tests the full size before the half one, so at a 50 % render scale a scene-size target stays under the full case's quad check and XC2_GLOW_FULL, and the glow log, dump note and audit name scene-sized targets as such.",
-     "Copy back only the bytes the GPU changed from a VRAM mirror, so CPU writes made in flight survive (issue 158).",
-     "Address the review of the crash reports."
+     "Merge pull request #305 from AksharDP/t3/investigate-fix-issue-171",
+     "Tell the translator the geometry stage's own subgroup size, from the same stage bit the pipeline pins it by.",
+     "Take the c0 storage-table base of each stage from one helper, which vk_c0_fill and ssbo_slot share.",
+     "Prepare geometry shaders at first start, fetch each stage's SPIR-V before its subgroup scan, and cite Ryujinx's InputTopology.",
+     "Map geometry-stage storage buffers through the c0 table vk_c0_fill writes for that stage.",
+     "Run the geometry stage instead of skipping its draws (issue 171).",
+     "Limit the geometry-stage skip to point draws, the only kind the game was seen to make.",
+     "Skip draws whose program has a geometry stage, which the replay does not run (issue 171)."
     ]
    }
   ]
@@ -12371,7 +12375,7 @@
   ]
  },
  "lucienlmy/d2r-mobile": {
-  "pushed_at": "2026-12-03T23:22:30Z",
+  "pushed_at": "2026-12-05T05:44:36Z",
   "branches": []
  },
  "Gu3hi/gushi-apps": {
@@ -12428,27 +12432,27 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-04T22:28:34Z",
+  "pushed_at": "2026-12-05T07:54:02Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T22:19:54Z",
+    "last_commit": "2026-12-05T07:47:18Z",
     "subjects": [
-     "Merge fix/repack-suggest-not-auto into main（gate2）",
-     "Merge perf/android-import-relaunch into main（gate2）",
-     "Merge fix/exportflow-test-android-default into main（gate2合组）",
-     "Merge take/pr2497 into main（gate2合组）",
-     "Merge fix/gva-extend-adjacent into main（gate2）",
-     "Windows：整款重出没排上时的提示改成「再点一次『重新出包』」（动作已从更新这款换成重新出包）",
-     "「更新这款」要整款重出时不再自动排批次：按钮下给建议 +「重新出包」，玩家点了才排（Mac / Windows 两端，六语）",
-     "Merge fix/gl-uniform-block-reflect into main（gate2）"
+     "Merge fix/merge-release-v0.7.0 into main（gate2）",
+     "translator：翻译器修复清单追加 release 0.7.0 行（release/cut.sh 自动）",
+     "README：致谢名单补 30 人（发版前 tools/thanks_list.py --write，release/cut.sh 自动）",
+     "Merge docs/issue-template-android into main（gate2）",
+     "问题回报模板：设备加「安卓（Beta）」，设备型号写法与装包题注明安卓",
+     "Merge docs/readme-v070-android into main（gate2）",
+     "README：0.7.0 安卓（Beta）开放——标题、平台、0.7.0 新内容、安卓上手步骤、平台表（七语同改）",
+     "Merge notes/v0.7.0-snapdragon into main（gate2）"
     ]
    }
   ]
  },
  "neohob/d2r-mobile": {
-  "pushed_at": "2026-12-04T01:23:05Z",
+  "pushed_at": "2026-12-05T01:23:09Z",
   "branches": []
  },
  "Diablo-chia619/d2r-mobile-evidence": {
@@ -13411,7 +13415,7 @@
   ]
  },
  "mumuwanglin/d2r-mobile": {
-  "pushed_at": "2026-12-04T01:10:04Z",
+  "pushed_at": "2026-12-05T07:56:02Z",
   "branches": []
  },
  "jayxuz/d2r-mobile": {
