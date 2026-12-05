@@ -346,16 +346,16 @@
   ]
  },
  "n1zjqo/d2r-mobile": {
-  "pushed_at": "2026-12-04T02:08:18Z",
+  "pushed_at": "2026-12-05T09:19:54Z",
   "branches": [
    {
     "branch": "main",
-    "ahead": 23,
+    "ahead": 24,
     "behind": 0,
     "files": 1,
     "real_files": 0,
     "dirs": [],
-    "last_commit": "2026-12-04T02:08:17Z",
+    "last_commit": "2026-12-05T09:19:54Z",
     "subjects": [
      "Merge branch 'jhaizhou-ops:main' into main",
      "Merge branch 'jhaizhou-ops:main' into main",
@@ -363,8 +363,8 @@
      "Merge branch 'jhaizhou-ops:main' into main",
      "Merge branch 'jhaizhou-ops:main' into main",
      "Merge branch 'jhaizhou-ops:main' into main",
-     "Merge upstream v2.3.2 into main, preserving fork changes",
-     "Merge upstream v2.3.1 into main, preserving fork changes"
+     "Merge branch 'jhaizhou-ops:main' into main",
+     "Merge upstream v2.3.2 into main, preserving fork changes"
     ]
    }
   ]
@@ -1299,7 +1299,7 @@
   "branches": []
  },
  "1lifedo1thing/d2r-mobile": {
-  "pushed_at": "2026-12-04T04:25:20Z",
+  "pushed_at": "2026-12-05T12:04:28Z",
   "branches": []
  },
  "lcr1017/d2r-mobile": {
@@ -1871,21 +1871,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-05T07:54:10Z",
+  "pushed_at": "2026-12-05T17:39:01Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-05T07:54:07Z",
+    "last_commit": "2026-12-05T17:27:30Z",
     "subjects": [
-     "gui/mac: add minimal SwiftUI macOS GUI and DMG auto-release",
-     "nvn/sampler: use unnormalized Metal samplers for rectangle textures",
-     "ci: document DM_NVN_B2T_SNAP and fix B023 in capture_nro",
-     "game: run INSIDE at 60 fps by default",
-     "nvn/owner: pack alias seen timestamps and sync treg_ep in pool_walk",
-     "game: port INSIDE 1.0.3",
-     "nvn/owner: idle sharing takeovers by frames and drop evicted ghosts",
-     "host/time: anchor steady clock to a fixed epoch across launches (PR #3713)"
+     "game: port Little Nightmares II 1.4",
+     "game: run JoJo's Bizarre Adventure at 60 fps",
+     "nvn/pso: validate pso_skey padding, clear blend_st pad, and clean manifests",
+     "game: port JoJo's Bizarre Adventure All-Star Battle R 2.3.3",
+     "tools/prewarm: import inbox seed lists",
+     "game: default Darkest Dungeon II to 60 fps",
+     "game: port Darkest Dungeon 1.3.0",
+     "gui/mac: use nxnative wordmark on app icon instead of NX"
     ]
    }
   ]
@@ -1979,12 +1979,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-04T22:34:20Z",
+  "pushed_at": "2026-12-05T07:58:12Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T22:34:19Z",
+    "last_commit": "2026-12-05T07:58:11Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4183,21 +4183,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-04T18:55:43Z",
+  "pushed_at": "2026-12-05T09:14:32Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T18:45:54Z",
+    "last_commit": "2026-12-05T09:13:04Z",
     "subjects": [
+     "fix(gfx): a virtual pool mapped whole onto one physical pool takes its storage (OoT, TotK: the 4 KiB aligned pool no longer fails)",
+     "feat(oot): 模型选择 swaps without the − menu: OoT Character Select's own routines run from the frame step",
+     "fix(gfx): a virtual pool alias turns optimisations off only for buffers in its range (OoT Character Select 19.0 -> 14.8 ms)",
+     "fix(gfx): whole texture-pool tables give no texture for a finalised serial (OoT Character Select 33-84 -> 16.7 ms)",
+     "feat(oot): 模型选择 page: be any character of OoT Character Select, swapped in the field at once",
+     "feat(totk): cheats and characters pages, TKMM mods, restart into the save",
      "feat(oot): mods for Ocarina of Time: data mods on the Mods page, code mods through the build",
-     "fix(botw): no black frames when the quick select opens at high fps (#2138)",
-     "Merge PR #1906: Odyssey: skip the draws of a program with a geometry stage instead of aborting (Ruined Kingdom) (KriTiCal007)",
-     "docs(launcher): MNG Launcher 1.2.1's notes (the user's wording, approved in approve_notes.py)",
-     "feat(launcher): the window opens the first time at 1280 x 1086, the size the user had it",
-     "feat(launcher): the home page no longer says \"Covers: GameTDB\" (both Launchers)",
-     "chore: shaders and pipelines from the website inbox (2026-12-04)",
-     "feat(launcher): the games in the order the user set (Donkey Kong 4th, Persona 5 Royal and Fortune's Weave 9th / 10th, Dread and TMNT last)"
+     "fix(botw): no black frames when the quick select opens at high fps (#2138)"
     ]
    }
   ]
@@ -9499,21 +9499,21 @@
   "branches": []
  },
  "xinerqu/ns2ios-shell": {
-  "pushed_at": "2026-12-04T20:26:58Z",
+  "pushed_at": "2026-12-05T17:53:25Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T20:26:55Z",
+    "last_commit": "2026-12-05T17:53:22Z",
     "subjects": [
-     "nometal_run: the Popen shim answers the Metal tools only (the rest is a real process)",
-     "nometal_run: answer subprocess.Popen too, which upstream's shader chain now uses",
-     "nometal_run: answer 'xcrun -f metal' with the real executable when the tools are installed",
-     "nxn_pack: the translation step's child inherits the environment (it spawns xcrun by name now)",
-     "tool_lock: find dmsh_xlate.exe on Windows when registering a machine",
-     "nvn_mtl: big_of declared before pool_res_note, which the restored body calls",
-     "nvn_mtl: pool_res_note's definition came back (its forward declaration stayed, the body did not)",
-     "git rm the scratch file that slipped into the last commit"
+     "nometal_run: the answer to `xcrun -f metal` is a path, not a list",
+     "repo: the 151 files a Windows checkout rewrote inside the object database",
+     "release notes: the eight rows this week's commits were missing",
+     "tools/gamedec: ship the runtime inside the exe, because ILC cannot compile what ARMeilleure calls by reflection",
+     "tools/gamedec: the csproj comment held a double hyphen, and MSBuild refuses the whole file",
+     "revert: drop the 673 files BSD cp flattened into the tree",
+     "ci: drop the overlay's trailing slash before cp, so a directory lands as a directory",
+     "tools/gamedec: root the vendored assemblies, because ARMeilleure finds its callees by name"
     ]
    }
   ]
@@ -9539,21 +9539,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-05T07:47:11Z",
+  "pushed_at": "2026-12-05T15:11:59Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-05T07:47:08Z",
+    "last_commit": "2026-12-05T15:09:17Z",
     "subjects": [
+     "Merge pull request #1833 from LNPANDY/v0lumehi/nxkit-single-hero-badge",
+     "fix(launcher): remove duplicate nxkit label from library hero",
+     "docs(release): update v1.5.4 release notes and changelog for rc3 (#1832)",
+     "fix(fast-refresh): preserve DLC aoc and harden shader_map validation across Mac, Qt, and build-seed (#1831)",
      "fix(ios): inject DM_CONTROL_NACP in shared-shell EngineLaunchPlan (#1830)",
      "docs(release): update v1.5.4 release notes and changelog for rc2 (#1829)",
      "queue: edit waiting/retryable builds in place and enqueue from library when staged (#1825)",
-     "l10n: localize Reassign Players in Mac Controls menu (#1828)",
-     "l10n: add Keyboard mode (DM_KBD_PLAYER) and per-choice notes (#1827)",
-     "iOS: localize in-game screenshot toast notifications across 10 languages",
-     "feat(launcher,ios): integrate upstream multi-user accounts and input remapping (#1826)",
-     "Merge pull request #1822 from LNPANDY/sync/upstream-9b1d34a8098a"
+     "l10n: localize Reassign Players in Mac Controls menu (#1828)"
     ]
    }
   ]
@@ -10473,21 +10473,21 @@
   "branches": []
  },
  "Xc1Ym/LumaNX": {
-  "pushed_at": "2026-12-05T02:46:15Z",
+  "pushed_at": "2026-12-05T09:34:00Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-05T02:46:15Z",
+    "last_commit": "2026-12-05T09:34:00Z",
     "subjects": [
+     "Merge pull request #70 from Xc1Ym/codex/nas-managed-sources-offline",
+     "Integrate NAS source moves with main and verify SMB cleanup",
      "Merge pull request #65 from aniceberg/codex/builtin-app-updater",
      "Merge pull request #67 from aniceberg/codex/retire-superseded-runtimes",
      "Merge pull request #64 from aniceberg/codex/compact-cache-storage",
      "Merge pull request #48 from zhongbiran/fix/dlc-shader-derivation",
      "Merge pull request #69 from Xc1Ym/codex/fix-nxnative-sync-20261205",
-     "Integrate the storage and retention changes before the updater",
-     "Keep runtime cleanup limited to supported local builds",
-     "Integrate the cache compaction PR before runtime cleanup"
+     "Integrate the storage and retention changes before the updater"
     ]
    }
   ]
@@ -10662,12 +10662,12 @@
   "branches": []
  },
  "Carter54git/Greates-Games-Decompilations-List": {
-  "pushed_at": "2026-12-04T17:51:54Z",
+  "pushed_at": "2026-12-05T08:39:58Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T17:51:52Z",
+    "last_commit": "2026-12-05T08:39:57Z",
     "subjects": [
      "Add files via upload",
      "Add files via upload",
@@ -10753,21 +10753,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-04T21:14:01Z",
+  "pushed_at": "2026-12-05T15:05:42Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T20:49:08Z",
+    "last_commit": "2026-12-05T15:05:42Z",
     "subjects": [
+     "Merge pull request #679 from mamcjr/fix/lsfg-slow-frame",
+     "Frame generation: a lone slow frame no longer stops it for a second",
      "Prepare BOTWRecompAndroid 0.6.4-beta",
      "Merge pull request #672 from mamcjr/feat/coop-pc-035",
      "Merge pull request #669 from mamcjr/fix/coop-chest-watch",
      "Co-op: PC mode speaks Savage Wind Co-op 0.3.5; players on the minimap and map, on by default",
      "Co-op: a freed chest keeps its lid up instead of playing a closing AS",
-     "Co-op: a chest locked open for another player closes again when its flag never comes",
-     "Merge pull request #666 from mamcjr/fix/invite-paste",
-     "Menus: a pasted invite comes in whole (it was cut to 31 letters per paste)"
+     "Co-op: a chest locked open for another player closes again when its flag never comes"
     ]
    }
   ]
@@ -10863,11 +10863,11 @@
   ]
  },
  "tib-kpl/d2r-mobile": {
-  "pushed_at": "2026-12-04T08:10:46Z",
+  "pushed_at": "2026-12-05T13:14:26Z",
   "branches": [
    {
     "branch": "main",
-    "ahead": 32,
+    "ahead": 34,
     "behind": 0,
     "files": 69,
     "real_files": 62,
@@ -10882,16 +10882,16 @@
      "dm/ios",
      "dm/tools"
     ],
-    "last_commit": "2026-12-04T08:05:34Z",
+    "last_commit": "2026-12-05T13:06:06Z",
     "subjects": [
+     "Merge remote-tracking branch 'origin/main'",
+     "Merge remote-tracking branch 'upstream/main'",
      "Merge branch 'jhaizhou-ops:main' into main",
      "CI: link dm_port.c into the i18n test",
      "CI: link dm_port.c into the no-xattr test (dm_ga after merge)",
      "Merge upstream/main (keep 1.0.33 profile alongside 1.0.34/1.0.35)",
      "Merge remote-tracking branch 'upstream/main'",
-     "Merge branch 'jhaizhou-ops:main' into main",
-     "Merge branch 'jhaizhou-ops:main' into main",
-     "Fix LANG_N assertion after merge"
+     "Merge branch 'jhaizhou-ops:main' into main"
     ]
    }
   ]
@@ -10969,21 +10969,21 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-05T05:34:57Z",
+  "pushed_at": "2026-12-05T10:57:03Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-27T17:34:21Z",
+    "last_commit": "2026-12-05T10:09:28Z",
     "subjects": [
-     "Up version 0.5.1",
-     "Merge pull request #1436: a mod that ships its own UI layout archive gets the port's 60 fps quick-menu fix and the ultrawide layout made on its copy (mod_layout, default 1) (Unix-Epoch) (#545, #907)",
-     "Merge pull request #1375: on game 1.1.0 a thunderstorm above 30 fps draws its lightning chances scaled by the frame, as on 1.2.1 and 1.4.3 (shenjackyuanjie) (#1287)",
-     "Merge pull request #1406: the PGO helper finds llvm-profdata on PATH when no toolchain is downloaded or given (ICUMADETHIS)",
-     "Merge pull request #1404: sampling reports attribute samples in C++ functions to their own demangled names (ICUMADETHIS)",
-     "Merge pull request #1395: Linux install paths that differ only in case get separate temp folders (ICUMADETHIS)",
-     "Merge task/prrender: FSR keeps the game's tonemap on 1.4.3 so the picture is no longer washed out, frame generation no longer smears the scope's side strips, and staged mirror uploads merge overlapping ranges, from pull requests #1494, #1495 (oHatless) and #1509 (Marjaperse) (#1409)",
-     "Merge task/pr110: game 1.1.0 gets direct mouse, grass range, live shadow range, steady detail and the ability, optref and audio drain sets of 1.2.1 and 1.4.3, from pull requests #1499 to #1505 (Marjaperse) (#751, #606, #1005, #337)"
+     "Version 0.5.2",
+     "Merge task/round1204: six group switches, off by default, make draw preparation cheaper on the render thread (#2, #733)",
+     "Sixteen performance switches become six group switches: TOTK_DRAW_MEMO, TOTK_USNAP_FAST, TOTK_PIPE_KEEP, TOTK_PROG_TRIM, TOTK_BIND_FAST and TOTK_REC_COPY",
+     "ab_summary.py takes the logs of a series and prints each pair's estimate, the order bias and whether the pairs agree",
+     "Revert \"Freeze a 2 MiB region after 8 idle submissions instead of 60 unless a write undid an earlier fast freeze, so write-watch queries stop scanning regions written once and then left alone\"",
+     "Revert \"Keep a region from freezing only while a file read or pool import into it runs instead of for 5 s after it, so the regions a load imports and reads stop sitting in every write-watch query\"",
+     "Revert \"TOTK_FREEZE_FAST=ab switches the fast freeze and the in-flight-only hold of file reads and pool imports with the A/B blocks\"",
+     "Revert \"The write-watch probe accepts the 5 s hold after a file read that TOTK_FREEZE_FAST off keeps\""
     ]
    }
   ]
@@ -12326,7 +12326,7 @@
   "branches": []
  },
  "xyzl1789/d2r-mobile": {
-  "pushed_at": "2026-12-03T11:12:58Z",
+  "pushed_at": "2026-12-05T11:44:30Z",
   "branches": []
  },
  "myzzzqqwa/private4": {
@@ -12432,21 +12432,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-05T07:54:02Z",
+  "pushed_at": "2026-12-05T17:59:47Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-05T07:47:18Z",
+    "last_commit": "2026-12-05T17:57:40Z",
     "subjects": [
-     "Merge fix/merge-release-v0.7.0 into main（gate2）",
-     "translator：翻译器修复清单追加 release 0.7.0 行（release/cut.sh 自动）",
-     "README：致谢名单补 30 人（发版前 tools/thanks_list.py --write，release/cut.sh 自动）",
-     "Merge docs/issue-template-android into main（gate2）",
-     "问题回报模板：设备加「安卓（Beta）」，设备型号写法与装包题注明安卓",
-     "Merge docs/readme-v070-android into main（gate2）",
-     "README：0.7.0 安卓（Beta）开放——标题、平台、0.7.0 新内容、安卓上手步骤、平台表（七语同改）",
-     "Merge notes/v0.7.0-snapdragon into main（gate2）"
+     "Merge contrib/pr2558 into main（gate2）",
+     "Merge feat/diag-phone-app-versions into main（gate2）",
+     "Merge fix/android-panels-closable-2 into main（gate2）",
+     "Merge fix/launcher-android-packedby-object into main（gate2合组）",
+     "Merge fix/launcher-android-export-sheet-same-path into main（gate2合组）",
+     "Merge fix/launcher-android-update-waits-phones into main（gate2合组）",
+     "Merge feat/launcher-android-library-badge into main（gate2）",
+     "游戏库导入契约夹具补桩：android.window 返回回调、View(Context) / 点击、面板「✕ 关闭」文案"
     ]
    }
   ]
@@ -13709,11 +13709,11 @@
   "branches": []
  },
  "kakario777-netizen/d2r-mobile": {
-  "pushed_at": "2026-12-04T17:37:55Z",
+  "pushed_at": "2026-12-05T17:34:40Z",
   "branches": [
    {
     "branch": "yupgoolg",
-    "ahead": 59,
+    "ahead": 61,
     "behind": 112,
     "files": 57,
     "real_files": 56,
@@ -13724,16 +13724,16 @@
      "yg/private.tgz.enc",
      "yg/tools"
     ],
-    "last_commit": "2026-12-04T17:32:44Z",
+    "last_commit": "2026-12-05T17:29:37Z",
     "subjects": [
+     "yg: 패드(컨트롤러) 모드 인벤토리·큐브 화면도 엽굵 배치로",
+     "yg: 개인 창고 5페이지, 「<<」「>>」 첫/끝 페이지 버튼, 페이지 번호 누르면 숫자 입력으로 이동",
      "yg: 인벤토리 진짜 10×8 하나(시스템 격자도 10×8), 숨은 칸·실행 중 剪口 끔",
      "yg: 인벤토리 10×8 하나로(부적 효과는 어디서나), 부적함 없앰. 숨은 아래 8줄은 못 놓게 하고 남은 아이템은 빈 자리로 자동으로 올림",
      "yg: 인벤은 다시 10×8 한 칸 + 「부적함」으로 맞바꿔 보기, 섞임 막는 규칙은 유지(부적함 보는 중엔 위 8줄이 부적 칸, 줍기는 공간 부족)",
      "yg: 인벤 격자는 cellSize 대신 scale 로 줄임(아이템 그림도 같이 작아지게)",
      "yg: 가방·부적 칸 완전 분리 — 10×16 한 화면(위 가방/아래 부적), 경계·부적 칸 규칙, 줍기는 가방만",
-     "yg: 터치 인벤토리 화면을 원본 터치 레이아웃 뼈대 + 엽굵 위치·배경·8줄 격자로(엽굵 PC 파일 통째로는 게임이 버림) [skip ci]",
-     "yg: 아이템 옵션 문자열에 넣던 엽굵 스킬·NPC·UI 키는 우리 표가 쓰는 5개만(나머지는 글자 표 전체를 깨뜨림) [skip ci]",
-     "yg: 문자열 키 영문만, 원본 키의 %자리 수가 바뀐 글자는 원본으로 [skip ci]"
+     "yg: 터치 인벤토리 화면을 원본 터치 레이아웃 뼈대 + 엽굵 위치·배경·8줄 격자로(엽굵 PC 파일 통째로는 게임이 버림) [skip ci]"
     ]
    }
   ]
@@ -13872,21 +13872,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-12-04T04:44:02Z",
+  "pushed_at": "2026-12-05T12:23:45Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T04:44:01Z",
+    "last_commit": "2026-12-05T12:23:44Z",
     "subjects": [
+     "chore: daily refresh 2026-12-05",
      "chore: daily refresh 2026-12-04",
      "chore: daily refresh 2026-12-03",
      "chore: daily refresh 2026-12-01",
      "chore: daily refresh 2026-11-30",
      "chore: daily refresh 2026-11-29",
      "chore: daily refresh 2026-11-28",
-     "chore: daily refresh 2026-11-27",
-     "chore: daily refresh 2026-11-26"
+     "chore: daily refresh 2026-11-27"
     ]
    }
   ]
@@ -14048,6 +14048,19 @@
     "branch": "main",
     "mirror": false,
     "last_commit": "2026-12-03T15:04:59Z",
+    "subjects": [
+     "Initial commit"
+    ]
+   }
+  ]
+ },
+ "wuhen808/anhei": {
+  "pushed_at": "2026-12-05T08:51:57Z",
+  "branches": [
+   {
+    "branch": "main",
+    "mirror": false,
+    "last_commit": "2026-12-05T08:39:23Z",
     "subjects": [
      "Initial commit"
     ]
