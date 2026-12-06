@@ -1951,21 +1951,21 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-05T07:43:20Z",
+  "pushed_at": "2026-12-05T20:27:32Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-05T07:43:19Z",
+    "last_commit": "2026-12-05T20:27:31Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（219 个项目）",
      "chore: 自动同步 Star 地图（219 个项目）",
      "chore: 自动同步 Star 地图（219 个项目）",
      "chore(ci): actions/checkout 升级到 v5（Node 24），消除 Node 20 弃用警告",
      "chore: 自动同步 Star 地图（219 个项目）",
      "fix(ci): 拉取 Star 列表改用 GITHUB_TOKEN 认证，避免匿名 API 限流 403",
      "chore: 自动同步 Star 地图（218 个项目）",
-     "chore: 自动同步 Star 地图（217 个项目）",
-     "chore: 自动同步 Star 地图（216 个项目）"
+     "chore: 自动同步 Star 地图（217 个项目）"
     ]
    }
   ]
@@ -1979,12 +1979,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-05T07:58:12Z",
+  "pushed_at": "2026-12-05T18:07:41Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-05T07:58:11Z",
+    "last_commit": "2026-12-05T18:07:40Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -9495,25 +9495,25 @@
   "branches": []
  },
  "Intorain/d2r-mobile": {
-  "pushed_at": "2026-11-07T18:13:49Z",
+  "pushed_at": "2026-12-05T18:26:00Z",
   "branches": []
  },
  "xinerqu/ns2ios-shell": {
-  "pushed_at": "2026-12-05T17:53:25Z",
+  "pushed_at": "2026-12-05T20:19:18Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-05T17:53:22Z",
+    "last_commit": "2026-12-05T20:19:09Z",
     "subjects": [
+     "release notes: the row v0.0.0054 went out without",
+     "nvn: a typed-output entry point finds its library, and a title ID compares without its case",
+     "packer: the window keeps a build newer than the released one",
+     "packer: --skip-oodle-check no longer claims Oodle cannot be packed",
      "nometal_run: the answer to `xcrun -f metal` is a path, not a list",
      "repo: the 151 files a Windows checkout rewrote inside the object database",
      "release notes: the eight rows this week's commits were missing",
-     "tools/gamedec: ship the runtime inside the exe, because ILC cannot compile what ARMeilleure calls by reflection",
-     "tools/gamedec: the csproj comment held a double hyphen, and MSBuild refuses the whole file",
-     "revert: drop the 673 files BSD cp flattened into the tree",
-     "ci: drop the overlay's trailing slash before cp, so a directory lands as a directory",
-     "tools/gamedec: root the vendored assemblies, because ARMeilleure finds its callees by name"
+     "tools/gamedec: ship the runtime inside the exe, because ILC cannot compile what ARMeilleure calls by reflection"
     ]
    }
   ]
@@ -9539,7 +9539,7 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-05T15:11:59Z",
+  "pushed_at": "2026-12-05T23:32:59Z",
   "branches": [
    {
     "branch": "main",
@@ -10540,13 +10540,15 @@
   ]
  },
  "NicholasDominici/totk-ios": {
-  "pushed_at": "2026-12-05T02:18:47Z",
+  "pushed_at": "2026-12-05T23:30:26Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-05T02:18:44Z",
+    "last_commit": "2026-12-05T23:30:24Z",
     "subjects": [
+     "Lock dynamic left thumbstick center at touchdown (no drag follow)",
+     "iOS: enlarge dynamic left thumbstick (+17%), expand right-half swipe to 50%, and unify Duo layout",
      "iOS: add bespoke Tears of the Kingdom DS-mode controller skin for iPhone Duo",
      "iOS: picture above the controls on a half-folded Duo and in portrait; top-row shoulders ignore side insets",
      "Hold the prepared fallback so an intermittent HUD pane cannot flicker the picture shape",
@@ -11865,21 +11867,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-04T23:59:11Z",
+  "pushed_at": "2026-12-05T23:20:18Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-04T23:59:11Z",
+    "last_commit": "2026-12-05T23:20:17Z",
     "subjects": [
-     "Merge pull request #305 from AksharDP/t3/investigate-fix-issue-171",
-     "Tell the translator the geometry stage's own subgroup size, from the same stage bit the pipeline pins it by.",
-     "Take the c0 storage-table base of each stage from one helper, which vk_c0_fill and ssbo_slot share.",
-     "Prepare geometry shaders at first start, fetch each stage's SPIR-V before its subgroup scan, and cite Ryujinx's InputTopology.",
-     "Map geometry-stage storage buffers through the c0 table vk_c0_fill writes for that stage.",
-     "Run the geometry stage instead of skipping its draws (issue 171).",
-     "Limit the geometry-stage skip to point draws, the only kind the game was seen to make.",
-     "Skip draws whose program has a geometry stage, which the replay does not run (issue 171)."
+     "Merge pull request #310 from AksharDP/t3/prompts-gloss",
+     "Merge remote-tracking branch 'origin/main' into t3/prompts-gloss",
+     "Merge pull request #309 from AksharDP/t3/prompts-pad-rebind",
+     "Merge pull request #308 from AksharDP/t3/prompts-controls-pages",
+     "Merge pull request #307 from AksharDP/t3/fix-issue-306",
+     "Refuse the bound set when its help page directory cannot be listed to clear it.",
+     "Accept only mnu103_ help page names, the ones the cleanup deletes.",
+     "Say that the controls pages follow the keys and controller buttons bound."
     ]
    }
   ]
@@ -12432,21 +12434,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-05T17:59:47Z",
+  "pushed_at": "2026-12-06T00:07:31Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-05T17:57:40Z",
+    "last_commit": "2026-12-05T23:27:31Z",
     "subjects": [
-     "Merge contrib/pr2558 into main（gate2）",
-     "Merge feat/diag-phone-app-versions into main（gate2）",
-     "Merge fix/android-panels-closable-2 into main（gate2）",
-     "Merge fix/launcher-android-packedby-object into main（gate2合组）",
-     "Merge fix/launcher-android-export-sheet-same-path into main（gate2合组）",
-     "Merge fix/launcher-android-update-waits-phones into main（gate2合组）",
-     "Merge feat/launcher-android-library-badge into main（gate2）",
-     "游戏库导入契约夹具补桩：android.window 返回回调、View(Context) / 点击、面板「✕ 关闭」文案"
+     "Merge fix/plock-bg-child-test into main（gate2）",
+     "plock 单测 ⑨：持锁者起后台子进程后退出 / 放锁，等待者立刻拿到（含负对照）",
+     "Merge fix/android-ounce-heap into main（gate2）",
+     "Merge sync/replay-from-harmony into main（gate2）",
+     "回放核心与 S2Harmony 合成一份（graphics/nvn/replay 以 S2Harmony main 481126d388 为准，另并 #357 #358），契约升 v32",
+     "Merge fix/xq-lock-no-park into main（gate2）",
+     "安卓提交锁：争用时先放锁再撤销安全等待登记，不再持着提交锁停驻 / 等核",
+     "Merge fix/welcome-tool-column into main（gate2）"
     ]
    }
   ]
@@ -13709,14 +13711,14 @@
   "branches": []
  },
  "kakario777-netizen/d2r-mobile": {
-  "pushed_at": "2026-12-05T17:34:40Z",
+  "pushed_at": "2026-12-05T19:35:14Z",
   "branches": [
    {
     "branch": "yupgoolg",
-    "ahead": 61,
+    "ahead": 64,
     "behind": 112,
-    "files": 57,
-    "real_files": 56,
+    "files": 60,
+    "real_files": 59,
     "dirs": [
      "dm/android",
      "dm/host",
@@ -13724,16 +13726,16 @@
      "yg/private.tgz.enc",
      "yg/tools"
     ],
-    "last_commit": "2026-12-05T17:29:37Z",
+    "last_commit": "2026-12-05T19:35:12Z",
     "subjects": [
+     "yg: 인벤토리 금화·허리띠를 주머니 아래 오른쪽 띠로(패드 설명 줄에 안 가리게), 터치·패드 둘 다",
+     "yg: 몬스터 저항 감소를 게임 설정 「사용자 지정」 페이지로(앱 버튼 제거)",
+     "yg: 모드 선택을 디아 느낌 화면·디아 버튼으로, 화질 지난 선택 기억, 인원수는 게임 안에서, 난이도는 캐릭터 선택 화면 버튼(실행 중 바로 적용)",
      "yg: 패드(컨트롤러) 모드 인벤토리·큐브 화면도 엽굵 배치로",
      "yg: 개인 창고 5페이지, 「<<」「>>」 첫/끝 페이지 버튼, 페이지 번호 누르면 숫자 입력으로 이동",
      "yg: 인벤토리 진짜 10×8 하나(시스템 격자도 10×8), 숨은 칸·실행 중 剪口 끔",
      "yg: 인벤토리 10×8 하나로(부적 효과는 어디서나), 부적함 없앰. 숨은 아래 8줄은 못 놓게 하고 남은 아이템은 빈 자리로 자동으로 올림",
-     "yg: 인벤은 다시 10×8 한 칸 + 「부적함」으로 맞바꿔 보기, 섞임 막는 규칙은 유지(부적함 보는 중엔 위 8줄이 부적 칸, 줍기는 공간 부족)",
-     "yg: 인벤 격자는 cellSize 대신 scale 로 줄임(아이템 그림도 같이 작아지게)",
-     "yg: 가방·부적 칸 완전 분리 — 10×16 한 화면(위 가방/아래 부적), 경계·부적 칸 규칙, 줍기는 가방만",
-     "yg: 터치 인벤토리 화면을 원본 터치 레이아웃 뼈대 + 엽굵 위치·배경·8줄 격자로(엽굵 PC 파일 통째로는 게임이 버림) [skip ci]"
+     "yg: 인벤은 다시 10×8 한 칸 + 「부적함」으로 맞바꿔 보기, 섞임 막는 규칙은 유지(부적함 보는 중엔 위 8줄이 부적 칸, 줍기는 공간 부족)"
     ]
    }
   ]
@@ -14061,6 +14063,32 @@
     "branch": "main",
     "mirror": false,
     "last_commit": "2026-12-05T08:39:23Z",
+    "subjects": [
+     "Initial commit"
+    ]
+   }
+  ]
+ },
+ "slavich33/gta-v-native-ios": {
+  "pushed_at": "2026-10-30T23:01:25Z",
+  "branches": [
+   {
+    "branch": "main",
+    "mirror": false,
+    "last_commit": "2026-10-30T23:01:11Z",
+    "subjects": [
+     "Publish reviewed native port research source and build tools"
+    ]
+   }
+  ]
+ },
+ "daotunglong1612-tech/sturdy-funicular": {
+  "pushed_at": "2026-12-05T20:13:06Z",
+  "branches": [
+   {
+    "branch": "main",
+    "mirror": false,
+    "last_commit": "2026-12-05T19:37:55Z",
     "subjects": [
      "Initial commit"
     ]
