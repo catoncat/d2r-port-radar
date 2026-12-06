@@ -1771,21 +1771,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-05T07:14:14Z",
+  "pushed_at": "2026-12-06T07:01:15Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-05T07:14:13Z",
+    "last_commit": "2026-12-06T07:01:14Z",
     "subjects": [
+     "radar 2026-12-06",
      "radar 2026-12-05",
      "radar 2026-12-04",
      "radar 2026-12-02",
      "radar 2026-12-01",
      "radar 2026-11-30",
      "radar 2026-11-29",
-     "radar 2026-11-28",
-     "radar 2026-11-27"
+     "radar 2026-11-28"
     ]
    }
   ]
@@ -1871,21 +1871,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-05T17:39:01Z",
+  "pushed_at": "2026-12-06T07:42:30Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-05T17:27:30Z",
+    "last_commit": "2026-12-06T07:41:11Z",
     "subjects": [
-     "game: port Little Nightmares II 1.4",
-     "game: run JoJo's Bizarre Adventure at 60 fps",
-     "nvn/pso: validate pso_skey padding, clear blend_st pad, and clean manifests",
-     "game: port JoJo's Bizarre Adventure All-Star Battle R 2.3.3",
-     "tools/prewarm: import inbox seed lists",
-     "game: default Darkest Dungeon II to 60 fps",
-     "game: port Darkest Dungeon 1.3.0",
-     "gui/mac: use nxnative wordmark on app icon instead of NX"
+     "mac/gui: queue builds and rebuilds",
+     "game/040012F028BC2000: rename MAIN_501 helper in patches.py",
+     "packing/work: keep shader scratch and in-flight staging off exFAT drives",
+     "gfx/nvn: support 2D-array views and skip dummy mismatches in depth feedback",
+     "nvn: retain render targets that share a placement heap",
+     "game: port The Witcher 3 Switch 2 Edition 5.01",
+     "gfx/pso_offline: split oversized pipeline archives into uniformly numbered parts (#3739)",
+     "mac/gui: separate game, build and app folders; rebuild and compare apps (#3753)"
     ]
    }
   ]
@@ -1951,21 +1951,21 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-05T20:27:32Z",
+  "pushed_at": "2026-12-06T07:28:42Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-05T20:27:31Z",
+    "last_commit": "2026-12-06T07:28:40Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（219 个项目）",
      "chore: 自动同步 Star 地图（219 个项目）",
      "chore: 自动同步 Star 地图（219 个项目）",
      "chore: 自动同步 Star 地图（219 个项目）",
      "chore(ci): actions/checkout 升级到 v5（Node 24），消除 Node 20 弃用警告",
      "chore: 自动同步 Star 地图（219 个项目）",
      "fix(ci): 拉取 Star 列表改用 GITHUB_TOKEN 认证，避免匿名 API 限流 403",
-     "chore: 自动同步 Star 地图（218 个项目）",
-     "chore: 自动同步 Star 地图（217 个项目）"
+     "chore: 自动同步 Star 地图（218 个项目）"
     ]
    }
   ]
@@ -1979,12 +1979,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-05T18:07:41Z",
+  "pushed_at": "2026-12-06T00:12:52Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-05T18:07:40Z",
+    "last_commit": "2026-12-06T00:12:51Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -9499,21 +9499,21 @@
   "branches": []
  },
  "xinerqu/ns2ios-shell": {
-  "pushed_at": "2026-12-05T20:19:18Z",
+  "pushed_at": "2026-12-06T05:55:42Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-05T20:19:09Z",
+    "last_commit": "2026-12-06T05:44:02Z",
     "subjects": [
+     "release notes: say plainly that the Metal tools are worth installing",
+     "release notes: the Metal Developer Tools tip comes back to the page",
+     "release notes: the two rows v0.0.0055 describes",
+     "Launcher: the settings page follows its backdrop, redraws when a switch moves, and keeps each game's codes",
      "release notes: the row v0.0.0054 went out without",
      "nvn: a typed-output entry point finds its library, and a title ID compares without its case",
      "packer: the window keeps a build newer than the released one",
-     "packer: --skip-oodle-check no longer claims Oodle cannot be packed",
-     "nometal_run: the answer to `xcrun -f metal` is a path, not a list",
-     "repo: the 151 files a Windows checkout rewrote inside the object database",
-     "release notes: the eight rows this week's commits were missing",
-     "tools/gamedec: ship the runtime inside the exe, because ILC cannot compile what ARMeilleure calls by reflection"
+     "packer: --skip-oodle-check no longer claims Oodle cannot be packed"
     ]
    }
   ]
@@ -9539,21 +9539,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-05T23:32:59Z",
+  "pushed_at": "2026-12-06T07:32:23Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-05T15:09:17Z",
+    "last_commit": "2026-12-06T07:32:20Z",
     "subjects": [
+     "Merge pull request #1836 from LNPANDY/fix/ssl-version-mask",
+     "patches: allow 7-bit API version tag in nn::ssl SslVersion mask",
      "Merge pull request #1833 from LNPANDY/v0lumehi/nxkit-single-hero-badge",
      "fix(launcher): remove duplicate nxkit label from library hero",
      "docs(release): update v1.5.4 release notes and changelog for rc3 (#1832)",
      "fix(fast-refresh): preserve DLC aoc and harden shader_map validation across Mac, Qt, and build-seed (#1831)",
      "fix(ios): inject DM_CONTROL_NACP in shared-shell EngineLaunchPlan (#1830)",
-     "docs(release): update v1.5.4 release notes and changelog for rc2 (#1829)",
-     "queue: edit waiting/retryable builds in place and enqueue from library when staged (#1825)",
-     "l10n: localize Reassign Players in Mac Controls menu (#1828)"
+     "docs(release): update v1.5.4 release notes and changelog for rc2 (#1829)"
     ]
    }
   ]
@@ -10540,16 +10540,16 @@
   ]
  },
  "NicholasDominici/totk-ios": {
-  "pushed_at": "2026-12-05T23:30:26Z",
+  "pushed_at": "2026-12-06T06:58:30Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-05T23:30:24Z",
+    "last_commit": "2026-12-06T06:58:28Z",
     "subjects": [
-     "Lock dynamic left thumbstick center at touchdown (no drag follow)",
-     "iOS: enlarge dynamic left thumbstick (+17%), expand right-half swipe to 50%, and unify Duo layout",
-     "iOS: add bespoke Tears of the Kingdom DS-mode controller skin for iPhone Duo",
+     "Add full gamepad navigation and ZL+ZR+Minus shortcut for Save States",
+     "Add Save States engine and minimal floating bottom-strip UI",
+     "iOS: add generic Duo DS-mode gamepad renderer with remote skin pack cache, +17% anchored dynamic stick, and 50% right-half swipe",
      "iOS: picture above the controls on a half-folded Duo and in portrait; top-row shoulders ignore side insets",
      "Hold the prepared fallback so an intermittent HUD pane cannot flicker the picture shape",
      "Take iOS 27 device motion in the pad view's frame (Duo inner display)",
@@ -10755,21 +10755,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-05T15:05:42Z",
+  "pushed_at": "2026-12-06T02:57:51Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-05T15:05:42Z",
+    "last_commit": "2026-12-06T02:57:50Z",
     "subjects": [
+     "Merge pull request #683 from mamcjr/fix/mali-optional-scalar",
+     "Vulkan: scalarBlockLayout optional (MaliSX2 on Mali-G68 lacks it)",
      "Merge pull request #679 from mamcjr/fix/lsfg-slow-frame",
      "Frame generation: a lone slow frame no longer stops it for a second",
      "Prepare BOTWRecompAndroid 0.6.4-beta",
      "Merge pull request #672 from mamcjr/feat/coop-pc-035",
      "Merge pull request #669 from mamcjr/fix/coop-chest-watch",
-     "Co-op: PC mode speaks Savage Wind Co-op 0.3.5; players on the minimap and map, on by default",
-     "Co-op: a freed chest keeps its lid up instead of playing a closing AS",
-     "Co-op: a chest locked open for another player closes again when its flag never comes"
+     "Co-op: PC mode speaks Savage Wind Co-op 0.3.5; players on the minimap and map, on by default"
     ]
    }
   ]
@@ -12002,21 +12002,21 @@
   ]
  },
  "AurelioB/totk-android": {
-  "pushed_at": "2026-12-03T11:50:09Z",
+  "pushed_at": "2026-12-06T02:02:48Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-03T10:00:11Z",
+    "last_commit": "2026-12-06T01:38:19Z",
     "subjects": [
-     "chore(release): 1.2.0",
-     "docs: document present slack diagnostic cost limits",
-     "feat(gfx): explain unknown present deadline samples",
-     "feat(gfx): add opt-in ordinary present deadline slack stats",
-     "perf(gfx): enable display lock and automatic margin by default",
-     "perf(gfx): adapt display-lock lead to late reservations",
-     "perf(setup): enable display-locked thirty fps on thor",
-     "merge: integrate display-locked clock for thor rollout"
+     "chore(release): 1.3.0",
+     "fix(mods): preserve unreadable journals during discard",
+     "fix(mods): journal discard preservation before moving retained files",
+     "fix(mods): preserve unfinished changes and safely delete linked entries",
+     "fix(mods): keep provenance advisory and authenticate cleanup ownership",
+     "fix(mods): restrict temporary cleanup to validated managed metadata",
+     "fix(mods): reclaim crashed atomic publication temporaries",
+     "fix(mods): secure atomic writes and bound private adoption history"
     ]
    }
   ]
@@ -12434,21 +12434,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-06T00:07:31Z",
+  "pushed_at": "2026-12-06T07:40:04Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-05T23:27:31Z",
+    "last_commit": "2026-12-06T07:39:12Z",
     "subjects": [
-     "Merge fix/plock-bg-child-test into main（gate2）",
-     "plock 单测 ⑨：持锁者起后台子进程后退出 / 放锁，等待者立刻拿到（含负对照）",
-     "Merge fix/android-ounce-heap into main（gate2）",
-     "Merge sync/replay-from-harmony into main（gate2）",
-     "回放核心与 S2Harmony 合成一份（graphics/nvn/replay 以 S2Harmony main 481126d388 为准，另并 #357 #358），契约升 v32",
-     "Merge fix/xq-lock-no-park into main（gate2）",
-     "安卓提交锁：争用时先放锁再撤销安全等待登记，不再持着提交锁停驻 / 等核",
-     "Merge fix/welcome-tool-column into main（gate2）"
+     "Merge fix/land-scaled into main（gate2）",
+     "Merge fix/android-child-python-home into main（gate2）",
+     "Merge fix/win-space-survey-no-rebuild into main（gate2）",
+     "安卓出包：子进程环境白名单放行 PYTHONHOME / PYTHONNOUSERSITE（D-JSCG）",
+     "Merge fix/t2t-msaa-src into main（gate2）",
+     "fix(nvn): land GPU-written content from internal-resolution storages (D-AE6B / #2560)",
+     "Merge diag/apple-pipe-ring into main（gate2）",
+     "fix(nvn): texture copy from a multisample source draws a resolve instead of being dropped"
     ]
    }
   ]
@@ -13711,14 +13711,14 @@
   "branches": []
  },
  "kakario777-netizen/d2r-mobile": {
-  "pushed_at": "2026-12-05T19:35:14Z",
+  "pushed_at": "2026-12-06T06:05:51Z",
   "branches": [
    {
     "branch": "yupgoolg",
-    "ahead": 64,
+    "ahead": 69,
     "behind": 112,
-    "files": 60,
-    "real_files": 59,
+    "files": 61,
+    "real_files": 60,
     "dirs": [
      "dm/android",
      "dm/host",
@@ -13726,16 +13726,16 @@
      "yg/private.tgz.enc",
      "yg/tools"
     ],
-    "last_commit": "2026-12-05T19:35:12Z",
+    "last_commit": "2026-12-06T06:00:41Z",
     "subjects": [
+     "yg: 업데이트 버튼은 모드 선택 화면 오른쪽 아래에만",
+     "yg: 빌드에 Maven Central 거울 추가(429 대비)",
+     "yg: 빌드 다시 돌리기",
+     "yg: 개인 창고 20페이지, 「<<」「>>」·번호 입력 제거(공유 탭처럼 좌우 화살표만), 페이지 글자는 1/20",
+     "yg: 금화·허리띠는 칸 그림과 함께 108 위로(오른쪽 띠 이동은 취소)",
      "yg: 인벤토리 금화·허리띠를 주머니 아래 오른쪽 띠로(패드 설명 줄에 안 가리게), 터치·패드 둘 다",
      "yg: 몬스터 저항 감소를 게임 설정 「사용자 지정」 페이지로(앱 버튼 제거)",
-     "yg: 모드 선택을 디아 느낌 화면·디아 버튼으로, 화질 지난 선택 기억, 인원수는 게임 안에서, 난이도는 캐릭터 선택 화면 버튼(실행 중 바로 적용)",
-     "yg: 패드(컨트롤러) 모드 인벤토리·큐브 화면도 엽굵 배치로",
-     "yg: 개인 창고 5페이지, 「<<」「>>」 첫/끝 페이지 버튼, 페이지 번호 누르면 숫자 입력으로 이동",
-     "yg: 인벤토리 진짜 10×8 하나(시스템 격자도 10×8), 숨은 칸·실행 중 剪口 끔",
-     "yg: 인벤토리 10×8 하나로(부적 효과는 어디서나), 부적함 없앰. 숨은 아래 8줄은 못 놓게 하고 남은 아이템은 빈 자리로 자동으로 올림",
-     "yg: 인벤은 다시 10×8 한 칸 + 「부적함」으로 맞바꿔 보기, 섞임 막는 규칙은 유지(부적함 보는 중엔 위 8줄이 부적 칸, 줍기는 공간 부족)"
+     "yg: 모드 선택을 디아 느낌 화면·디아 버튼으로, 화질 지난 선택 기억, 인원수는 게임 안에서, 난이도는 캐릭터 선택 화면 버튼(실행 중 바로 적용)"
     ]
    }
   ]
@@ -13840,7 +13840,7 @@
   ]
  },
  "Tokaroy/d2r-mobile-1": {
-  "pushed_at": "2026-12-04T02:01:56Z",
+  "pushed_at": "2026-12-06T03:09:39Z",
   "branches": []
  },
  "davidqw/d2r-mobile": {
@@ -14089,6 +14089,32 @@
     "branch": "main",
     "mirror": false,
     "last_commit": "2026-12-05T19:37:55Z",
+    "subjects": [
+     "Initial commit"
+    ]
+   }
+  ]
+ },
+ "qyf522/a-a-a": {
+  "pushed_at": "2026-12-06T06:29:48Z",
+  "branches": [
+   {
+    "branch": "main",
+    "mirror": false,
+    "last_commit": "2026-12-06T06:29:48Z",
+    "subjects": [
+     "Initial commit"
+    ]
+   }
+  ]
+ },
+ "qyf522/q-y-f": {
+  "pushed_at": "2026-12-06T06:16:23Z",
+  "branches": [
+   {
+    "branch": "main",
+    "mirror": false,
+    "last_commit": "2026-12-06T06:16:23Z",
     "subjects": [
      "Initial commit"
     ]
