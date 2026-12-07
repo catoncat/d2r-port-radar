@@ -1771,21 +1771,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-06T07:01:15Z",
+  "pushed_at": "2026-12-07T07:37:58Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-06T07:01:14Z",
+    "last_commit": "2026-12-07T07:37:56Z",
     "subjects": [
+     "radar 2026-12-07",
      "radar 2026-12-06",
      "radar 2026-12-05",
      "radar 2026-12-04",
      "radar 2026-12-02",
      "radar 2026-12-01",
      "radar 2026-11-30",
-     "radar 2026-11-29",
-     "radar 2026-11-28"
+     "radar 2026-11-29"
     ]
    }
   ]
@@ -1871,21 +1871,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-07T00:18:36Z",
+  "pushed_at": "2026-12-07T13:42:54Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-07T00:15:59Z",
+    "last_commit": "2026-12-07T13:42:36Z",
     "subjects": [
-     "docs/ocarina: record #3790 M1 Air Crater hang on efdac60a0a3c",
-     "game: port ELDEN RING Tarnished Edition 1.0.1",
-     "docs/readme: list Cartouche, nxCompile, nxLaunch and Console as community front ends",
-     "gfx/chain: copy 2-entry raw cache refs to helper locals on entry (G13/G14)",
-     "nvn/pso: default dm_sparse_off to true in archives and prewarm keys",
-     "tools/prewarm: import inbox seed lists",
-     "game/fps: default the Ezio Collection's tested programs to 60 fps",
-     "game: port Assassin's Creed The Ezio Collection 1.3"
+     "game: port Hollow Knight: Silksong for Switch 2",
+     "host/audio: complete virtual output discovery and polling open",
+     "chain/split: read Unity Switch 2 shader programs",
+     "packing/nup: read LZ4B codec 2 extents",
+     "game: Pokémon Legends: Z-A records Switch 2 Edition validation",
+     "host/lan: pair discovery peers that share a LocalCommunicationId (#3815)",
+     "tools/tests: isolate disposable regress test repo from global gitignore",
+     "tools/unity_fps: support Unity 2022.3 offset icall tables and enable 60 fps on Dungeons 4"
     ]
    }
   ]
@@ -1951,21 +1951,21 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-06T20:28:53Z",
+  "pushed_at": "2026-12-07T08:05:14Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-06T20:28:52Z",
+    "last_commit": "2026-12-07T08:05:12Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（220 个项目）",
      "chore: 自动同步 Star 地图（220 个项目）",
      "chore: 自动同步 Star 地图（219 个项目）",
      "chore: 自动同步 Star 地图（219 个项目）",
      "chore: 自动同步 Star 地图（219 个项目）",
      "chore: 自动同步 Star 地图（219 个项目）",
      "chore(ci): actions/checkout 升级到 v5（Node 24），消除 Node 20 弃用警告",
-     "chore: 自动同步 Star 地图（219 个项目）",
-     "fix(ci): 拉取 Star 列表改用 GITHUB_TOKEN 认证，避免匿名 API 限流 403"
+     "chore: 自动同步 Star 地图（219 个项目）"
     ]
    }
   ]
@@ -1979,12 +1979,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-06T17:57:54Z",
+  "pushed_at": "2026-12-07T00:20:56Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-06T17:57:53Z",
+    "last_commit": "2026-12-07T00:20:55Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4183,21 +4183,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-06T22:39:08Z",
+  "pushed_at": "2026-12-07T13:25:36Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-06T22:38:56Z",
+    "last_commit": "2026-12-07T13:25:35Z",
     "subjects": [
-     "chore: shader lists from the site's inbox (2026-12-06)",
-     "feat(totk): 蓝图 page: 选择文件 imports a .cai file on this Mac into the running game, as 选择 does a shared one",
-     "fix(cheats): an app whose work folder lost the retail main still gets its rewrite record",
-     "docs(launcher): what's new in 1.2.2",
-     "feat(totk): 蓝图下载和分享 page: 选择 asks where in the game's own history, 导入 says how it went; no file import",
-     "feat(totk): 蓝图 page: 导入 goes straight into the running game, no restart",
-     "fix(totk): 蓝图 page: a share made before the game drew the entry's picture gets it sent once the save has it",
-     "fix(totk): 蓝图 page: an empty game picture is no picture; an entry without one shows the site's picture of the same blueprint"
+     "ci: run Ocarina of Time's own tests (games/oot/tests) in a \"games\" group",
+     "test(oot): three of games/oot/tests follow the code they check again",
+     "test: the source checks of Ocarina of Time's update name its code mod arguments (after de73e529)",
+     "Merge remote-tracking branch 'origin/main' into claude/merge-2353",
+     "diag(lm3): say once when the game asks for a non-premultiplied advanced blend (after PR #2353)",
+     "feat(lm3): MNG Launcher builds 1.4.0 too, and gives the game its Controls page (after PR #2353)",
+     "fix(lm3): the board, the default frame limit and the GPU clock as the review asked (after PR #2353)",
+     "feat(oot): OoT Character Select installs with one click and takes effect at the game's next start"
     ]
    }
   ]
@@ -9499,21 +9499,21 @@
   "branches": []
  },
  "xinerqu/ns2ios-shell": {
-  "pushed_at": "2026-12-06T19:49:58Z",
+  "pushed_at": "2026-12-07T13:37:56Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-06T19:49:44Z",
+    "last_commit": "2026-12-07T13:37:42Z",
     "subjects": [
-     "ios: a game-data page, so the folders a packed-out game leaves behind can be seen and deleted",
-     "packer: a game library page, a status strip that moves, and a resizable window",
-     "packer: a game library page, and a window that resizes",
-     "release notes: the five rows this week's Oodle work was missing",
-     "uepak: an IoStore title's .ucas is copied with its .utoc, and a failed run says why in steps.log",
-     "packer_sync: an overlay line that starts with \"!\" keeps this fork's copy too",
-     "aes, uepak: the last two things that made an Unreal title Mac-only",
-     "Sync the packer's copies with upstream"
+     "packer: the one-game window says the package holds the shell, not the game",
+     "pack: no package carries the game's files, and a source shader entry compiles",
+     "nvn: the refl patch the last commit left behind (check_tree found no patch for the ~ entry)",
+     "nvn: a handle traced to no slot keeps its fallback, so RESONANCE reflects again",
+     "hle_svc: the app pool default reads the profile constant, not the accessor it feeds",
+     "release notes: the five rows this move and the two front ends were missing",
+     "Move the patch base to ba97cd07: 160 commits, the macOS front end stays out",
+     "library: the data page gets a chip beside Settings and Cheats, not a small word in the corner"
     ]
    }
   ]
@@ -9539,21 +9539,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-06T23:40:59Z",
+  "pushed_at": "2026-12-07T09:42:51Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-06T23:01:53Z",
+    "last_commit": "2026-12-07T06:32:06Z",
     "subjects": [
+     "fix(patches): resolve all 74 pending_teardown statics in 0041 teardown (#1859)",
      "refactor(patches): externalize fork docs/settings.md entries into patches/fork_settings.md (#1855)",
      "refactor(patches): bind 0053 pipeline args via signature and add AST scope gate (#1852)",
      "feat(win): resolve spaceless ASCII path for Windows iPhoneOS SDK (#1851)",
      "feat(tools): add static teardown coverage gate for core engine files (#1854)",
      "fix(win): intercept direct metal.exe/metallib.exe calls and strip spaced -isysroot (#1850)",
      "fix(fast-refresh): discover DLC aoc inside macOS .app AddOnContent.bundle (#1853)",
-     "Sync engine to upstream 100a5f2fe9e5 and adapt Mac keyboard player mode (#1846)",
-     "docs(release): update v1.5.4 release notes and changelog for rc5 (#1843)"
+     "Sync engine to upstream 100a5f2fe9e5 and adapt Mac keyboard player mode (#1846)"
     ]
    }
   ]
@@ -10142,7 +10142,7 @@
   ]
  },
  "cxu/d2r-mobile": {
-  "pushed_at": "2026-12-03T09:20:38Z",
+  "pushed_at": "2026-12-07T10:27:04Z",
   "branches": []
  },
  "oneforoneofone/d2r-mobile": {
@@ -10196,95 +10196,24 @@
   ]
  },
  "moongrant/d2r-mobile": {
-  "pushed_at": "2026-12-04T09:08:42Z",
+  "pushed_at": "2026-12-07T06:12:00Z",
   "branches": [
    {
-    "branch": "android-red-zone",
-    "ahead": 358,
-    "behind": 160,
-    "files": 225,
-    "real_files": 186,
-    "dirs": [
-     "dm/android",
-     "dm/gfx",
-     "dm/host",
-     "dm/i18n",
-     "dm/ios",
-     "dm/tools",
-     "dm/verify"
-    ],
-    "last_commit": "2026-10-22T00:22:21Z",
-    "subjects": [
-     "Rewriter, Android target: keep nothing below sp in rewrite blocks",
-     "Rewrite verification: equiv.py checks Android outputs and reads below sp",
-     "Notes: first-play stutter, background builds and the warm-up seed",
-     "Vulkan shader bundles: build the 4 query kernels from source",
-     "Vulkan shader bundles: biglawine's XGS1 packer and query-kernel source",
-     "test_mac_features: define DM_PHONE in the synthetic autobuff source",
-     "gen_assets: reuse fresh full assets for overlay-only requests; keep .pyc out of the stamp",
-     "Mac/iOS: give mtl_event_read an empty weak definition"
-    ]
-   },
-   {
-    "branch": "feat/android-async-nvn-and-completion-wait",
+    "branch": "perf/android-sd8g3-energy-adpf-60hz",
     "ahead": 1,
     "behind": 0,
-    "files": 4,
-    "real_files": 4,
-    "dirs": [
-     "dm/android",
-     "dm/gfx"
-    ],
-    "last_commit": "2026-12-04T03:28:49Z",
-    "subjects": [
-     "android: enable async NVN translation and completion-aware fence waits"
-    ]
-   },
-   {
-    "branch": "feat/android-async-pipelines-default",
-    "ahead": 1,
-    "behind": 0,
-    "files": 1,
-    "real_files": 1,
+    "files": 2,
+    "real_files": 2,
     "dirs": [
      "dm/android"
     ],
-    "last_commit": "2026-12-04T04:37:13Z",
+    "last_commit": "2026-12-07T06:11:57Z",
     "subjects": [
-     "android: enable DM_GFX_ASYNC_PIPELINES by default to eliminate first-seen effect hitches"
+     "perf(android): multi-cluster energy scheduler, plain ADPF, 60 Hz panel lock & 1:1 vkCmdCopyImage"
     ]
    },
    {
-    "branch": "feat/android-async-present-queue",
-    "ahead": 1,
-    "behind": 0,
-    "files": 3,
-    "real_files": 3,
-    "dirs": [
-     "dm/android",
-     "dm/gfx"
-    ],
-    "last_commit": "2026-12-04T04:36:23Z",
-    "subjects": [
-     "android: offload vkQueuePresentKHR to async thread with dedicated present queue"
-    ]
-   },
-   {
-    "branch": "feat/android-vk-display-timing",
-    "ahead": 1,
-    "behind": 0,
-    "files": 1,
-    "real_files": 1,
-    "dirs": [
-     "dm/android"
-    ],
-    "last_commit": "2026-12-04T07:34:03Z",
-    "subjects": [
-     "feat(android): pace presents with VK_GOOGLE_display_timing PLL"
-    ]
-   },
-   {
-    "branch": "feat/vk-warm-compute-shaders",
+    "branch": "perf/vulkan-adreno-noload-barriers-crc32",
     "ahead": 1,
     "behind": 0,
     "files": 1,
@@ -10292,165 +10221,9 @@
     "dirs": [
      "dm/gfx"
     ],
-    "last_commit": "2026-12-04T08:28:07Z",
+    "last_commit": "2026-12-07T06:11:57Z",
     "subjects": [
-     "perf(vulkan): pre-rewrite compute shaders in warm workers"
-    ]
-   },
-   {
-    "branch": "fix/adreno-subgroup-import",
-    "ahead": 1,
-    "behind": 145,
-    "files": 5,
-    "real_files": 3,
-    "dirs": [
-     "dm/gfx",
-     "dm/tools"
-    ],
-    "last_commit": "2026-10-26T15:34:54Z",
-    "subjects": [
-     "Android: add opt-in all-stage subgroup helper inlining"
-    ]
-   },
-   {
-    "branch": "fix/vk-copy-b2t-upload-and-image-index",
-    "ahead": 2,
-    "behind": 0,
-    "files": 1,
-    "real_files": 1,
-    "dirs": [
-     "dm/gfx"
-    ],
-    "last_commit": "2026-12-04T01:34:50Z",
-    "subjects": [
-     "vk: maintain image_index incrementally instead of rebuilding on each image change",
-     "vk: defer partial copy_texture_buffer upload until after guest_texture_write"
-    ]
-   },
-   {
-    "branch": "fix/vk-ui-shift-desc-memo",
-    "ahead": 1,
-    "behind": 0,
-    "files": 1,
-    "real_files": 1,
-    "dirs": [
-     "dm/gfx"
-    ],
-    "last_commit": "2026-12-04T02:20:06Z",
-    "subjects": [
-     "vk: keep desc_memo active and cache shifted UI projection UBO under true fullscreen"
-    ]
-   },
-   {
-    "branch": "perf/android-aaudio-buffer-size",
-    "ahead": 1,
-    "behind": 0,
-    "files": 1,
-    "real_files": 1,
-    "dirs": [
-     "dm/host"
-    ],
-    "last_commit": "2026-12-04T09:08:40Z",
-    "subjects": [
-     "perf(android): request AAudio exclusive mode and 2-burst buffer size"
-    ]
-   },
-   {
-    "branch": "perf/android-touch-overlay-rendernode",
-    "ahead": 1,
-    "behind": 0,
-    "files": 1,
-    "real_files": 1,
-    "dirs": [
-     "dm/android"
-    ],
-    "last_commit": "2026-12-04T04:38:52Z",
-    "subjects": [
-     "android: cache static TouchOverlay HUD in RenderNode and throttle joystick thumb redraws"
-    ]
-   },
-   {
-    "branch": "perf/android-unbuffered-touch",
-    "ahead": 1,
-    "behind": 0,
-    "files": 1,
-    "real_files": 1,
-    "dirs": [
-     "dm/android"
-    ],
-    "last_commit": "2026-12-04T09:08:30Z",
-    "subjects": [
-     "perf(android): enable unbuffered touch dispatch on TouchOverlay"
-    ]
-   },
-   {
-    "branch": "perf/vk-desc-static-gen-fast-path",
-    "ahead": 1,
-    "behind": 0,
-    "files": 1,
-    "real_files": 1,
-    "dirs": [
-     "dm/gfx"
-    ],
-    "last_commit": "2026-12-04T07:34:17Z",
-    "subjects": [
-     "perf(vk): O(1) static-generation fast path for descriptors() memo_front"
-    ]
-   },
-   {
-    "branch": "perf/vk-early-pipe-memo-and-lean-draw",
-    "ahead": 1,
-    "behind": 0,
-    "files": 1,
-    "real_files": 1,
-    "dirs": [
-     "dm/gfx"
-    ],
-    "last_commit": "2026-12-04T04:38:02Z",
-    "subjects": [
-     "vulkan: short-circuit pipe_memo before pipeline state build and streamline draw/desc_memo hot paths"
-    ]
-   },
-   {
-    "branch": "perf/vk-flat-snapshot-and-memo-image-prep",
-    "ahead": 1,
-    "behind": 0,
-    "files": 1,
-    "real_files": 1,
-    "dirs": [
-     "dm/gfx"
-    ],
-    "last_commit": "2026-12-04T03:29:27Z",
-    "subjects": [
-     "vulkan: use flat epoch snapshot table and direct desc_memo image prepare"
-    ]
-   },
-   {
-    "branch": "perf/vk-image-memory-pool",
-    "ahead": 1,
-    "behind": 0,
-    "files": 1,
-    "real_files": 1,
-    "dirs": [
-     "dm/gfx"
-    ],
-    "last_commit": "2026-12-04T09:07:51Z",
-    "subjects": [
-     "perf(vulkan): sub-allocate <=1 MB images from 4 MB device-local slabs"
-    ]
-   },
-   {
-    "branch": "perf/vk-warm-prepared-shaders",
-    "ahead": 1,
-    "behind": 0,
-    "files": 1,
-    "real_files": 1,
-    "dirs": [
-     "dm/gfx"
-    ],
-    "last_commit": "2026-12-04T09:08:13Z",
-    "subjects": [
-     "perf(vulkan): pre-analyse shaders and reuse VkShaderModule from warm workers"
+     "perf(vulkan): GMEM noload folded clears, on-demand occlusion, narrow barriers & ARMv8 CRC32C"
     ]
    }
   ]
@@ -10473,21 +10246,21 @@
   "branches": []
  },
  "Xc1Ym/LumaNX": {
-  "pushed_at": "2026-12-05T09:34:00Z",
+  "pushed_at": "2026-12-07T09:05:07Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-05T09:34:00Z",
+    "last_commit": "2026-12-07T09:00:09Z",
     "subjects": [
+     "chore: sync tested nxnative snapshot",
+     "Merge pull request #72 from Xc1Ym/codex/restore-derived-profile-59",
+     "Merge pull request #71 from Xc1Ym/codex/fix-nxnative-sync-20261207",
+     "Localize the derived game memory check",
+     "Restore derived profiles for nxnative address region checks",
+     "Keep engine sync tests compatible with upstream tools and focus pause",
      "Merge pull request #70 from Xc1Ym/codex/nas-managed-sources-offline",
-     "Integrate NAS source moves with main and verify SMB cleanup",
-     "Merge pull request #65 from aniceberg/codex/builtin-app-updater",
-     "Merge pull request #67 from aniceberg/codex/retire-superseded-runtimes",
-     "Merge pull request #64 from aniceberg/codex/compact-cache-storage",
-     "Merge pull request #48 from zhongbiran/fix/dlc-shader-derivation",
-     "Merge pull request #69 from Xc1Ym/codex/fix-nxnative-sync-20261205",
-     "Integrate the storage and retention changes before the updater"
+     "Integrate NAS source moves with main and verify SMB cleanup"
     ]
    }
   ]
@@ -10540,21 +10313,21 @@
   ]
  },
  "NicholasDominici/totk-ios": {
-  "pushed_at": "2026-12-06T23:09:10Z",
+  "pushed_at": "2026-12-07T01:48:46Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-06T23:09:09Z",
+    "last_commit": "2026-12-07T01:48:45Z",
     "subjects": [
+     "Keep iOS present viewport filling gameView during loading-screen aspect fallback",
+     "Mount Save States as pass-through child VC so DS Mode & touch gamepad stay interactive",
+     "Add --romfs separate slim ZIP32 IPA mode for SideStore/AltStore/Sideloadly (Fixes #1)",
+     "Move installation section to second position in README",
+     "Fix publication history audit, harden Free Apple ID sideloading, and polish README",
      "Redesign in-game Save States UI with frosted-glass bottom dock and gliding focus ring",
      "Match folded Duo gamepad layout to unfolded vertical edges with 15% smaller thumbstick",
-     "Fix cold-boot save-state load on iOS (observer stack & HLE pause guard)",
-     "Fix savestate GPU ripple start timing and iOS Playback AVAudioSession",
-     "Metal GPU liquid-refraction load ripple with Siri iridescent pulse",
-     "Port Save States v3/v4 engine (cold-boot disk persistence, fixed VAs, NVN/Metal + audio/FS/thread world restore) & iOS overlay animations",
-     "Add full gamepad navigation and ZL+ZR+Minus shortcut for Save States",
-     "Add Save States engine and minimal floating bottom-strip UI"
+     "Fix cold-boot save-state load on iOS (observer stack & HLE pause guard)"
     ]
    }
   ]
@@ -10971,7 +10744,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-06T11:21:40Z",
+  "pushed_at": "2026-12-07T10:03:10Z",
   "branches": [
    {
     "branch": "main",
@@ -11506,21 +11279,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-06T22:33:45Z",
+  "pushed_at": "2026-12-07T04:11:43Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-06T22:33:44Z",
+    "last_commit": "2026-12-07T04:11:42Z",
     "subjects": [
-     "Merge pull request #369 from TechnoOerba/pr/enemy-index",
-     "Merge pull request #379 from TechnoOerba/pr/test-game-state",
-     "Merge pull request #364 from TechnoOerba/pr/thread-exit-cfg",
-     "Merge pull request #371 from TechnoOerba/fix/cheat-register-log",
-     "Merge pull request #162 from GJJS/contrib/performance-overlay-scale",
-     "Merge pull request #385 from TechnoOerba/pr/ci-push-triggers",
-     "Add the changelog entry for #385",
-     "Run the push-triggered test workflows on master and ci/ tags only"
+     "Merge pull request #374 from TechnoOerba/pr/mod-ids",
+     "Say how the region map and map pieces meet the numbers handed out",
+     "Merge master into pr/mod-ids",
+     "Merge pull request #373 from TechnoOerba/pr/map-pieces",
+     "Merge pull request #394 from TechnoOerba/pr/pr-slicing",
+     "Rename a region's set table with its region when the hand-out moves it",
+     "Map pieces: a patch beside the mod's own pieces is a note, and only mods with map files are looked at",
+     "Merge master into pr/mod-ids"
     ]
    }
   ]
@@ -12434,21 +12207,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-06T23:54:34Z",
+  "pushed_at": "2026-12-07T13:39:48Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-06T23:53:54Z",
+    "last_commit": "2026-12-07T13:36:05Z",
     "subjects": [
-     "Merge fix/dsh-win-progress-io2 into main（gate2）",
-     "Merge fix/feedback-restart-held-views into main（gate2）",
-     "Merge fix/android-route-jobs-notests into main（gate2）",
-     "fix(dsh): 出库热缓存时不再像卡住：准备段与拿来的批计进度，变体改写单独计数",
-     "Merge fix/devpush-tree-ops into main（gate2）",
-     "android 钩子路由：pack/jobs/ 不含 tests/（只改出包单测不再触发安卓 8 键）",
-     "s2a-devpush：get-tree 连空目录一起建，新增 ls-tree / put-list，mkdir 可一次多个",
-     "Revert \"Merge fix/dsh-win-progress-io into main（gate2）\"（gate2 守望自动撤回）"
+     "Merge fix/mem-admit-treelock-1207 into main（gate2）",
+     "mem_admit: lock the job's worktree from enqueue to exit",
+     "Merge fix/bind-part-anchor-2684 into main（gate2）",
+     "Merge fix/install-speed-3b into main（gate2）",
+     "Merge fix/replay-settle-sync into main（gate2）",
+     "bind_part_mutation_test：锚点跟上 #2684 的部分沿用判据",
+     "replay: 等写回单测改为确认进入等待再发完成；变异测试失败带出全部红行",
+     "adoptProduct 跳过判定认库里现状（ios.pack），不认收包时的资源包号"
     ]
    }
   ]
@@ -13562,13 +13335,14 @@
   ]
  },
  "AIshihzong/awesome-switch-recomp": {
-  "pushed_at": "2026-11-30T13:39:05Z",
+  "pushed_at": "2026-12-07T13:23:30Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-30T13:39:04Z",
+    "last_commit": "2026-12-07T13:23:29Z",
     "subjects": [
+     "Refresh star counts",
      "Refresh star counts",
      "Refresh star counts",
      "Refresh star counts",
@@ -14117,6 +13891,49 @@
     "last_commit": "2026-12-06T06:16:23Z",
     "subjects": [
      "Initial commit"
+    ]
+   }
+  ]
+ },
+ "Sileec/Fork-d2r-mobile": {
+  "pushed_at": "2026-12-07T09:45:24Z",
+  "branches": []
+ },
+ "aznikline/d2r-mobile": {
+  "pushed_at": "2026-12-07T07:34:18Z",
+  "branches": [
+   {
+    "branch": "main",
+    "ahead": 1,
+    "behind": 176,
+    "files": 1,
+    "real_files": 1,
+    "dirs": [
+     "dm/harmony"
+    ],
+    "last_commit": "2026-12-07T07:32:11Z",
+    "subjects": [
+     "HarmonyOS: track the unified oh-package lockfile"
+    ]
+   }
+  ]
+ },
+ "NicholasDominici/oot-ios": {
+  "pushed_at": "2026-12-07T06:17:22Z",
+  "branches": [
+   {
+    "branch": "main",
+    "mirror": false,
+    "last_commit": "2026-12-07T06:12:11Z",
+    "subjects": [
+     "Default DM_FPS_TARGET to each game's max frame rate (120 fps for OOT)",
+     "Optimize frame generation kernels, enable 120 Hz framegen and OOT 120 fps support",
+     "Mount Save States as pass-through child VC so DS Mode & touch gamepad stay interactive",
+     "Move installation section to second position in README",
+     "Fix host/gfx/docs CI checks and polish AltStore/Sideloadly README",
+     "Redesign in-game Save States UI with frosted-glass bottom dock and gliding focus ring",
+     "Match folded Duo gamepad layout to unfolded vertical edges with 15% smaller thumbstick",
+     "Fix OOT save Jetsam OOM and enable cold-boot save-state loading on iOS"
     ]
    }
   ]
