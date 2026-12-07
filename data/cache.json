@@ -1871,21 +1871,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-06T17:46:52Z",
+  "pushed_at": "2026-12-07T00:18:36Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-06T17:43:32Z",
+    "last_commit": "2026-12-07T00:15:59Z",
     "subjects": [
-     "game: port Assassin's Creed The Ezio Collection 1.3",
-     "tools/tests: disable MSBuild build servers in parallel test runs",
-     "game: Dicevaders defaults to 60 fps",
-     "tools/decomp: share zstd and lz4 block decompression helpers",
-     "game: Dicevaders 1.0.1 profile",
-     "game: default StarVaders to 60 fps",
-     "game: The Wolf Among Us Remastered 1.0.1 port",
-     "game: port StarVaders 1.0.3"
+     "docs/ocarina: record #3790 M1 Air Crater hang on efdac60a0a3c",
+     "game: port ELDEN RING Tarnished Edition 1.0.1",
+     "docs/readme: list Cartouche, nxCompile, nxLaunch and Console as community front ends",
+     "gfx/chain: copy 2-entry raw cache refs to helper locals on entry (G13/G14)",
+     "nvn/pso: default dm_sparse_off to true in archives and prewarm keys",
+     "tools/prewarm: import inbox seed lists",
+     "game/fps: default the Ezio Collection's tested programs to 60 fps",
+     "game: port Assassin's Creed The Ezio Collection 1.3"
     ]
    }
   ]
@@ -1951,21 +1951,21 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-06T07:28:42Z",
+  "pushed_at": "2026-12-06T20:28:53Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-06T07:28:40Z",
+    "last_commit": "2026-12-06T20:28:52Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（220 个项目）",
      "chore: 自动同步 Star 地图（219 个项目）",
      "chore: 自动同步 Star 地图（219 个项目）",
      "chore: 自动同步 Star 地图（219 个项目）",
      "chore: 自动同步 Star 地图（219 个项目）",
      "chore(ci): actions/checkout 升级到 v5（Node 24），消除 Node 20 弃用警告",
      "chore: 自动同步 Star 地图（219 个项目）",
-     "fix(ci): 拉取 Star 列表改用 GITHUB_TOKEN 认证，避免匿名 API 限流 403",
-     "chore: 自动同步 Star 地图（218 个项目）"
+     "fix(ci): 拉取 Star 列表改用 GITHUB_TOKEN 认证，避免匿名 API 限流 403"
     ]
    }
   ]
@@ -1979,12 +1979,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-06T07:44:43Z",
+  "pushed_at": "2026-12-06T17:57:54Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-06T07:44:41Z",
+    "last_commit": "2026-12-06T17:57:53Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4183,21 +4183,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-06T17:34:32Z",
+  "pushed_at": "2026-12-06T22:39:08Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-06T17:34:13Z",
+    "last_commit": "2026-12-06T22:38:56Z",
     "subjects": [
+     "chore: shader lists from the site's inbox (2026-12-06)",
+     "feat(totk): 蓝图 page: 选择文件 imports a .cai file on this Mac into the running game, as 选择 does a shared one",
+     "fix(cheats): an app whose work folder lost the retail main still gets its rewrite record",
      "docs(launcher): what's new in 1.2.2",
      "feat(totk): 蓝图下载和分享 page: 选择 asks where in the game's own history, 导入 says how it went; no file import",
      "feat(totk): 蓝图 page: 导入 goes straight into the running game, no restart",
      "fix(totk): 蓝图 page: a share made before the game drew the entry's picture gets it sent once the save has it",
-     "fix(totk): 蓝图 page: an empty game picture is no picture; an entry without one shows the site's picture of the same blueprint",
-     "feat(totk): 蓝图 page: blueprints shared on the site, chosen and imported to a chosen place; my history shared from here",
-     "feat(mods): mods made for older versions read with TkSharp's tables; every language gets a mod's new text",
-     "feat(totk): 角色替换 page: one in use per category, parts, resume, what to wear; the tab hidden for now"
+     "fix(totk): 蓝图 page: an empty game picture is no picture; an entry without one shows the site's picture of the same blueprint"
     ]
    }
   ]
@@ -9499,21 +9499,21 @@
   "branches": []
  },
  "xinerqu/ns2ios-shell": {
-  "pushed_at": "2026-12-06T12:39:11Z",
+  "pushed_at": "2026-12-06T19:49:58Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-06T12:27:23Z",
+    "last_commit": "2026-12-06T19:49:44Z",
     "subjects": [
+     "ios: a game-data page, so the folders a packed-out game leaves behind can be seen and deleted",
+     "packer: a game library page, a status strip that moves, and a resizable window",
+     "packer: a game library page, and a window that resizes",
      "release notes: the five rows this week's Oodle work was missing",
      "uepak: an IoStore title's .ucas is copied with its .utoc, and a failed run says why in steps.log",
      "packer_sync: an overlay line that starts with \"!\" keeps this fork's copy too",
      "aes, uepak: the last two things that made an Unreal title Mac-only",
-     "Sync the packer's copies with upstream",
-     "aes: the same block cipher through CNG on Windows, so an encrypted Unreal pak index opens here",
-     "uepak: an Unreal title's Oodle shaders are decoded here, so RESONANCE and OCTOPATH 0 pack on Windows",
-     "release notes: say plainly that the Metal tools are worth installing"
+     "Sync the packer's copies with upstream"
     ]
    }
   ]
@@ -9539,21 +9539,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-06T17:52:48Z",
+  "pushed_at": "2026-12-06T23:40:59Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-06T17:52:39Z",
+    "last_commit": "2026-12-06T23:01:53Z",
     "subjects": [
+     "refactor(patches): externalize fork docs/settings.md entries into patches/fork_settings.md (#1855)",
+     "refactor(patches): bind 0053 pipeline args via signature and add AST scope gate (#1852)",
+     "feat(win): resolve spaceless ASCII path for Windows iPhoneOS SDK (#1851)",
+     "feat(tools): add static teardown coverage gate for core engine files (#1854)",
      "fix(win): intercept direct metal.exe/metallib.exe calls and strip spaced -isysroot (#1850)",
      "fix(fast-refresh): discover DLC aoc inside macOS .app AddOnContent.bundle (#1853)",
      "Sync engine to upstream 100a5f2fe9e5 and adapt Mac keyboard player mode (#1846)",
-     "docs(release): update v1.5.4 release notes and changelog for rc5 (#1843)",
-     "Merge pull request #1842 from LNPANDY/fix/grounded-audio-and-uemalloc",
-     "Merge pull request #1836 from LNPANDY/fix/ssl-version-mask",
-     "patches: re-signal AudioOut release event and add tiny uemalloc freed ring",
-     "patches: allow 7-bit API version tag in nn::ssl SslVersion mask"
+     "docs(release): update v1.5.4 release notes and changelog for rc5 (#1843)"
     ]
    }
   ]
@@ -10540,21 +10540,21 @@
   ]
  },
  "NicholasDominici/totk-ios": {
-  "pushed_at": "2026-12-06T11:04:01Z",
+  "pushed_at": "2026-12-06T23:09:10Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-06T11:04:00Z",
+    "last_commit": "2026-12-06T23:09:09Z",
     "subjects": [
+     "Redesign in-game Save States UI with frosted-glass bottom dock and gliding focus ring",
+     "Match folded Duo gamepad layout to unfolded vertical edges with 15% smaller thumbstick",
+     "Fix cold-boot save-state load on iOS (observer stack & HLE pause guard)",
      "Fix savestate GPU ripple start timing and iOS Playback AVAudioSession",
      "Metal GPU liquid-refraction load ripple with Siri iridescent pulse",
      "Port Save States v3/v4 engine (cold-boot disk persistence, fixed VAs, NVN/Metal + audio/FS/thread world restore) & iOS overlay animations",
      "Add full gamepad navigation and ZL+ZR+Minus shortcut for Save States",
-     "Add Save States engine and minimal floating bottom-strip UI",
-     "iOS: add generic Duo DS-mode gamepad renderer with remote skin pack cache, +17% anchored dynamic stick, and 50% right-half swipe",
-     "iOS: picture above the controls on a half-folded Duo and in portrait; top-row shoulders ignore side insets",
-     "Hold the prepared fallback so an intermittent HUD pane cannot flicker the picture shape"
+     "Add Save States engine and minimal floating bottom-strip UI"
     ]
    }
   ]
@@ -11506,21 +11506,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-04T20:02:29Z",
+  "pushed_at": "2026-12-06T22:33:45Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-04T20:02:28Z",
+    "last_commit": "2026-12-06T22:33:44Z",
     "subjects": [
-     "Merge pull request #356 from TechnoOerba/pr/cheat-clash",
-     "Merge pull request #355 from TechnoOerba/pr/battle-music",
-     "Merge pull request #358 from TechnoOerba/pr/release-notes-merge-lines",
-     "Merge remote-tracking branch 'origin/master' into pr/battle-music",
-     "Merge pull request #338 from TechnoOerba/pr/regions",
-     "Fit a cheat's whole clash list in the description pane",
-     "Address the review of the clashing cheats",
-     "Merge pull request #339 from TechnoOerba/fix/mod-state-patch-guard"
+     "Merge pull request #369 from TechnoOerba/pr/enemy-index",
+     "Merge pull request #379 from TechnoOerba/pr/test-game-state",
+     "Merge pull request #364 from TechnoOerba/pr/thread-exit-cfg",
+     "Merge pull request #371 from TechnoOerba/fix/cheat-register-log",
+     "Merge pull request #162 from GJJS/contrib/performance-overlay-scale",
+     "Merge pull request #385 from TechnoOerba/pr/ci-push-triggers",
+     "Add the changelog entry for #385",
+     "Run the push-triggered test workflows on master and ci/ tags only"
     ]
    }
   ]
@@ -11867,21 +11867,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-06T17:50:52Z",
+  "pushed_at": "2026-12-06T18:25:56Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-06T17:05:34Z",
+    "last_commit": "2026-12-06T18:25:56Z",
     "subjects": [
-     "Merge pull request #316 from AksharDP/t3/draws-culled-stat",
-     "Merge pull request #315 from AksharDP/t3/menu-lang-static-name",
-     "Name the file of menu_text_lang in the menu probe's comment",
-     "Count draws the game culls apart from draws the replay skips",
-     "Return the catalog's language name from ui_text_menu_lang",
-     "Merge pull request #314 from ShannoonRuaaa/fix/runtime-archiver",
-     "Merge pull request #313 from ShannoonRuaaa/fix/skipped-draw-stats",
-     "Merge pull request #312 from ShannoonRuaaa/fix/shader-failure-stats"
+     "Merge pull request #317 from AksharDP/t3/translation-mod-support",
+     "Check the prompt files for mod conflicts without picking the prompt set at boot",
+     "Count prompt-file and code conflicts the way the game uses them, skip pack 5 for mod text, and pick the Yuzu-layout mod folder by name",
+     "Count mod conflicts only between installed packs, and give a tie at a contested code site to the earlier patch file",
+     "Merge remote-tracking branch 'origin/main' into t3/translation-mod-support",
+     "Let the Mods tab's order decide an instruction two mods' code patches change",
+     "Let the Mods tab's order decide a file mods put under different packs",
+     "Keep pack precedence and language detection with the new mod layouts"
     ]
    }
   ]
@@ -12434,21 +12434,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-06T17:56:11Z",
+  "pushed_at": "2026-12-06T23:54:34Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-06T17:55:13Z",
+    "last_commit": "2026-12-06T23:53:54Z",
     "subjects": [
-     "Merge feat/vk-container-identity into main（gate2）",
-     "Merge fix/vt-h264-dpb-refs into main（gate2）",
-     "vk 测试容器带身份标签：发起者 S2A_OWNER、run.sh pid、源目录、源 HEAD（只留身份、不拦），机器巡查据此点名谁起的容器",
-     "Merge fix/red-summary-test-env into main（gate2）",
-     "red_summary_test 不继承门禁守护的 GATE_RED_FULL：各用例自己点名设",
-     "Merge fix/ro-stub-scan-past-early-ret into main（gate2）",
-     "Merge contrib/pr2483 into main（gate2）",
-     "Merge fix/gate-red-full into main（gate2）"
+     "Merge fix/dsh-win-progress-io2 into main（gate2）",
+     "Merge fix/feedback-restart-held-views into main（gate2）",
+     "Merge fix/android-route-jobs-notests into main（gate2）",
+     "fix(dsh): 出库热缓存时不再像卡住：准备段与拿来的批计进度，变体改写单独计数",
+     "Merge fix/devpush-tree-ops into main（gate2）",
+     "android 钩子路由：pack/jobs/ 不含 tests/（只改出包单测不再触发安卓 8 键）",
+     "s2a-devpush：get-tree 连空目录一起建，新增 ls-tree / put-list，mkdir 可一次多个",
+     "Revert \"Merge fix/dsh-win-progress-io into main（gate2）\"（gate2 守望自动撤回）"
     ]
    }
   ]
@@ -13711,11 +13711,11 @@
   "branches": []
  },
  "kakario777-netizen/d2r-mobile": {
-  "pushed_at": "2026-12-06T17:25:26Z",
+  "pushed_at": "2026-12-06T18:05:39Z",
   "branches": [
    {
     "branch": "yupgoolg",
-    "ahead": 72,
+    "ahead": 73,
     "behind": 112,
     "files": 61,
     "real_files": 60,
@@ -13726,16 +13726,16 @@
      "yg/private.tgz.enc",
      "yg/tools"
     ],
-    "last_commit": "2026-12-06T17:57:22Z",
+    "last_commit": "2026-12-06T18:01:49Z",
     "subjects": [
+     "yg: 공유 창고 20페이지 코드를 안드로이드 쪽으로 옮김(빌드 오류)",
      "yg: 공유 창고 20페이지(페이지 수 +3 → +18, 8곳), 개인 창고 10페이지, 개인 페이지 글자를 공유 탭과 같은 「페이지 N/M」·자리·색·그림자로",
      "yg: 개인 창고 — 번호는 바로 바뀌고 멈추면 한 번만 넘김(빠르게), 개인 탭 전용 화살표로 누르는 소리",
      "yg: 개인 창고 페이지 — 번호 칸 상자(공유 탭과 같은 배경), 패드판 L/R 표시, 1↔20 돌아감, 화살표·L/R 꾹 누르면 계속 넘김",
      "yg: 업데이트 버튼은 모드 선택 화면 오른쪽 아래에만",
      "yg: 빌드에 Maven Central 거울 추가(429 대비)",
      "yg: 빌드 다시 돌리기",
-     "yg: 개인 창고 20페이지, 「<<」「>>」·번호 입력 제거(공유 탭처럼 좌우 화살표만), 페이지 글자는 1/20",
-     "yg: 금화·허리띠는 칸 그림과 함께 108 위로(오른쪽 띠 이동은 취소)"
+     "yg: 개인 창고 20페이지, 「<<」「>>」·번호 입력 제거(공유 탭처럼 좌우 화살표만), 페이지 글자는 1/20"
     ]
    }
   ]
