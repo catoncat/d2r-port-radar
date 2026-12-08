@@ -346,16 +346,16 @@
   ]
  },
  "n1zjqo/d2r-mobile": {
-  "pushed_at": "2026-12-05T09:19:54Z",
+  "pushed_at": "2026-12-08T11:57:41Z",
   "branches": [
    {
     "branch": "main",
-    "ahead": 24,
+    "ahead": 25,
     "behind": 0,
     "files": 1,
     "real_files": 0,
     "dirs": [],
-    "last_commit": "2026-12-05T09:19:54Z",
+    "last_commit": "2026-12-08T11:57:41Z",
     "subjects": [
      "Merge branch 'jhaizhou-ops:main' into main",
      "Merge branch 'jhaizhou-ops:main' into main",
@@ -364,7 +364,7 @@
      "Merge branch 'jhaizhou-ops:main' into main",
      "Merge branch 'jhaizhou-ops:main' into main",
      "Merge branch 'jhaizhou-ops:main' into main",
-     "Merge upstream v2.3.2 into main, preserving fork changes"
+     "Merge branch 'jhaizhou-ops:main' into main"
     ]
    }
   ]
@@ -861,12 +861,12 @@
   "branches": []
  },
  "klacee/d2r-mobile": {
-  "pushed_at": "2026-12-04T03:52:20Z",
+  "pushed_at": "2026-12-08T13:55:11Z",
   "branches": [
    {
     "branch": "main",
     "ahead": 2,
-    "behind": 187,
+    "behind": 211,
     "files": 1,
     "real_files": 0,
     "dirs": [],
@@ -1299,7 +1299,7 @@
   "branches": []
  },
  "1lifedo1thing/d2r-mobile": {
-  "pushed_at": "2026-12-05T12:04:28Z",
+  "pushed_at": "2026-12-08T14:33:30Z",
   "branches": []
  },
  "lcr1017/d2r-mobile": {
@@ -1446,7 +1446,7 @@
   "branches": []
  },
  "FuckTencent/d2r-mobile": {
-  "pushed_at": "2026-10-21T05:17:27Z",
+  "pushed_at": "2026-12-08T06:48:53Z",
   "branches": []
  },
  "Navidiaa/d2r-mobile": {
@@ -1571,21 +1571,21 @@
   ]
  },
  "jiayx/d2r-mobile-build": {
-  "pushed_at": "2026-12-07T16:59:47Z",
+  "pushed_at": "2026-12-08T11:49:09Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-07T16:59:46Z",
+    "last_commit": "2026-12-08T11:49:07Z",
     "subjects": [
+     "Introduce the project before the release download guides",
+     "Lead with release downloads and move template builds to the end",
+     "Remove the template creation step from both READMEs",
      "Update Apple TV download links for v2.3.9",
      "Reuse verified Metal libraries across the Samba mkdir fix",
      "Point Apple TV downloads to the verified v2.3.8 release",
      "Update Apple downloads and document the matching game data",
-     "Validate prepared Data against the selected upstream archive size set",
-     "Recognize the selected game program in multi-version upstream checks",
-     "Account for executed address translator and joint shader regeneration",
-     "Resolve unlisted release drafts by ID and update Apple downloads"
+     "Validate prepared Data against the selected upstream archive size set"
     ]
    }
   ]
@@ -1771,21 +1771,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-07T07:37:58Z",
+  "pushed_at": "2026-12-08T10:41:32Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-07T07:37:56Z",
+    "last_commit": "2026-12-08T10:41:31Z",
     "subjects": [
+     "radar 2026-12-08",
      "radar 2026-12-07",
      "radar 2026-12-06",
      "radar 2026-12-05",
      "radar 2026-12-04",
      "radar 2026-12-02",
      "radar 2026-12-01",
-     "radar 2026-11-30",
-     "radar 2026-11-29"
+     "radar 2026-11-30"
     ]
    }
   ]
@@ -1871,21 +1871,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-08T03:05:32Z",
+  "pushed_at": "2026-12-08T18:20:54Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-08T02:44:40Z",
+    "last_commit": "2026-12-08T18:16:10Z",
     "subjects": [
-     "nvn/ndve: support rouleau_resource-legacy movie network (PR #3795)",
-     "gui/saves: parse host .users bitmask registry and decouple folder scan",
-     "gui/saves: resolve active DM_SAVE and back up .size records",
-     "games/ocarina: serialize Vert+ projection LRU table across threads (#3827)",
-     "game: port LEGO Voyagers",
-     "game: port MARVEL Cosmic Invasion",
-     "game: port Castlevania Dominus Collection",
-     "tools/engine_patches: batch KTGL parallel CInflateTask dispatch (#3833)"
+     "host/crash: symbolize return addresses with ra - 1",
+     "game/rogue-legacy-2: add Switch profile",
+     "game: port Rogue Legacy 1.0.1",
+     "docs/images: remove 148 unreferenced screenshots left after gallery retirement",
+     "game/towerfall: add Switch profile",
+     "game: port SONIC PICO PARK 1.0.1a",
+     "tools/prewarm: import inbox seed lists",
+     "gfx/tools: update SPIRV-Cross to upstream 41c2648c (#3842)"
     ]
    }
   ]
@@ -1911,21 +1911,21 @@
   ]
  },
  "HachiMiku39/pjdv_mega39s_ios": {
-  "pushed_at": "2026-12-02T15:33:27Z",
+  "pushed_at": "2026-12-08T16:33:00Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-02T15:32:32Z",
+    "last_commit": "2026-12-08T16:32:46Z",
     "subjects": [
+     "Enable verified 0.3.0b2 feed and exercise Mac update and recovery",
+     "Release 0.3.0b2 with full installers and signed Mac delta updates",
+     "Release PJDV M39 0.3.0b1 with Ghost Rule benchmarking and import persistence",
+     "Release PJDV M39 0.2.3 with native 1080p and high-refresh chart rendering",
      "Release PJDV M39 0.2.2 with localized mod costume font fix",
      "Release PJDV M39 0.2.1 with per-file mod installation feedback",
      "Release 0.2.0 build 6 with multi-mod composition and offline host updates",
-     "Release PJDV M39 0.2.0 build 1",
-     "Release 0.1.5 build27: add experimental internal 1080p rendering",
-     "Release 0.1.5 build26: improve MV character rendering and resource lookups",
-     "Release 0.1.5 build25: fix runtime races and isolate concurrent game sessions",
-     "Release build24: refresh the native launcher"
+     "Release PJDV M39 0.2.0 build 1"
     ]
    }
   ]
@@ -1951,21 +1951,21 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-08T01:58:04Z",
+  "pushed_at": "2026-12-08T18:21:01Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-08T01:58:02Z",
+    "last_commit": "2026-12-08T18:21:00Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（221 个项目）",
      "chore: 自动同步 Star 地图（221 个项目）",
      "chore: 自动同步 Star 地图（220 个项目）",
      "chore: 自动同步 Star 地图（220 个项目）",
      "chore: 自动同步 Star 地图（219 个项目）",
      "chore: 自动同步 Star 地图（219 个项目）",
      "chore: 自动同步 Star 地图（219 个项目）",
-     "chore: 自动同步 Star 地图（219 个项目）",
-     "chore(ci): actions/checkout 升级到 v5（Node 24），消除 Node 20 弃用警告"
+     "chore: 自动同步 Star 地图（219 个项目）"
     ]
    }
   ]
@@ -1979,12 +1979,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-07T13:43:32Z",
+  "pushed_at": "2026-12-08T04:28:21Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-07T13:43:31Z",
+    "last_commit": "2026-12-08T04:28:19Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4183,21 +4183,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-07T16:11:06Z",
+  "pushed_at": "2026-12-08T16:08:54Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-07T16:11:04Z",
+    "last_commit": "2026-12-08T16:08:52Z",
     "subjects": [
-     "perf(oot): the in-game install's restart takes 14 s instead of 2 min 24 s",
-     "feat(oot): install OoT Character Select from the game's 模型选择 page",
-     "fix(oot): the log names a damaged .zs the first time the game opens it (#2420, #2386)",
-     "fix(lm3): the tests the Luigi's Mansion 3 merge broke on CI (after f573140d)",
-     "ci: run Ocarina of Time's own tests (games/oot/tests) in a \"games\" group",
-     "test(oot): three of games/oot/tests follow the code they check again",
-     "test: the source checks of Ocarina of Time's update name its code mod arguments (after de73e529)",
-     "Merge remote-tracking branch 'origin/main' into claude/merge-2353"
+     "feat(oot): a debug session logs menus and full screens the window server does not show",
+     "feat(oot): 瞬移 in Chinese, with the game's own names of places, items and characters",
+     "docs(launcher): 1.2.3's notes, as the user approved them",
+     "fix(oot): 瞬移 lists the places of Link's own age and changes no age",
+     "feat(oot): 瞬移 in the settings panel, the game's own warp without a code mod; the one-press install's progress bar",
+     "feat(oot): 自适应窗口分辨率 as in Tears of the Kingdom; aspect ratios 0.5..8; MetalFX and the skipped network fixed",
+     "Merge PR #2512: fix(ra2): CharToOemBuffA at a mission's end; Bink movies loop like Bink (@globalstaffroom)",
+     "feat(launcher): the express / fast update button is blue only when it brings something new"
     ]
    }
   ]
@@ -9499,21 +9499,21 @@
   "branches": []
  },
  "xinerqu/ns2ios-shell": {
-  "pushed_at": "2026-12-08T01:51:11Z",
+  "pushed_at": "2026-12-08T10:52:59Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-08T01:30:05Z",
+    "last_commit": "2026-12-08T10:16:47Z",
     "subjects": [
+     "Release notes: the row this base move needed",
+     "Move the patch base to 2ee675e7: 62 commits, the packer's NUP reader kept level",
+     "ios/library: the game page loses the bar that ate its first row",
+     "ios/launcher: a tap can no longer be read as \"scroll to the top\"",
      "release notes: the fourteen rows this week's front-end work was missing",
      "ios/settings: the user row answers a thumb, and the env list reads the files",
      "ios/settings: the user row works after a play, and the \"!\" is a thumb's target",
-     "ios/settings: one card, one toggle, and a page that says which half it is",
-     "ios/settings: a game's page shows the same rows in both front ends, and the shader switch works",
-     "packer: the closing log names the app's folder too, and stops describing the contents",
-     "ios: the lines a player reads before the game speak the phone's language, and the copy step names the app's folder",
-     "packer: a second run replaces the copied shader library, not refuses it"
+     "ios/settings: one card, one toggle, and a page that says which half it is"
     ]
    }
   ]
@@ -10246,21 +10246,21 @@
   "branches": []
  },
  "Xc1Ym/LumaNX": {
-  "pushed_at": "2026-12-07T09:05:07Z",
+  "pushed_at": "2026-12-08T06:37:20Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-07T09:00:09Z",
+    "last_commit": "2026-12-08T06:37:13Z",
     "subjects": [
+     "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
      "Merge pull request #72 from Xc1Ym/codex/restore-derived-profile-59",
      "Merge pull request #71 from Xc1Ym/codex/fix-nxnative-sync-20261207",
      "Localize the derived game memory check",
      "Restore derived profiles for nxnative address region checks",
      "Keep engine sync tests compatible with upstream tools and focus pause",
-     "Merge pull request #70 from Xc1Ym/codex/nas-managed-sources-offline",
-     "Integrate NAS source moves with main and verify SMB cleanup"
+     "Merge pull request #70 from Xc1Ym/codex/nas-managed-sources-offline"
     ]
    }
   ]
@@ -10744,7 +10744,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-07T15:05:36Z",
+  "pushed_at": "2026-12-08T16:37:34Z",
   "branches": [
    {
     "branch": "main",
@@ -12150,7 +12150,7 @@
   ]
  },
  "lucienlmy/d2r-mobile": {
-  "pushed_at": "2026-12-05T05:44:36Z",
+  "pushed_at": "2026-12-08T10:49:02Z",
   "branches": []
  },
  "Gu3hi/gushi-apps": {
@@ -12207,21 +12207,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-08T04:22:56Z",
+  "pushed_at": "2026-12-08T17:07:12Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-08T04:21:59Z",
+    "last_commit": "2026-12-08T16:48:41Z",
     "subjects": [
-     "Merge feat/pr-template-android-evidence into main（gate2）",
-     "PR 模板：加「安卓真机证据」一节（机型 / 安卓版本 / 截图 / 帧率 / 崩溃数）",
-     "Merge fix/scan-titles-all-paths into main（gate2）",
-     "Merge fix/ci-main-no-cancel into main（gate2）",
-     "Merge fix/treg-negctl-deterministic into main（gate2）",
-     "ci：main 上每次推送都跑完，并发组按提交分开；只有 PR 的旧轮次被取消",
-     "Merge fix/plock-test-no-wallclock into main（gate2）",
-     "公开仓扫描：游戏名规则在 README / docs 以外也判新增行"
+     "Merge fix/d2r-copy-no-unverified-claim into main（gate2）",
+     "Merge fix/android-libpack-stale into main（gate2）",
+     "Merge fix/devicectl-err-in-log into main（gate2）",
+     "fix(downstream): 确认页去掉没有实测依据的「原版方案报错进不了菜单」一句",
+     "Merge fix/mesh-nil-fragment into main（gate2）",
+     "fix(nvn mesh): 网格管线没有片元函数时不再交给 Metal 中止进程（#351）",
+     "预编库旧版提示：撤掉 launch/start 拆分（不拦以后用不着），旧版提示行缓冲放大到 2048 防 format-truncation",
+     "链号不符只提示不拦：去掉开始前的「需要更新」对话框，开始时一条事实提示（旧版本出的库，新场景首次会卡，重新导出即可）"
     ]
    }
   ]
@@ -13190,7 +13190,7 @@
   ]
  },
  "mumuwanglin/d2r-mobile": {
-  "pushed_at": "2026-12-05T07:56:02Z",
+  "pushed_at": "2026-12-08T10:58:59Z",
   "branches": []
  },
  "jayxuz/d2r-mobile": {
@@ -13648,21 +13648,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-12-07T13:54:10Z",
+  "pushed_at": "2026-12-08T14:59:11Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-07T13:54:09Z",
+    "last_commit": "2026-12-08T14:59:09Z",
     "subjects": [
+     "chore: daily refresh 2026-12-08",
      "chore: daily refresh 2026-12-07",
      "chore: daily refresh 2026-12-06",
      "chore: daily refresh 2026-12-05",
      "chore: daily refresh 2026-12-04",
      "chore: daily refresh 2026-12-03",
      "chore: daily refresh 2026-12-01",
-     "chore: daily refresh 2026-11-30",
-     "chore: daily refresh 2026-11-29"
+     "chore: daily refresh 2026-11-30"
     ]
    }
   ]
@@ -13937,5 +13937,9 @@
     ]
    }
   ]
+ },
+ "astimegoesbyus/Fork-d2r-mobile": {
+  "pushed_at": "2026-12-07T09:45:24Z",
+  "branches": []
  }
 }
