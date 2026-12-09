@@ -1307,7 +1307,7 @@
   "branches": []
  },
  "liimyauk/d2r-mobile": {
-  "pushed_at": "2026-11-26T09:30:24Z",
+  "pushed_at": "2026-12-09T06:08:06Z",
   "branches": []
  },
  "adm1n007/d2r-mobile": {
@@ -1771,21 +1771,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-08T10:41:32Z",
+  "pushed_at": "2026-12-09T10:53:45Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-08T10:41:31Z",
+    "last_commit": "2026-12-09T10:53:43Z",
     "subjects": [
+     "radar 2026-12-09",
      "radar 2026-12-08",
      "radar 2026-12-07",
      "radar 2026-12-06",
      "radar 2026-12-05",
      "radar 2026-12-04",
      "radar 2026-12-02",
-     "radar 2026-12-01",
-     "radar 2026-11-30"
+     "radar 2026-12-01"
     ]
    }
   ]
@@ -1871,21 +1871,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-09T04:30:55Z",
+  "pushed_at": "2026-12-09T18:35:49Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-09T04:06:57Z",
+    "last_commit": "2026-12-09T18:12:56Z",
     "subjects": [
-     "nvn/mtl: keep disjoint subresource clears queued and batch rt_mirror writes",
-     "chain/shaders: match gl_ViewportMask for SPIRV-Cross BuiltInViewportMaskNV",
-     "nvn/tex: clear GPU-written spans on explicit CPU texture writes",
-     "host/fps: support 60 fps in EA SPORTS FC 25",
-     "nvn/tess: resolve NVN2 hull and domain tessellation mode at draw time (#3864)",
-     "game/fc25: port EA SPORTS FC 25 update 1.7e.e73a",
-     "chain/shaders: fold c[1] literals and block-local temps in FirstStoreHoist",
-     "tools/prewarm: import inbox seed lists"
+     "gfx/nvn: anti-alias frame generation pyramid and coarsest search",
+     "packing: pack RomFS mod folders into the iOS app (--romfs-overlay)",
+     "nvn/present: bound multi-tick display-link holds by counted ticks",
+     "game: add Mario Tennis Aces 3.1.1",
+     "nvn/present: use actual display-link tick period on slower screens",
+     "nvn/mtl: serialize present_now commits and g_snap_res updates under g_res_commit_mu",
+     "games/01002FF008C24000: add Ring Fit Adventure Mac boot profile",
+     "game: add Cubic Cosmos 1.3"
     ]
    }
   ]
@@ -1951,18 +1951,18 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-08T18:21:01Z",
+  "pushed_at": "2026-12-09T11:17:21Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-08T18:21:00Z",
+    "last_commit": "2026-12-09T11:17:20Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（222 个项目）",
      "chore: 自动同步 Star 地图（221 个项目）",
      "chore: 自动同步 Star 地图（221 个项目）",
      "chore: 自动同步 Star 地图（220 个项目）",
      "chore: 自动同步 Star 地图（220 个项目）",
-     "chore: 自动同步 Star 地图（219 个项目）",
      "chore: 自动同步 Star 地图（219 个项目）",
      "chore: 自动同步 Star 地图（219 个项目）",
      "chore: 自动同步 Star 地图（219 个项目）"
@@ -1979,12 +1979,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-08T18:41:57Z",
+  "pushed_at": "2026-12-09T05:53:21Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-08T18:41:54Z",
+    "last_commit": "2026-12-09T05:53:20Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4183,21 +4183,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-09T00:11:38Z",
+  "pushed_at": "2026-12-09T19:49:49Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-09T00:11:37Z",
+    "last_commit": "2026-12-09T19:44:42Z",
     "subjects": [
-     "feat(totk): the 换模型 settings page, its tab hidden",
-     "fix(shaders): a list keeps only pipelines of this runtime's variants; the 17 that cost every TotK build its pipeline archive",
-     "fix(build): the cheats' record reads the retail main in the work folder's environment (#2516)",
-     "feat(oot): a debug session logs menus and full screens the window server does not show",
-     "feat(oot): 瞬移 in Chinese, with the game's own names of places, items and characters",
-     "docs(launcher): 1.2.3's notes, as the user approved them",
-     "fix(oot): 瞬移 lists the places of Link's own age and changes no age",
-     "feat(oot): 瞬移 in the settings panel, the game's own warp without a code mod; the one-press install's progress bar"
+     "fix(botw): mist and other sparse particles keep the console's density at every frame rate (#2506)",
+     "fix(botw): the inventory's next-page column no longer turns opaque for a frame (#2484)",
+     "fix(botw): frame interpolation keeps working with SMAA, FXAA Quality and FXAA off (#2485)",
+     "fix(mods): several TotK mods' resource size tables are merged, not replaced (#2510)",
+     "fix(ci): the keyboard probes link again, and no path of the maintainer's Mac in the tree",
+     "Merge pull request #2522 from oneincase: fefw opt-in shader and barrier switches, default off",
+     "Merge pull request #2515 from oneincase: fefw Route B aspect ratio and the render-target pool at 4K",
+     "Merge pull request #2525 from leodesca01: TOTK DualSense icons with the Simple PS5 UI mod"
     ]
    }
   ]
@@ -9539,21 +9539,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-08T18:51:47Z",
+  "pushed_at": "2026-12-09T12:17:13Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-08T18:51:38Z",
+    "last_commit": "2026-12-09T12:17:11Z",
     "subjects": [
+     "fix(cheats): align 127-byte UTF-8 key truncation, unbaked_code status, and Mac IPA metadata lookup (#1886)",
+     "chore(engine): bump upstream to 12809b7d0fa1 (178 commits) (#1885)",
+     "fix(ios): distinguish incomplete and version-mismatched romfs images in folder diagnostics (#1883)",
+     "fix(patches): keep iOS settings gear reachable during TV play with controller (#1882)",
+     "fix(patches): support IPPROTO_IP options on offline local UDP sockets (#1881)",
      "Merge pull request #1870 from LNPANDY/dependabot/pip/frontend/bundled-python/bundled-python-9364dc677c",
      "Merge pull request #1871 from LNPANDY/dependabot/github_actions/actions-321546ba53",
-     "ci: bump actions/setup-node from 7.1.0 to 7.2.0 in the actions group",
-     "build: bump the bundled-python group across 1 directory with 4 updates",
-     "fix(patches): resolve all 74 pending_teardown statics in 0041 teardown (#1859)",
-     "refactor(patches): externalize fork docs/settings.md entries into patches/fork_settings.md (#1855)",
-     "refactor(patches): bind 0053 pipeline args via signature and add AST scope gate (#1852)",
-     "feat(win): resolve spaceless ASCII path for Windows iPhoneOS SDK (#1851)"
+     "ci: bump actions/setup-node from 7.1.0 to 7.2.0 in the actions group"
     ]
    }
   ]
@@ -10196,12 +10196,12 @@
   ]
  },
  "moongrant/d2r-mobile": {
-  "pushed_at": "2026-12-07T06:12:00Z",
+  "pushed_at": "2026-12-09T16:05:20Z",
   "branches": [
    {
     "branch": "perf/android-sd8g3-energy-adpf-60hz",
     "ahead": 1,
-    "behind": 0,
+    "behind": 2,
     "files": 2,
     "real_files": 2,
     "dirs": [
@@ -10213,9 +10213,24 @@
     ]
    },
    {
-    "branch": "perf/vulkan-adreno-noload-barriers-crc32",
+    "branch": "perf/iqoo-sd8elite5-adreno840-pipememo-gesture",
     "ahead": 1,
     "behind": 0,
+    "files": 3,
+    "real_files": 3,
+    "dirs": [
+     "dm/android",
+     "dm/gfx"
+    ],
+    "last_commit": "2026-12-09T16:05:17Z",
+    "subjects": [
+     "perf(vulkan,android): 64x2 pipe_memo cache, non-stencil DONT_CARE, async poolreset, cached readback & edge gesture exclusion"
+    ]
+   },
+   {
+    "branch": "perf/vulkan-adreno-noload-barriers-crc32",
+    "ahead": 1,
+    "behind": 2,
     "files": 1,
     "real_files": 1,
     "dirs": [
@@ -10246,21 +10261,21 @@
   "branches": []
  },
  "Xc1Ym/LumaNX": {
-  "pushed_at": "2026-12-08T06:37:20Z",
+  "pushed_at": "2026-12-09T07:55:06Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-08T06:37:13Z",
+    "last_commit": "2026-12-09T07:54:57Z",
     "subjects": [
+     "chore: sync tested nxnative snapshot",
+     "Merge pull request #73 from Xc1Ym/codex/fix-nxnative-metalfx-motion-sdk",
+     "Retry ad-hoc packaging signatures after timestamp mismatch",
+     "Guard MetalFX output-size motion vectors on older SDKs",
      "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
      "Merge pull request #72 from Xc1Ym/codex/restore-derived-profile-59",
-     "Merge pull request #71 from Xc1Ym/codex/fix-nxnative-sync-20261207",
-     "Localize the derived game memory check",
-     "Restore derived profiles for nxnative address region checks",
-     "Keep engine sync tests compatible with upstream tools and focus pause",
-     "Merge pull request #70 from Xc1Ym/codex/nas-managed-sources-offline"
+     "Merge pull request #71 from Xc1Ym/codex/fix-nxnative-sync-20261207"
     ]
    }
   ]
@@ -10437,17 +10452,17 @@
   "branches": []
  },
  "Carter54git/Greates-Games-Decompilations-List": {
-  "pushed_at": "2026-12-07T19:11:22Z",
+  "pushed_at": "2026-12-09T16:30:07Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-07T19:11:10Z",
+    "last_commit": "2026-12-09T16:30:05Z",
     "subjects": [
+     "Add files via upload",
+     "Update catalog for December 9, 2026",
+     "Add files via upload",
      "Update catalog for December 7, 2026",
-     "Add files via upload",
-     "Add files via upload",
-     "Add files via upload",
      "Add files via upload",
      "Add files via upload",
      "Add files via upload",
@@ -10638,11 +10653,11 @@
   ]
  },
  "tib-kpl/d2r-mobile": {
-  "pushed_at": "2026-12-05T13:14:26Z",
+  "pushed_at": "2026-12-09T08:38:16Z",
   "branches": [
    {
     "branch": "main",
-    "ahead": 34,
+    "ahead": 35,
     "behind": 0,
     "files": 69,
     "real_files": 62,
@@ -10657,16 +10672,16 @@
      "dm/ios",
      "dm/tools"
     ],
-    "last_commit": "2026-12-05T13:06:06Z",
+    "last_commit": "2026-12-09T08:32:44Z",
     "subjects": [
+     "Merge branch 'jhaizhou-ops:main' into main",
      "Merge remote-tracking branch 'origin/main'",
      "Merge remote-tracking branch 'upstream/main'",
      "Merge branch 'jhaizhou-ops:main' into main",
      "CI: link dm_port.c into the i18n test",
      "CI: link dm_port.c into the no-xattr test (dm_ga after merge)",
      "Merge upstream/main (keep 1.0.33 profile alongside 1.0.34/1.0.35)",
-     "Merge remote-tracking branch 'upstream/main'",
-     "Merge branch 'jhaizhou-ops:main' into main"
+     "Merge remote-tracking branch 'upstream/main'"
     ]
    }
   ]
@@ -10744,7 +10759,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-08T16:37:34Z",
+  "pushed_at": "2026-12-09T20:15:08Z",
   "branches": [
    {
     "branch": "main",
@@ -11279,21 +11294,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-09T03:24:29Z",
+  "pushed_at": "2026-12-09T21:07:28Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-09T03:24:29Z",
+    "last_commit": "2026-12-09T21:07:28Z",
     "subjects": [
-     "Merge pull request #414 from TechnoOerba/pr/mod-enemies",
-     "Merge pull request #409 from TechnoOerba/pr/creator-layout",
-     "Merge pull request #404 from TechnoOerba/pr/region-mod-guide",
-     "Merge pull request #416 from TechnoOerba/pr/mod-zip-mod-root",
-     "Say that Add archive keeps mod.json now that #406 is merged",
-     "Keep a mod's minimap tiles when Setup or the F1 Mods tab installs it",
-     "Merge master (10ef2f39) into pr/creator-layout",
-     "Merge master (10ef2f39) into pr/mod-enemies"
+     "Merge pull request #428 from TechnoOerba/pr/moonjump-fps",
+     "Merge pull request #363 from WarpedEdge/agents-native-first",
+     "Merge pull request #419 from WarpedEdge/feature/native-menu-hooks-1-connect-entry",
+     "Call the later hooks \"the screen hooks\" in the simulated online comments",
+     "Keep the old hook list in the overlap test next to native_ui.py's",
+     "Say in the 419 changelog that the entry needs a co-op add-on",
+     "Run the native Online screen hook test on Windows too",
+     "Tell the player in settings.md that Co-op and Hybrid open Connect to Server early"
     ]
    }
   ]
@@ -11640,7 +11655,7 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-08T19:08:37Z",
+  "pushed_at": "2026-12-09T21:13:27Z",
   "branches": [
    {
     "branch": "main",
@@ -11723,7 +11738,7 @@
   ]
  },
  "lliilliilliillii/d2r-mobile": {
-  "pushed_at": "2026-11-20T03:03:14Z",
+  "pushed_at": "2026-12-09T08:56:45Z",
   "branches": []
  },
  "dikoweii/d2r-mobile": {
@@ -12101,7 +12116,7 @@
   "branches": []
  },
  "xyzl1789/d2r-mobile": {
-  "pushed_at": "2026-12-05T11:44:30Z",
+  "pushed_at": "2026-12-09T06:03:38Z",
   "branches": []
  },
  "myzzzqqwa/private4": {
@@ -12207,21 +12222,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-09T03:53:35Z",
+  "pushed_at": "2026-12-09T21:13:21Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-09T03:47:36Z",
+    "last_commit": "2026-12-09T21:12:40Z",
     "subjects": [
-     "Merge fix/cc-cache-dep-spaces into main（gate2）",
-     "Merge fix/red-pick-decorated into main（gate2）",
-     "gate: 红步结论认带「┊」前缀的行首【红】，不取配方回显里的 echo \"【红】…\"",
-     "Merge take/pr2851-m into main（gate2合组）",
-     "Merge take/pr2849-m into main（gate2合组）",
-     "Merge diag/lowva-before-host into main（gate2合组）",
-     "Merge take/pr2847-m into main（gate2合组）",
-     "Merge fix/linux-portable-prepare-rebuild into main（gate2合组）"
+     "Merge fix/adopt-virtual-img into main（gate2）",
+     "Merge fix/fps-limit-shown-period-r2 into main（gate2）",
+     "Merge fix/android-linux-host-red into main（gate2合组）",
+     "Merge take/pr2826 into main（gate2合组）",
+     "test: 单测按文件路径加载 pack/img.py，不把 pack/ 插进模块路径",
+     "fix(push): 加载 pack/img.py 不再把 pack/ 插进模块路径",
+     "fix(img): 虚拟 IMG 源文件同一时间只开一个",
+     "fix(adopt): 收资源包只写虚拟描述 game.img.v，不在电脑上整份重写 game.img"
     ]
    }
   ]
@@ -13648,21 +13663,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-12-08T14:59:11Z",
+  "pushed_at": "2026-12-09T17:15:33Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-08T14:59:09Z",
+    "last_commit": "2026-12-09T17:15:30Z",
     "subjects": [
+     "chore: daily refresh 2026-12-09",
      "chore: daily refresh 2026-12-08",
      "chore: daily refresh 2026-12-07",
      "chore: daily refresh 2026-12-06",
      "chore: daily refresh 2026-12-05",
      "chore: daily refresh 2026-12-04",
      "chore: daily refresh 2026-12-03",
-     "chore: daily refresh 2026-12-01",
-     "chore: daily refresh 2026-11-30"
+     "chore: daily refresh 2026-12-01"
     ]
    }
   ]
@@ -13958,6 +13973,26 @@
      "Release workflow: the tag object fetched again before its message becomes the notes",
      "Build marker: the launcher header and the log say whether libtotk.so has PGO and ThinLTO",
      "release.sh: the source archive takes the Mesa commit of the base the build used"
+    ]
+   }
+  ]
+ },
+ "diablo2org/D2-MCP": {
+  "pushed_at": "2026-12-05T07:33:35Z",
+  "branches": [
+   {
+    "branch": "main",
+    "mirror": false,
+    "last_commit": "2026-12-05T07:33:33Z",
+    "subjects": [
+     "HTTP mode: the first health check starts the background loading, so the first user after a restart isn't told a source isn't loaded",
+     "Fly: suspend when idle again; the always-on workaround isn't needed now the sources load once",
+     "Code sources: a clone cut off before its checkout (only .git) is cloned again at startup, instead of loading 0 files until the next daily refresh",
+     "HTTP mode: start the background jobs once. Stateless HTTP enters the server lifespan for every request, so every request reloaded all code sources and cancelled their first downloads when it ended; the hosted server never finished starting",
+     "Fly: always on (one machine, no suspend). Suspending froze the first clones and loads part-way, so the server never finished starting; always on costs the same ceiling",
+     "Fly: back to 1 GB; with every code source loaded the server holds about 470 MB plus the new sources, which 512 MB couldn't fit",
+     "README: the public server's address under the title, and Get started goes to Use it now",
+     "Pinned code sources: CodeBase(pin=<commit>) serves only that commit (fetch by id, refuse to load a copy at any other commit); the three sources added by their own author are pinned to the commits reviewed today, and moving a pin is a reviewed PR; D2MCP_UNPIN=1 follows latest locally"
     ]
    }
   ]
