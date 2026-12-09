@@ -1871,21 +1871,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-08T18:20:54Z",
+  "pushed_at": "2026-12-09T04:30:55Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-08T18:16:10Z",
+    "last_commit": "2026-12-09T04:06:57Z",
     "subjects": [
-     "host/crash: symbolize return addresses with ra - 1",
-     "game/rogue-legacy-2: add Switch profile",
-     "game: port Rogue Legacy 1.0.1",
-     "docs/images: remove 148 unreferenced screenshots left after gallery retirement",
-     "game/towerfall: add Switch profile",
-     "game: port SONIC PICO PARK 1.0.1a",
-     "tools/prewarm: import inbox seed lists",
-     "gfx/tools: update SPIRV-Cross to upstream 41c2648c (#3842)"
+     "nvn/mtl: keep disjoint subresource clears queued and batch rt_mirror writes",
+     "chain/shaders: match gl_ViewportMask for SPIRV-Cross BuiltInViewportMaskNV",
+     "nvn/tex: clear GPU-written spans on explicit CPU texture writes",
+     "host/fps: support 60 fps in EA SPORTS FC 25",
+     "nvn/tess: resolve NVN2 hull and domain tessellation mode at draw time (#3864)",
+     "game/fc25: port EA SPORTS FC 25 update 1.7e.e73a",
+     "chain/shaders: fold c[1] literals and block-local temps in FirstStoreHoist",
+     "tools/prewarm: import inbox seed lists"
     ]
    }
   ]
@@ -1979,12 +1979,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-08T04:28:21Z",
+  "pushed_at": "2026-12-08T18:41:57Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-08T04:28:19Z",
+    "last_commit": "2026-12-08T18:41:54Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4183,21 +4183,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-08T16:08:54Z",
+  "pushed_at": "2026-12-09T00:11:38Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-08T16:08:52Z",
+    "last_commit": "2026-12-09T00:11:37Z",
     "subjects": [
+     "feat(totk): the 换模型 settings page, its tab hidden",
+     "fix(shaders): a list keeps only pipelines of this runtime's variants; the 17 that cost every TotK build its pipeline archive",
+     "fix(build): the cheats' record reads the retail main in the work folder's environment (#2516)",
      "feat(oot): a debug session logs menus and full screens the window server does not show",
      "feat(oot): 瞬移 in Chinese, with the game's own names of places, items and characters",
      "docs(launcher): 1.2.3's notes, as the user approved them",
      "fix(oot): 瞬移 lists the places of Link's own age and changes no age",
-     "feat(oot): 瞬移 in the settings panel, the game's own warp without a code mod; the one-press install's progress bar",
-     "feat(oot): 自适应窗口分辨率 as in Tears of the Kingdom; aspect ratios 0.5..8; MetalFX and the skipped network fixed",
-     "Merge PR #2512: fix(ra2): CharToOemBuffA at a mission's end; Bink movies loop like Bink (@globalstaffroom)",
-     "feat(launcher): the express / fast update button is blue only when it brings something new"
+     "feat(oot): 瞬移 in the settings panel, the game's own warp without a code mod; the one-press install's progress bar"
     ]
    }
   ]
@@ -9487,7 +9487,7 @@
   "branches": []
  },
  "clinkhome-boop/d2r-mobile": {
-  "pushed_at": "2026-11-10T05:47:43Z",
+  "pushed_at": "2026-12-09T02:11:43Z",
   "branches": []
  },
  "owllyi/d2r-mobile": {
@@ -9539,21 +9539,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-08T02:55:06Z",
+  "pushed_at": "2026-12-08T18:51:47Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-07T06:32:06Z",
+    "last_commit": "2026-12-08T18:51:38Z",
     "subjects": [
+     "Merge pull request #1870 from LNPANDY/dependabot/pip/frontend/bundled-python/bundled-python-9364dc677c",
+     "Merge pull request #1871 from LNPANDY/dependabot/github_actions/actions-321546ba53",
+     "ci: bump actions/setup-node from 7.1.0 to 7.2.0 in the actions group",
+     "build: bump the bundled-python group across 1 directory with 4 updates",
      "fix(patches): resolve all 74 pending_teardown statics in 0041 teardown (#1859)",
      "refactor(patches): externalize fork docs/settings.md entries into patches/fork_settings.md (#1855)",
      "refactor(patches): bind 0053 pipeline args via signature and add AST scope gate (#1852)",
-     "feat(win): resolve spaceless ASCII path for Windows iPhoneOS SDK (#1851)",
-     "feat(tools): add static teardown coverage gate for core engine files (#1854)",
-     "fix(win): intercept direct metal.exe/metallib.exe calls and strip spaced -isysroot (#1850)",
-     "fix(fast-refresh): discover DLC aoc inside macOS .app AddOnContent.bundle (#1853)",
-     "Sync engine to upstream 100a5f2fe9e5 and adapt Mac keyboard player mode (#1846)"
+     "feat(win): resolve spaceless ASCII path for Windows iPhoneOS SDK (#1851)"
     ]
    }
   ]
@@ -10142,7 +10142,7 @@
   ]
  },
  "cxu/d2r-mobile": {
-  "pushed_at": "2026-12-07T10:27:04Z",
+  "pushed_at": "2026-12-09T01:46:21Z",
   "branches": []
  },
  "oneforoneofone/d2r-mobile": {
@@ -11279,21 +11279,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-07T20:31:29Z",
+  "pushed_at": "2026-12-09T03:24:29Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-07T20:31:29Z",
+    "last_commit": "2026-12-09T03:24:29Z",
     "subjects": [
-     "Merge pull request #375 from JulienLEUILLIER/hdr-gamma-decode",
-     "Merge pull request #382 from TechnoOerba/pr/gimk-records",
-     "Name placement records in the installer's layout notes",
-     "Merge upstream master into pr/gimk-records",
-     "Merge pull request #383 from TechnoOerba/pr/havok-writer",
-     "Merge pull request #386 from TechnoOerba/pr/region-paint",
-     "Add the Simplified Chinese texts of the HDR shadow curve row",
-     "Keep the region map's lines to region ids and whole lines"
+     "Merge pull request #414 from TechnoOerba/pr/mod-enemies",
+     "Merge pull request #409 from TechnoOerba/pr/creator-layout",
+     "Merge pull request #404 from TechnoOerba/pr/region-mod-guide",
+     "Merge pull request #416 from TechnoOerba/pr/mod-zip-mod-root",
+     "Say that Add archive keeps mod.json now that #406 is merged",
+     "Keep a mod's minimap tiles when Setup or the F1 Mods tab installs it",
+     "Merge master (10ef2f39) into pr/creator-layout",
+     "Merge master (10ef2f39) into pr/mod-enemies"
     ]
    }
   ]
@@ -11640,21 +11640,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-06T18:25:56Z",
+  "pushed_at": "2026-12-08T19:08:37Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-06T18:25:56Z",
+    "last_commit": "2026-12-08T19:08:37Z",
     "subjects": [
-     "Merge pull request #317 from AksharDP/t3/translation-mod-support",
-     "Check the prompt files for mod conflicts without picking the prompt set at boot",
-     "Count prompt-file and code conflicts the way the game uses them, skip pack 5 for mod text, and pick the Yuzu-layout mod folder by name",
-     "Count mod conflicts only between installed packs, and give a tie at a contested code site to the earlier patch file",
-     "Merge remote-tracking branch 'origin/main' into t3/translation-mod-support",
-     "Let the Mods tab's order decide an instruction two mods' code patches change",
-     "Let the Mods tab's order decide a file mods put under different packs",
-     "Keep pack precedence and language detection with the new mod layouts"
+     "Merge pull request #322 from AksharDP/t3/fix-issue-321",
+     "Merge pull request #318 from ShannoonRuaaa/fix/ultrawide-objective-flicker",
+     "Merge pull request #320 from ShannoonRuaaa/fix/zh-taa-translations",
+     "Merge pull request #319 from ShannoonRuaaa/fix/menu-version-buffer",
+     "Draw the radial blur at the frame's size above 1280x720 (issue 321)",
+     "Add Simplified and Traditional Chinese translations for TAA and game sharpening options",
+     "Widen Settings header version buffers so full game name fits",
+     "Merge pull request #317 from AksharDP/t3/translation-mod-support"
     ]
    }
   ]
@@ -12207,21 +12207,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-08T17:07:12Z",
+  "pushed_at": "2026-12-09T03:53:35Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-08T16:48:41Z",
+    "last_commit": "2026-12-09T03:47:36Z",
     "subjects": [
-     "Merge fix/d2r-copy-no-unverified-claim into main（gate2）",
-     "Merge fix/android-libpack-stale into main（gate2）",
-     "Merge fix/devicectl-err-in-log into main（gate2）",
-     "fix(downstream): 确认页去掉没有实测依据的「原版方案报错进不了菜单」一句",
-     "Merge fix/mesh-nil-fragment into main（gate2）",
-     "fix(nvn mesh): 网格管线没有片元函数时不再交给 Metal 中止进程（#351）",
-     "预编库旧版提示：撤掉 launch/start 拆分（不拦以后用不着），旧版提示行缓冲放大到 2048 防 format-truncation",
-     "链号不符只提示不拦：去掉开始前的「需要更新」对话框，开始时一条事实提示（旧版本出的库，新场景首次会卡，重新导出即可）"
+     "Merge fix/cc-cache-dep-spaces into main（gate2）",
+     "Merge fix/red-pick-decorated into main（gate2）",
+     "gate: 红步结论认带「┊」前缀的行首【红】，不取配方回显里的 echo \"【红】…\"",
+     "Merge take/pr2851-m into main（gate2合组）",
+     "Merge take/pr2849-m into main（gate2合组）",
+     "Merge diag/lowva-before-host into main（gate2合组）",
+     "Merge take/pr2847-m into main（gate2合组）",
+     "Merge fix/linux-portable-prepare-rebuild into main（gate2合组）"
     ]
    }
   ]
@@ -13941,5 +13941,25 @@
  "astimegoesbyus/Fork-d2r-mobile": {
   "pushed_at": "2026-12-07T09:45:24Z",
   "branches": []
+ },
+ "winterskycode/freudentranen": {
+  "pushed_at": "2026-11-27T21:26:55Z",
+  "branches": [
+   {
+    "branch": "main",
+    "mirror": false,
+    "last_commit": "2026-11-27T21:22:39Z",
+    "subjects": [
+     "PGO profile from the current code; pgo.sh passes options to bench.py",
+     "MacNativeGames at 4dec765e (upstream 7c5026cb merged)",
+     "lsfg_test: LSFG_TEST_TIME measures LSFG's GPU time; 16-bit shaders accepted",
+     "release.sh: the source archive holds the zeldaVR folders games/totk links to, and a dangling link fails it",
+     "Integer address folding: shaders' provable uniform components become constants",
+     "Release workflow: the tag object fetched again before its message becomes the notes",
+     "Build marker: the launcher header and the log say whether libtotk.so has PGO and ThinLTO",
+     "release.sh: the source archive takes the Mesa commit of the base the build used"
+    ]
+   }
+  ]
  }
 }
