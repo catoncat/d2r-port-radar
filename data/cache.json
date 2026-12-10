@@ -1871,21 +1871,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-09T18:35:49Z",
+  "pushed_at": "2026-12-10T08:48:07Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-09T18:12:56Z",
+    "last_commit": "2026-12-10T08:43:57Z",
     "subjects": [
-     "gfx/nvn: anti-alias frame generation pyramid and coarsest search",
-     "packing: pack RomFS mod folders into the iOS app (--romfs-overlay)",
-     "nvn/present: bound multi-tick display-link holds by counted ticks",
-     "game: add Mario Tennis Aces 3.1.1",
-     "nvn/present: use actual display-link tick period on slower screens",
-     "nvn/mtl: serialize present_now commits and g_snap_res updates under g_res_commit_mu",
-     "games/01002FF008C24000: add Ring Fit Adventure Mac boot profile",
-     "game: add Cubic Cosmos 1.3"
+     "host/chat: take local camera mode event and mode query (PR #3923)",
+     "game: port eFootball Kick-Off!",
+     "host/memory: size Monolith 60 GB allocator at run time",
+     "host/tests: add watchdog and fail-fast checks in t_net",
+     "host/net: support IPPROTO_IP options on offline local UDP sockets (PR #3888)",
+     "host: ignore sa_len on socket addresses and end the guest on svcExitProcess (PR #3919)",
+     "rewriter/idtech: allow 60 fps during DOOM's adaptive gameplay",
+     "host/switch2: clear factory shipping mode via console BLE init (PR #3917)"
     ]
    }
   ]
@@ -1951,19 +1951,19 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-09T11:17:21Z",
+  "pushed_at": "2026-12-10T02:59:03Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-09T11:17:20Z",
+    "last_commit": "2026-12-10T02:59:02Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（222 个项目）",
      "chore: 自动同步 Star 地图（221 个项目）",
      "chore: 自动同步 Star 地图（221 个项目）",
      "chore: 自动同步 Star 地图（220 个项目）",
      "chore: 自动同步 Star 地图（220 个项目）",
-     "chore: 自动同步 Star 地图（219 个项目）",
      "chore: 自动同步 Star 地图（219 个项目）",
      "chore: 自动同步 Star 地图（219 个项目）"
     ]
@@ -1979,12 +1979,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-09T05:53:21Z",
+  "pushed_at": "2026-12-09T21:16:22Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-09T05:53:20Z",
+    "last_commit": "2026-12-09T21:16:20Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4183,21 +4183,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-09T19:49:49Z",
+  "pushed_at": "2026-12-10T09:17:42Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-09T19:44:42Z",
+    "last_commit": "2026-12-10T09:17:34Z",
     "subjects": [
-     "fix(botw): mist and other sparse particles keep the console's density at every frame rate (#2506)",
-     "fix(botw): the inventory's next-page column no longer turns opaque for a frame (#2484)",
-     "fix(botw): frame interpolation keeps working with SMAA, FXAA Quality and FXAA off (#2485)",
-     "fix(mods): several TotK mods' resource size tables are merged, not replaced (#2510)",
-     "fix(ci): the keyboard probes link again, and no path of the maintainer's Mac in the tree",
-     "Merge pull request #2522 from oneincase: fefw opt-in shader and barrier switches, default off",
-     "Merge pull request #2515 from oneincase: fefw Route B aspect ratio and the render-target pool at 4K",
-     "Merge pull request #2525 from leodesca01: TOTK DualSense icons with the Simple PS5 UI mod"
+     "feat(acnh): send new shaders and pipelines to the shader inbox, as Mario Kart 8 Deluxe does",
+     "fix(launcher): a frame lock is never held back: Start game passes TOTK_MFX=0 only when interpolation is asked for",
+     "chore: merge the shader inbox into the lists",
+     "feat(acnh): pack and start like Zelda: GameData and ShaderData bundles, a shader list, the pipeline archive, the title after the warm-up",
+     "fix(ports): one pipeline, one key in every port's runtime, as Zelda's",
+     "fix(acnh): items and things at the sides of wide windows are drawn at once, without walking",
+     "test: the Launcher's game count and five port build tests follow 3bb13be2 and 95aa036c",
+     "feat(ports): pack and start like Zelda: ShaderData and GameData bundles, the pipeline archive, the seed read in place"
     ]
    }
   ]
@@ -9539,21 +9539,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-09T12:17:13Z",
+  "pushed_at": "2026-12-10T07:48:06Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-09T12:17:11Z",
+    "last_commit": "2026-12-10T07:48:03Z",
     "subjects": [
+     "docs(games): sync compatibility docs and Pages index to 503 profiles (#1894)",
+     "docs: refresh outdated READMEs and games badge for v1.5.4 and 503 profiles (#1892)",
      "fix(cheats): align 127-byte UTF-8 key truncation, unbaked_code status, and Mac IPA metadata lookup (#1886)",
      "chore(engine): bump upstream to 12809b7d0fa1 (178 commits) (#1885)",
      "fix(ios): distinguish incomplete and version-mismatched romfs images in folder diagnostics (#1883)",
      "fix(patches): keep iOS settings gear reachable during TV play with controller (#1882)",
      "fix(patches): support IPPROTO_IP options on offline local UDP sockets (#1881)",
-     "Merge pull request #1870 from LNPANDY/dependabot/pip/frontend/bundled-python/bundled-python-9364dc677c",
-     "Merge pull request #1871 from LNPANDY/dependabot/github_actions/actions-321546ba53",
-     "ci: bump actions/setup-node from 7.1.0 to 7.2.0 in the actions group"
+     "Merge pull request #1870 from LNPANDY/dependabot/pip/frontend/bundled-python/bundled-python-9364dc677c"
     ]
    }
   ]
@@ -10261,21 +10261,21 @@
   "branches": []
  },
  "Xc1Ym/LumaNX": {
-  "pushed_at": "2026-12-09T07:55:06Z",
+  "pushed_at": "2026-12-10T08:21:45Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-09T07:54:57Z",
+    "last_commit": "2026-12-10T08:21:37Z",
     "subjects": [
+     "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
      "Merge pull request #73 from Xc1Ym/codex/fix-nxnative-metalfx-motion-sdk",
      "Retry ad-hoc packaging signatures after timestamp mismatch",
      "Guard MetalFX output-size motion vectors on older SDKs",
      "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
-     "Merge pull request #72 from Xc1Ym/codex/restore-derived-profile-59",
-     "Merge pull request #71 from Xc1Ym/codex/fix-nxnative-sync-20261207"
+     "Merge pull request #72 from Xc1Ym/codex/restore-derived-profile-59"
     ]
    }
   ]
@@ -11655,7 +11655,7 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-09T21:13:27Z",
+  "pushed_at": "2026-12-09T22:25:04Z",
   "branches": [
    {
     "branch": "main",
@@ -12222,21 +12222,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-09T21:13:21Z",
+  "pushed_at": "2026-12-10T09:30:59Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-09T21:12:40Z",
+    "last_commit": "2026-12-10T09:26:49Z",
     "subjects": [
-     "Merge fix/adopt-virtual-img into main（gate2）",
-     "Merge fix/fps-limit-shown-period-r2 into main（gate2）",
-     "Merge fix/android-linux-host-red into main（gate2合组）",
-     "Merge take/pr2826 into main（gate2合组）",
-     "test: 单测按文件路径加载 pack/img.py，不把 pack/ 插进模块路径",
-     "fix(push): 加载 pack/img.py 不再把 pack/ 插进模块路径",
-     "fix(img): 虚拟 IMG 源文件同一时间只开一个",
-     "fix(adopt): 收资源包只写虚拟描述 game.img.v，不在电脑上整份重写 game.img"
+     "Merge perf/se-phase-split into main（gate2）",
+     "直连出库分段行：iOS 上取不到本进程 CPU 时记「不可得」，不再抛异常让段 7 失败",
+     "抠码测试补编译 / 入仓计时字段替身（分段读数给 Metal.Compile 加了 CcTicks / StTicks）",
+     "t_dsh_activity：生产阶段数随拉取库合批（_bp）加一，期望 5 个可释放 Ticker 作用域",
+     "翻译器改动登记：改写攒齐一次拼装 / 污点扫描去正则 / 签名并行 / 拉取库合批，3 款 56936 键产物全同",
+     "装完后台编基础管线按路数并行：每路一个编译器复用到底，按片元源码分单元领活",
+     "拉取库 _bp 按批合编：出库走 VarBatches，设备 / 出包基础管线按库里的带前缀名取入口",
+     "直连出库：顶点补齐变体的片元输入并集改并行读"
     ]
    }
   ]
@@ -13996,5 +13996,29 @@
     ]
    }
   ]
+ },
+ "vietduc888/d2r-mobile": {
+  "pushed_at": "2026-12-10T07:44:13Z",
+  "branches": [
+   {
+    "branch": "main",
+    "ahead": 1,
+    "behind": 0,
+    "files": 6,
+    "real_files": 4,
+    "dirs": [
+     "dm/gfx",
+     "dm/host"
+    ],
+    "last_commit": "2026-12-10T07:44:10Z",
+    "subjects": [
+     "Reduce Metal render-pass and shader lookup overhead on the Season 16 host"
+    ]
+   }
+  ]
+ },
+ "Arnold4869/d2r-mobile": {
+  "pushed_at": "2026-12-10T05:13:36Z",
+  "branches": []
  }
 }
