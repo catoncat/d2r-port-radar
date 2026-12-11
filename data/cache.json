@@ -1771,21 +1771,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-09T10:53:45Z",
+  "pushed_at": "2026-12-10T14:06:51Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-09T10:53:43Z",
+    "last_commit": "2026-12-10T14:06:50Z",
     "subjects": [
+     "radar 2026-12-10",
      "radar 2026-12-09",
      "radar 2026-12-08",
      "radar 2026-12-07",
      "radar 2026-12-06",
      "radar 2026-12-05",
      "radar 2026-12-04",
-     "radar 2026-12-02",
-     "radar 2026-12-01"
+     "radar 2026-12-02"
     ]
    }
   ]
@@ -1871,21 +1871,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-10T08:48:07Z",
+  "pushed_at": "2026-12-11T03:47:02Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-10T08:43:57Z",
+    "last_commit": "2026-12-11T03:21:20Z",
     "subjects": [
-     "host/chat: take local camera mode event and mode query (PR #3923)",
-     "game: port eFootball Kick-Off!",
-     "host/memory: size Monolith 60 GB allocator at run time",
-     "host/tests: add watchdog and fail-fast checks in t_net",
-     "host/net: support IPPROTO_IP options on offline local UDP sockets (PR #3888)",
-     "host: ignore sa_len on socket addresses and end the guest on svcExitProcess (PR #3919)",
-     "rewriter/idtech: allow 60 fps during DOOM's adaptive gameplay",
-     "host/switch2: clear factory shipping mode via console BLE init (PR #3917)"
+     "game: port DELTARUNE Switch 2 update v655360",
+     "chain/rt: skip unsupported RT libraries in full shader builds",
+     "game: port Chicory: A Colorful Tale 1.0.4",
+     "game: port Into The Breach 1.2.88",
+     "game: port Pokémon Legends: Z-A – Nintendo Switch 2 Edition 2.0.2",
+     "chain/feedback: read NVN2 multi-buffer capture layouts",
+     "nvn/dlss: preserve temporal scalers across unsupported scales",
+     "tools/gui: protect build folders, anchor DM_SAVE, and scan library async"
     ]
    }
   ]
@@ -1911,21 +1911,21 @@
   ]
  },
  "HachiMiku39/pjdv_mega39s_ios": {
-  "pushed_at": "2026-12-08T16:33:00Z",
+  "pushed_at": "2026-12-10T14:39:30Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-08T16:32:46Z",
+    "last_commit": "2026-12-10T14:39:17Z",
     "subjects": [
+     "Enable verified 0.3.0b3 Mac update feed",
+     "Release 0.3.0b3: fix XCI and key selection on iPhone and iPad",
      "Enable verified 0.3.0b2 feed and exercise Mac update and recovery",
      "Release 0.3.0b2 with full installers and signed Mac delta updates",
      "Release PJDV M39 0.3.0b1 with Ghost Rule benchmarking and import persistence",
      "Release PJDV M39 0.2.3 with native 1080p and high-refresh chart rendering",
      "Release PJDV M39 0.2.2 with localized mod costume font fix",
-     "Release PJDV M39 0.2.1 with per-file mod installation feedback",
-     "Release 0.2.0 build 6 with multi-mod composition and offline host updates",
-     "Release PJDV M39 0.2.0 build 1"
+     "Release PJDV M39 0.2.1 with per-file mod installation feedback"
     ]
    }
   ]
@@ -1951,20 +1951,20 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-10T02:59:03Z",
+  "pushed_at": "2026-12-10T22:38:15Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-10T02:59:02Z",
+    "last_commit": "2026-12-10T22:38:14Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（222 个项目）",
      "chore: 自动同步 Star 地图（221 个项目）",
      "chore: 自动同步 Star 地图（221 个项目）",
      "chore: 自动同步 Star 地图（220 个项目）",
      "chore: 自动同步 Star 地图（220 个项目）",
-     "chore: 自动同步 Star 地图（219 个项目）",
      "chore: 自动同步 Star 地图（219 个项目）"
     ]
    }
@@ -1979,12 +1979,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-09T21:16:22Z",
+  "pushed_at": "2026-12-10T09:48:16Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-09T21:16:20Z",
+    "last_commit": "2026-12-10T09:48:15Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4183,21 +4183,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-10T09:17:42Z",
+  "pushed_at": "2026-12-10T11:07:56Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-10T09:17:34Z",
+    "last_commit": "2026-12-10T11:07:47Z",
     "subjects": [
+     "feat(launcher): the cases in the user's order of 2026-12-10: Animal Crossing, Mario Kart 8 Deluxe and Super Mario Odyssey after Donkey Kong Bananza",
+     "test(acnh): the seed tests start Python with -B, as every -I command must",
+     "feat(acnh): the shader seed reads agl's shader packages and translates the shared list, as Zelda's seed does",
      "feat(acnh): send new shaders and pipelines to the shader inbox, as Mario Kart 8 Deluxe does",
      "fix(launcher): a frame lock is never held back: Start game passes TOTK_MFX=0 only when interpolation is asked for",
      "chore: merge the shader inbox into the lists",
      "feat(acnh): pack and start like Zelda: GameData and ShaderData bundles, a shader list, the pipeline archive, the title after the warm-up",
-     "fix(ports): one pipeline, one key in every port's runtime, as Zelda's",
-     "fix(acnh): items and things at the sides of wide windows are drawn at once, without walking",
-     "test: the Launcher's game count and five port build tests follow 3bb13be2 and 95aa036c",
-     "feat(ports): pack and start like Zelda: ShaderData and GameData bundles, the pipeline archive, the seed read in place"
+     "fix(ports): one pipeline, one key in every port's runtime, as Zelda's"
     ]
    }
   ]
@@ -9539,21 +9539,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-10T07:48:06Z",
+  "pushed_at": "2026-12-10T23:15:15Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-10T07:48:03Z",
+    "last_commit": "2026-12-10T23:15:15Z",
     "subjects": [
-     "docs(games): sync compatibility docs and Pages index to 503 profiles (#1894)",
-     "docs: refresh outdated READMEs and games badge for v1.5.4 and 503 profiles (#1892)",
-     "fix(cheats): align 127-byte UTF-8 key truncation, unbaked_code status, and Mac IPA metadata lookup (#1886)",
-     "chore(engine): bump upstream to 12809b7d0fa1 (178 commits) (#1885)",
-     "fix(ios): distinguish incomplete and version-mismatched romfs images in folder diagnostics (#1883)",
-     "fix(patches): keep iOS settings gear reachable during TV play with controller (#1882)",
-     "fix(patches): support IPPROTO_IP options on offline local UDP sockets (#1881)",
-     "Merge pull request #1870 from LNPANDY/dependabot/pip/frontend/bundled-python/bundled-python-9364dc677c"
+     "Merge pull request #1867 from jackhanyuan/fix/player-picker-menu-and-pill",
+     "Merge pull request #1900 from LNPANDY/v0lumehi/fix-nup-space-estimate-dedupe",
+     "Merge pull request #1899 from LNPANDY/v0lumehi/fix-mng-removed-game-message",
+     "Merge pull request #1898 from LNPANDY/v0lumehi/fix-qt-segmented-press-bubbles-to-titlebar",
+     "Merge pull request #1897 from LNPANDY/v0lumehi/fix-save-users-v2-old-engine",
+     "test(launcher): expect 10 MacNativeGames titles in the supported games search",
+     "fix(launcher): count a game file once in the build space estimate",
+     "fix(launcher): say MacNativeGames dropped a game instead of old build tools"
     ]
    }
   ]
@@ -10452,19 +10452,19 @@
   "branches": []
  },
  "Carter54git/Greates-Games-Decompilations-List": {
-  "pushed_at": "2026-12-09T16:30:07Z",
+  "pushed_at": "2026-12-10T17:01:05Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-09T16:30:05Z",
+    "last_commit": "2026-12-10T17:01:03Z",
     "subjects": [
+     "Add files via upload",
+     "Update catalog for December 10, 2026",
      "Add files via upload",
      "Update catalog for December 9, 2026",
      "Add files via upload",
      "Update catalog for December 7, 2026",
-     "Add files via upload",
-     "Add files via upload",
      "Add files via upload",
      "Add files via upload"
     ]
@@ -10543,21 +10543,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-07T20:19:25Z",
+  "pushed_at": "2026-12-10T18:53:35Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-07T20:19:25Z",
+    "last_commit": "2026-12-10T16:28:24Z",
     "subjects": [
-     "Merge pull request #699 from mamcjr/feat/pn-mods",
-     "Merge remote-tracking branch 'origin/main' into feat/pn-mods",
-     "Merge pull request #698 from mamcjr/feat/pn-input",
-     "Merge remote-tracking branch 'origin/main' into feat/pn-input",
-     "Merge pull request #700 from mamcjr/feat/pn-pipelines",
-     "Merge remote-tracking branch 'origin/main' into feat/pn-mods",
-     "Merge remote-tracking branch 'origin/main' into feat/pn-input",
-     "Merge remote-tracking branch 'origin/main' into feat/pn-pipelines"
+     "Release 0.6.5-beta (versionCode 63)",
+     "Merge pull request #702 from mamcjr/feat/pn-v160",
+     "Merge pull request #710 from mamcjr/feat/overlay-driver-badge",
+     "Merge pull request #709 from mamcjr/feat/mods-order-ui",
+     "Merge pull request #708 from mamcjr/fix/bnp-logs-only",
+     "Mods: each mod's place and up / down arrows on its own row",
+     "Mods: a .bnp edit inside an actor pack raises the pack's RSTB size too (Stasis No Cooldown: endless loading)",
+     "Mods: a .bnp with only logs is imported (Stasis No Cooldown and Ultra Long Duration)"
     ]
    }
   ]
@@ -10759,7 +10759,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-09T20:15:08Z",
+  "pushed_at": "2026-12-10T17:14:31Z",
   "branches": [
    {
     "branch": "main",
@@ -10779,21 +10779,21 @@
   ]
  },
  "Desm0nt/doom-port": {
-  "pushed_at": "2026-11-26T19:50:33Z",
+  "pushed_at": "2026-12-10T11:07:50Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-26T19:50:28Z",
+    "last_commit": "2026-12-10T11:07:48Z",
     "subjects": [
+     "v0.5.9-test: opt-in Adreno GPU clock floor, GSR alongside FSR 1 + first-launch modal, Aim Assist sync, VMA coalesce crash fix (#63), Adreno 740 UBWC hint fix (#59)",
      "v0.5.8: 30 FPS holds only in real scenes (#55 follow-up), Gboard OK fix, PanVK no BC emulation, GPU clock floor, BC->ASTC on GPU, device fault report, shared front end update; license GPL-3.0-or-later",
      "v0.5.7: cutscenes keep the tick the game asks for, present follows it (#55)",
      "v0.5.6: SGSR 2 upscales over the game's TAA by default (steady light); A-replay route kept behind a switch",
      "v0.5.6: FSR 1 upscale instead of GSR (#44), experimental SGSR 2 temporal upscaler, gear upscaler choice",
      "v0.5.5-test1: issue #45 RADV-Xclipse test row (5 variants, restart after confirmation), DM_GFX_UBO_ALIGN",
      "v0.5.5: 40 / 45 fps limit (#36), driver fallback notice as a dialog, NVN command memory lifetime (HLE-38), RADV-Xclipse BC default back to the driver",
-     "v0.5.4-test1: RADV-Xclipse loads with RADV_XCLIPSE_NO_BC_EMU=1, BC4-BC7 decoded by the port like on the stock driver (refs #45)",
-     "v0.5.3: descriptor memo keeps sets with dynamic or empty uniform buffers (VK-UBO-MEMO refinement)"
+     "v0.5.4-test1: RADV-Xclipse loads with RADV_XCLIPSE_NO_BC_EMU=1, BC4-BC7 decoded by the port like on the stock driver (refs #45)"
     ]
    }
   ]
@@ -11655,21 +11655,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-09T22:25:04Z",
+  "pushed_at": "2026-12-10T20:37:56Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-08T19:08:37Z",
+    "last_commit": "2026-12-10T20:02:17Z",
     "subjects": [
-     "Merge pull request #322 from AksharDP/t3/fix-issue-321",
-     "Merge pull request #318 from ShannoonRuaaa/fix/ultrawide-objective-flicker",
-     "Merge pull request #320 from ShannoonRuaaa/fix/zh-taa-translations",
-     "Merge pull request #319 from ShannoonRuaaa/fix/menu-version-buffer",
-     "Draw the radial blur at the frame's size above 1280x720 (issue 321)",
-     "Add Simplified and Traditional Chinese translations for TAA and game sharpening options",
-     "Widen Settings header version buffers so full game name fits",
-     "Merge pull request #317 from AksharDP/t3/translation-mod-support"
+     "Merge pull request #334 from AksharDP/t3/fix-blade-timing-just-range-growth",
+     "Merge pull request #326 from AksharDP/pr-nvidia-shadow",
+     "Merge pull request #329 from AksharDP/t3/guest-submit-dedup-pr",
+     "Merge remote-tracking branch 'origin/main' into t3/fix-blade-timing-just-range-growth",
+     "Merge remote-tracking branch 'origin/main' into pr-nvidia-shadow",
+     "Merge remote-tracking branch 'origin/main' into t3/guest-submit-dedup-pr",
+     "Merge pull request #338 from AksharDP/t3/fix-snapshot-fixture-fence-stub",
+     "Give the snapshot cache fixture a vk_sync_fence_done: collect_locked reads it since the completion counter change, and the fail-fast stub ended the drain case"
     ]
    }
   ]
@@ -12222,21 +12222,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-10T09:30:59Z",
+  "pushed_at": "2026-12-11T05:22:26Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-10T09:26:49Z",
+    "last_commit": "2026-12-11T05:07:05Z",
     "subjects": [
-     "Merge perf/se-phase-split into main（gate2）",
-     "直连出库分段行：iOS 上取不到本进程 CPU 时记「不可得」，不再抛异常让段 7 失败",
-     "抠码测试补编译 / 入仓计时字段替身（分段读数给 Metal.Compile 加了 CcTicks / StTicks）",
-     "t_dsh_activity：生产阶段数随拉取库合批（_bp）加一，期望 5 个可释放 Ticker 作用域",
-     "翻译器改动登记：改写攒齐一次拼装 / 污点扫描去正则 / 签名并行 / 拉取库合批，3 款 56936 键产物全同",
-     "装完后台编基础管线按路数并行：每路一个编译器复用到底，按片元源码分单元领活",
-     "拉取库 _bp 按批合编：出库走 VarBatches，设备 / 出包基础管线按库里的带前缀名取入口",
-     "直连出库：顶点补齐变体的片元输入并集改并行读"
+     "Merge take/pr2940 into main（gate2）",
+     "Merge take/pr2997 into main（gate2）",
+     "Merge fix/mali-dref-arr-gather into main（gate2）",
+     "Merge fix/android-fullscreen-switch into main（gate2）",
+     "复审 #2997：预热调度单测跟上新顺序（先载入清单再配方预热），去掉 gcc 判的误导缩进",
+     "Merge take/pr2962 into main（gate2）",
+     "复审 #2997：配方预热挪到清单载入之后，冷编期间照常定期落盘",
+     "feat(android): 按包内真实配方预热 LibPack 图形管线"
     ]
    }
   ]
@@ -13663,21 +13663,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-12-09T17:15:33Z",
+  "pushed_at": "2026-12-10T18:45:39Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-09T17:15:30Z",
+    "last_commit": "2026-12-10T18:45:37Z",
     "subjects": [
+     "chore: daily refresh 2026-12-10",
      "chore: daily refresh 2026-12-09",
      "chore: daily refresh 2026-12-08",
      "chore: daily refresh 2026-12-07",
      "chore: daily refresh 2026-12-06",
      "chore: daily refresh 2026-12-05",
      "chore: daily refresh 2026-12-04",
-     "chore: daily refresh 2026-12-03",
-     "chore: daily refresh 2026-12-01"
+     "chore: daily refresh 2026-12-03"
     ]
    }
   ]
@@ -14020,5 +14020,25 @@
  "Arnold4869/d2r-mobile": {
   "pushed_at": "2026-12-10T05:13:36Z",
   "branches": []
+ },
+ "thunderfireCN/livecontainer-sources": {
+  "pushed_at": "2026-12-11T01:00:40Z",
+  "branches": [
+   {
+    "branch": "main",
+    "mirror": false,
+    "last_commit": "2026-12-11T01:00:39Z",
+    "subjects": [
+     "chore: update sources from upstream releases",
+     "chore: update sources from upstream releases",
+     "chore: update sources from upstream releases",
+     "ci: skip later rounds after a successful run today",
+     "chore: delete Reloc source file",
+     "docs: remove Reloc source link",
+     "chore: remove Reloc from 实用工具 source",
+     "chore: remove Reloc source (upstream discontinued)"
+    ]
+   }
+  ]
  }
 }
