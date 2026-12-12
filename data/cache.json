@@ -1771,21 +1771,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-11T14:42:11Z",
+  "pushed_at": "2026-12-12T14:31:33Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-11T14:42:10Z",
+    "last_commit": "2026-12-12T14:31:32Z",
     "subjects": [
+     "radar 2026-12-12",
      "radar 2026-12-11",
      "radar 2026-12-10",
      "radar 2026-12-09",
      "radar 2026-12-08",
      "radar 2026-12-07",
      "radar 2026-12-06",
-     "radar 2026-12-05",
-     "radar 2026-12-04"
+     "radar 2026-12-05"
     ]
    }
   ]
@@ -1871,21 +1871,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-11T20:29:51Z",
+  "pushed_at": "2026-12-12T14:53:36Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-11T20:21:21Z",
+    "last_commit": "2026-12-12T14:51:06Z",
     "subjects": [
-     "gfx/nvn: snapshot read-only compute storage buffers at submit",
-     "gfx/nvn: respect DLSS network output resolution inside larger output textures",
-     "game: default Another Code: Recollection to 60 fps",
-     "game: Another Code: Recollection reaches gameplay on Mac",
-     "game: port Animal Crossing New Horizons Switch 2 Edition",
-     "packing/pso: scale per-group failure cap and propagate bad shaders within a batch",
-     "packing: keep portable path separators in pak, shader, and Frostbite discovery (PR #3985)",
-     "packing/tools: avoid unnecessary symlinks and handle OSError on dead Oodle pipes (#3987)"
+     "packing/nup: split flattened Switch 2 packs on System/AddressTable (#4019)",
+     "game: port Disco Elysium - The Final Cut 1.0.13",
+     "tools/prewarm: import inbox seed lists",
+     "host/arm32: add AOT ARM32-to-AArch64 support and port Rune Factory 4 Special 1.0.1",
+     "game: port Barony 4.3.2",
+     "host/ldn: implement nn::ldn::ConnectPrivate (#4020)",
+     "host/ldn: handle nn::ldn::SetWirelessControllerRestriction",
+     "game: port Return to Monkey Island 1.1.1a"
     ]
    }
   ]
@@ -1951,20 +1951,20 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-11T15:02:10Z",
+  "pushed_at": "2026-12-12T09:31:35Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-11T15:02:09Z",
+    "last_commit": "2026-12-12T09:31:34Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（222 个项目）",
      "chore: 自动同步 Star 地图（221 个项目）",
      "chore: 自动同步 Star 地图（221 个项目）",
-     "chore: 自动同步 Star 地图（220 个项目）",
      "chore: 自动同步 Star 地图（220 个项目）"
     ]
    }
@@ -1979,12 +1979,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-11T05:57:52Z",
+  "pushed_at": "2026-12-11T23:41:20Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-11T05:57:51Z",
+    "last_commit": "2026-12-11T23:41:19Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4183,21 +4183,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-11T21:50:40Z",
+  "pushed_at": "2026-12-12T14:04:11Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-11T21:50:32Z",
+    "last_commit": "2026-12-12T13:46:28Z",
     "subjects": [
-     "feat(totk): the 金手指 page has the app's own 1.4.3 cheats: rupees, hearts, stamina, battery, slots, materials, Zonai devices, attack / defence Lv3, add the Master Sword, Hylian Shield, Demon King's Bow and armour, Autobuild without Zonaite, devices in shrines",
-     "fix(runtime): a Switch 2 game may create a thread on cores 3-5, as its own main.npdm allows (every six-core scheduler)",
-     "fix(tests): the GOB order probe asks the GPU for the Metal 4 family, so the CI's virtual GPU skips the Metal 4 check (after 3c672d2d)",
-     "fix(gfx): vertex c0+0x644 holds the draw's base instance, so Pokopia's 8 instanced vertex shaders are made and its packaging's pipeline archive step works again",
-     "fix(gfx): the camlog reset is back at the start of the present, outside the DM_TEST_LINK_STALL block (after 80736773)",
-     "perf(runtime): a yield takes the scheduler lock only when a thread waits for a core (every scheduler copy)",
-     "fix(gfx): a texture keeps its device's order inside a GOB, so Tears of the Kingdom NS2's Switch 1 textures are read in the Tegra X1's order",
-     "fix(tmnt): the import record names the new digests of nvn_mtl.m and nvn_texels_region_probe.h (after 50ddce26)"
+     "fix(tests): the RomFS path tests compile the shared header as their game does",
+     "Merge local main (d30f89fc) into claude/unify",
+     "fix(gfx): an absent integer vertex input keeps reading zeros, in every game's copy (after PR #2537)",
+     "Merge PR #2537: fix(gfx): an absent vertex attribute reads (0, 0, 0, 1), so a Brightbloom's stem stays under its bud (#2535) (JohnDeved)",
+     "fix(acnh): the host build follows the translator link inside the repository",
+     "Merge local main (7e0d2d70) into claude/unify",
+     "fix(gfx): an absent vertex attribute reads (0, 0, 0, 1), so a Brightbloom's stem stays under its bud (#2535)",
+     "docs(launcher): 1.2.4's update notes are the user's seven lines"
     ]
    }
   ]
@@ -8606,7 +8606,7 @@
   ]
  },
  "zhiqiangj217/d2r-mobile": {
-  "pushed_at": "2026-12-01T13:45:10Z",
+  "pushed_at": "2026-12-12T04:50:31Z",
   "branches": []
  },
  "sky266/d2r-mobile-build": {
@@ -10481,21 +10481,21 @@
   "branches": []
  },
  "Carter54git/Greates-Games-Decompilations-List": {
-  "pushed_at": "2026-12-11T21:22:58Z",
+  "pushed_at": "2026-12-12T12:27:07Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-11T21:22:55Z",
+    "last_commit": "2026-12-12T12:27:05Z",
     "subjects": [
+     "Add newly verified game ports and refresh latest additions",
      "Update catalog for December 12, 2026",
      "Add files via upload",
      "Update catalog for December 10, 2026",
      "Add files via upload",
      "Update catalog for December 9, 2026",
      "Add files via upload",
-     "Update catalog for December 7, 2026",
-     "Add files via upload"
+     "Update catalog for December 7, 2026"
     ]
    }
   ]
@@ -10572,21 +10572,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-11T22:03:09Z",
+  "pushed_at": "2026-12-12T12:49:37Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-11T22:03:09Z",
+    "last_commit": "2026-12-12T12:49:37Z",
     "subjects": [
-     "Merge pull request #722 from mamcjr/fix/634-log-file-close",
-     "Log file: the picked folder's file is closed and opened again, so providers that write on close get it (#634)",
-     "Merge pull request #719 from mamcjr/fix/707-mali-g52",
-     "Mali on render passes: a crash report names the last passes begun, with their framebuffers (#707)",
-     "Merge pull request #718 from mamcjr/feat/overlay-minimal",
-     "Overlay: Frame rate only style, compact items, background and colored frame rate",
-     "Merge pull request #713 from mamcjr/feat/fps120",
-     "Merge pull request #717 from mamcjr/fix/allfiles-access"
+     "Merge pull request #727 from mamcjr/rel/0.7.0",
+     "Mods: a mod found in a title ID's folder (atmosphere/contents/01007EF00011E000) takes the picked folder's name",
+     "Mods: a Switch mod's romfs is looked for 6 levels down, not in the Wii U's content/ (#724)",
+     "PanVK: compute shaders that never finish compiling are skipped, a new worker replaces the stuck one",
+     "Watchdog: a shader job over 10 s is logged, with its thread's frames",
+     "Mali: depth and stencil state set again after each pipeline bind (erratum 3809538, from TOTKDroid)",
+     "Vulkan: BC textures decoded on the CPU under PanVK (from TOTKDroid 60ec7423)",
+     "README: 0.7.0 also keeps one frame interval through events (#678)"
     ]
    }
   ]
@@ -10788,7 +10788,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-11T18:20:50Z",
+  "pushed_at": "2026-12-12T09:26:45Z",
   "branches": [
    {
     "branch": "main",
@@ -11323,21 +11323,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-11T15:48:45Z",
+  "pushed_at": "2026-12-12T07:35:30Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-11T15:48:44Z",
+    "last_commit": "2026-12-12T07:35:30Z",
     "subjects": [
-     "Merge pull request #433 from TechnoOerba/pr/tcl-release-tarballs",
-     "Merge pull request #440 from TechnoOerba/pr/collect-pages",
-     "Merge master into pr/collect-pages",
-     "Merge pull request #420 from WarpedEdge/feature/native-menu-hooks-2-squad-screens",
-     "Merge pull request #417 from WarpedEdge/pr/beard-mod-tool-r2",
-     "Merge pull request #435 from TechnoOerba/pr/collect-sheets",
-     "Merge pull request #444 from TechnoOerba/pr/target-lines",
-     "Merge pull request #436 from TechnoOerba/pr/so-2-population"
+     "Merge pull request #443 from m90403/coop/2b-hub",
+     "Seat the creator when the room opens, ask a HELLO for a cookie, and take the review's other points on the hub.",
+     "Merge remote-tracking branch 'origin/master' into coop/2b-hub",
+     "Merge pull request #442 from m90403/coop/2a-wire-header",
+     "Merge branch 'coop/2a-wire-header' into coop/2b-hub",
+     "Rewrap a comment in coop_wire.h",
+     "Merge branch 'coop/2a-wire-header' into coop/2b-hub",
+     "Check a part before it takes a slot, ignore a repeated part whatever its size, and say what the joiner and the counters guarantee."
     ]
    }
   ]
@@ -11684,21 +11684,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-11T23:17:23Z",
+  "pushed_at": "2026-12-12T01:22:45Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-11T23:17:23Z",
+    "last_commit": "2026-12-12T00:57:45Z",
     "subjects": [
+     "Merge pull request #344 from AksharDP/t3/fix-intel-cloud-flicker",
+     "Decline geometry-mode pairs the pass-through stage cannot keep exact",
+     "Repair the cloud sea's interpolation through a geometry stage on GPUs without fragment shader barycentrics",
      "Merge pull request #343 from AksharDP/t3/low-texture-cache-menu",
      "Read the low texture cache as the menu toggle does and describe its limit",
      "Add the low texture cache to the Advanced tab",
      "Merge pull request #339 from ShannoonRuaaa/codex/low-texture-cache",
-     "Serialize synchronous texture release with Vulkan submission",
-     "Set up the game from a .nup package, without keys (#337)",
-     "Repair the cloud sea's interpolation from the original vertices instead of splitting its quads (#336)",
-     "Merge upstream main into the texture cache branch"
+     "Serialize synchronous texture release with Vulkan submission"
     ]
    }
   ]
@@ -11852,21 +11852,21 @@
   ]
  },
  "simipoB/Galar-Native-Android": {
-  "pushed_at": "2026-12-11T22:06:41Z",
+  "pushed_at": "2026-12-12T06:41:56Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-11T22:06:28Z",
+    "last_commit": "2026-12-12T06:28:02Z",
     "subjects": [
-     "Issue form: this game's name, versions and log folder; debug report is under System",
-     "README: clearer layout for 1.1, and Buy Me a Coffee support",
-     "README: 1.1",
-     "mm_legs.sh: the worktree folder from PORTS_ROOT instead of a fixed home path",
-     "build_apk_pc.sh passes VERSION_NAME (the version players see)",
-     "Native renderer: the late-store log line's comment came before the closing braces (did not build)",
-     "Native renderer: log the first 32 stores that were left out and needed after all",
-     "Native renderer: stores left out learnt per image, not per memory address"
+     "Native renderer: on Mali, present on the submit queue (#439)",
+     "Sword / Shield: the Mali fallback to the older engine also turns on its Vulkan 1.1 floor (#438)",
+     "Native renderer: kept swapchain views go with their swapchain (Mali GPU lost after quick remakes)",
+     "Native renderer: DM_NR_VK_API=1.1, a test switch that runs a Vulkan 1.1 phone's path on a newer GPU (Galar #433)",
+     "Native renderer: a pipeline that crashes the driver's own compiler thread is left out at the next start too (Arceus #176 #177)",
+     "Native renderer: the device's Vulkan is the lower of the driver's and the loader's (Arceus #179)",
+     "App text in Simplified Chinese (Galar-Native-Android #401)",
+     "Sword / Shield: the step pin by default, so the stadium crowd's own 30 plays at full speed (#399)"
     ]
    }
   ]
@@ -12251,21 +12251,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-11T23:39:42Z",
+  "pushed_at": "2026-12-12T14:42:50Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-11T23:27:22Z",
+    "last_commit": "2026-12-12T14:30:24Z",
     "subjects": [
-     "Merge fix/nolib-player-prompt into main（gate2合组）",
-     "Merge fix/thread-test-colima-unready into main（gate2合组）",
-     "Merge take/pr2945 into main（gate2合组）",
-     "Merge arch/integ-replay12 into main（gate2合组）",
-     "Merge hsync/nup-zstdlib into main（gate2）",
-     "Merge hsync/fence-sync-after-commit into main（gate2）",
-     "Merge take/pr3027 into main（gate2合组）",
-     "Merge fix/onphone-py-suite-preconds into main（gate2合组）"
+     "Merge fix/downstream-mirror-first into main（gate2）",
+     "下游包件先试自家镜像：登记了 SHA-256 的项先取 <镜像>/<SHA-256>（只试一遍），取不到再按登记地址各试两遍",
+     "Merge fix/fps-limit-window-state-which into main（gate2）",
+     "Merge fix/vk-ccshim-nodirect into main（gate2）",
+     "t_fps_limit: 窗口状态行标出哪个是被测窗口（render=1）与窗口标题，红摘要按原顺序留 4 行",
+     "Merge fix/ccshim-nodirect into main（gate2）",
+     "编译缓存入口改用 ccache 预处理模式：直接模式看不出排在前面的 -I 目录里新放的同名头文件遮住了原文件",
+     "Merge fix/fi-budget-retry into main（gate2）"
     ]
    }
   ]
@@ -12616,21 +12616,21 @@
   ]
  },
  "simipoB/Arceus-Native-Android": {
-  "pushed_at": "2026-12-11T22:06:43Z",
+  "pushed_at": "2026-12-12T05:59:06Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-11T22:06:28Z",
+    "last_commit": "2026-12-12T05:24:53Z",
     "subjects": [
-     "Issue form: this game's name, versions and log folder; debug report is under System",
-     "README: clearer layout for 1.1, and Buy Me a Coffee support",
-     "README: 1.1",
-     "Merge the published 0.96-1.01 history (arceusrepo/main) into 1.1: the 1.1 tree already holds those fixes in its own form",
-     "mm_legs.sh: the worktree folder from PORTS_ROOT instead of a fixed home path",
-     "build_apk_pc.sh passes VERSION_NAME (the version players see)",
-     "Native renderer: the late-store log line's comment came before the closing braces (did not build)",
-     "Native renderer: log the first 32 stores that were left out and needed after all"
+     "Native renderer: kept swapchain views go with their swapchain (Mali GPU lost after quick remakes)",
+     "Save import: a lone save file under another name becomes main",
+     "Native renderer: a pipeline that crashes the driver's own compiler thread is left out at the next start too (Arceus #176 #177)",
+     "Native renderer: the device's Vulkan is the lower of the driver's and the loader's (Arceus #179)",
+     "App text in Simplified Chinese (Galar-Native-Android #401)",
+     "Legends: Arceus: the older engine after the native renderer loses the GPU twice on Arm's Mali driver",
+     "Native renderer: PowerVR pipelines with a colour gap made without the pipeline cache, as the older engine (Galar #431: BXM-8-256 crashed in its driver from pso_make)",
+     "Build: an official release without libadrenotools is refused (NO_TURNIP_OK=1 to mean it)"
     ]
    }
   ]
@@ -14071,50 +14071,54 @@
   ]
  },
  "mindofenzo/d2r-mobile": {
-  "pushed_at": "2026-12-11T23:37:22Z",
+  "pushed_at": "2026-12-12T04:23:05Z",
   "branches": [
    {
     "branch": "main",
-    "ahead": 29,
+    "ahead": 40,
     "behind": 0,
-    "files": 10,
+    "files": 13,
     "real_files": 9,
     "dirs": [
      "dm/android",
      "dm/host"
     ],
-    "last_commit": "2026-12-11T23:37:21Z",
+    "last_commit": "2026-12-12T04:23:04Z",
     "subjects": [
      "Add files via upload",
      "Add files via upload",
+     "Rename Readme (1).md to Readme.md",
      "Add files via upload",
-     "Add files via upload",
-     "Add files via upload",
-     "Add files via upload",
-     "Add files via upload",
+     "Delete Readme.md",
+     "Delete README.md",
+     "Delete README.es.md",
      "Add files via upload"
     ]
    }
   ]
  },
  "simipoB/Paldea-Native-Android": {
-  "pushed_at": "2026-12-11T22:06:45Z",
+  "pushed_at": "2026-12-12T05:59:12Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-11T22:06:29Z",
+    "last_commit": "2026-12-12T05:24:54Z",
     "subjects": [
-     "Issue form: this game's name, versions and log folder; debug report is under System",
-     "README: clearer layout for 1.1, and Buy Me a Coffee support",
-     "README: 1.1",
-     "Merge the published 0.96-1.01 history (paldea/main) into 1.1: the 1.1 tree already holds those fixes in its own form",
-     "mm_legs.sh: the worktree folder from PORTS_ROOT instead of a fixed home path",
-     "build_apk_pc.sh passes VERSION_NAME (the version players see)",
-     "Native renderer: the late-store log line's comment came before the closing braces (did not build)",
-     "Native renderer: log the first 32 stores that were left out and needed after all"
+     "Native renderer: kept swapchain views go with their swapchain (Mali GPU lost after quick remakes)",
+     "Save import: a lone save file under another name becomes main",
+     "Native renderer: a pipeline that crashes the driver's own compiler thread is left out at the next start too (Arceus #176 #177)",
+     "Native renderer: the device's Vulkan is the lower of the driver's and the loader's (Arceus #179)",
+     "App text in Simplified Chinese (Galar-Native-Android #401)",
+     "Scarlet / Violet: the Stick touch camera in the Controls menu (Paldea-Native-Android #26)",
+     "Scarlet / Violet: the older engine after the native renderer loses the GPU twice on Arm's Mali driver",
+     "Native renderer: PowerVR pipelines with a colour gap made without the pipeline cache, as the older engine (Galar #431: BXM-8-256 crashed in its driver from pso_make)"
     ]
    }
   ]
+ },
+ "yuen70103/fork_d2r-mobile": {
+  "pushed_at": "2026-12-12T04:36:24Z",
+  "branches": []
  }
 }
