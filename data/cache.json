@@ -1771,21 +1771,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-12T14:31:33Z",
+  "pushed_at": "2026-12-13T13:00:55Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-12T14:31:32Z",
+    "last_commit": "2026-12-13T13:00:54Z",
     "subjects": [
+     "radar 2026-12-13",
      "radar 2026-12-12",
      "radar 2026-12-11",
      "radar 2026-12-10",
      "radar 2026-12-09",
      "radar 2026-12-08",
      "radar 2026-12-07",
-     "radar 2026-12-06",
-     "radar 2026-12-05"
+     "radar 2026-12-06"
     ]
    }
   ]
@@ -1871,21 +1871,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-13T05:18:01Z",
+  "pushed_at": "2026-12-13T18:09:25Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T05:11:21Z",
+    "last_commit": "2026-12-13T18:00:56Z",
     "subjects": [
-     "games/Luigi's Mansion 2 HD: support the ARM32 base game",
-     "host/audio: signal OutputStream event on start when queue has room",
-     "games/0100FB700D224000: port Layton's Mystery Journey Deluxe Edition 1.0.1",
-     "games/mgs4: support the Japanese Master Collection release 1.4.4",
-     "games/01006B601380E000: add Kirby's Return to Dream Land Deluxe 1.0.0",
-     "games/lunar: port LUNAR Remastered Collection 1.0.3",
-     "games/Maid of Salvation: register 1.1.3 and seed opening pipelines",
-     "nvn_mtl: query verified indexed archives via MTL4Compiler lookupArchives"
+     "games/ff7r: add FINAL FANTASY VII REMAKE INTERGRADE (Switch 2) 1.0.1",
+     "gfx/nvn: run pressure census off the submit thread and log Mac power state",
+     "gfx/nvn: evict idle sparse textures, unmapped virtual targets, and duplicate spans (#4063)",
+     "games/picross-s9: register PICROSS S9 1.0.0",
+     "games/picross-s8: register PICROSS S8 1.0.0",
+     "games/picross: add Picross S+ 1.0.0",
+     "games/picross-s7: register PICROSS S7 1.2.0",
+     "games/crysis3: target 60 fps in Crysis 3 Remastered"
     ]
    }
   ]
@@ -1951,20 +1951,20 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-13T04:23:14Z",
+  "pushed_at": "2026-12-13T21:30:33Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T04:23:13Z",
+    "last_commit": "2026-12-13T21:30:32Z",
     "subjects": [
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
+     "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（222 个项目）",
-     "chore: 自动同步 Star 地图（221 个项目）",
      "chore: 自动同步 Star 地图（221 个项目）"
     ]
    }
@@ -1979,12 +1979,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-12T14:54:16Z",
+  "pushed_at": "2026-12-13T05:59:54Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-12T14:54:15Z",
+    "last_commit": "2026-12-13T05:59:53Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4183,21 +4183,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-12T14:04:11Z",
+  "pushed_at": "2026-12-13T19:51:03Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-12T13:46:28Z",
+    "last_commit": "2026-12-13T19:35:30Z",
     "subjects": [
-     "fix(tests): the RomFS path tests compile the shared header as their game does",
-     "Merge local main (d30f89fc) into claude/unify",
-     "fix(gfx): an absent integer vertex input keeps reading zeros, in every game's copy (after PR #2537)",
-     "Merge PR #2537: fix(gfx): an absent vertex attribute reads (0, 0, 0, 1), so a Brightbloom's stem stays under its bud (#2535) (JohnDeved)",
-     "fix(acnh): the host build follows the translator link inside the repository",
-     "Merge local main (7e0d2d70) into claude/unify",
-     "fix(gfx): an absent vertex attribute reads (0, 0, 0, 1), so a Brightbloom's stem stays under its bud (#2535)",
-     "docs(launcher): 1.2.4's update notes are the user's seven lines"
+     "Merge PR #2550: a Switch 2 app built from a .nup takes the game's icon from the player's .nup (peachtaozhutou)",
+     "feat(error reports): a crash says what the game was doing, names its registers and why macOS ended it",
+     "fix(fefw): its own game_slot.c lets the user's game start beside others too; every copy is checked (after 0bfd3985)",
+     "feat: the player's games run side by side; only test games still wait until no other game runs",
+     "fix(loader): bind a symbol reference by rtld's rule, so a weak definition two modules share is one object (#2546)",
+     "feat: every exit of a game's process states its reason (shared/runtime/exit_reason.h)",
+     "feat(tk2): a Switch 2 app takes its icon from the player's .nup, not a drawn one",
+     "fix(tmnt): list runtime/crash_log.h among its own files (after 1b65532f)"
     ]
    }
   ]
@@ -9539,21 +9539,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-13T01:13:11Z",
+  "pushed_at": "2026-12-13T16:22:09Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T01:13:10Z",
+    "last_commit": "2026-12-13T16:22:07Z",
     "subjects": [
+     "docs(games): sync compatibility docs, READMEs and Pages index to 621 profiles (#1918)",
+     "engine: bump upstream nxnative to c12cbc9a4211 (#1917)",
+     "fix(ios,win): restore shell Picture Stretch setting and generate arm32_bridges_gen.h on Windows (#1916)",
      "Merge pull request #1913 from LNPANDY/v0lumehi/engine-bump-fdbc3d0",
      "engine: fix the bump's pipeline scope, library save path and host test build step",
      "l10n(de): say \"Ton aus\" for the audio mute setting",
      "test(qt): load the shim's sitecustomize even when Python preloaded its own",
-     "engine: keep controllers_mac.m after front_mac.m in the host Makefile, and list arm32_entry.S for the Windows host",
-     "engine: fix the bump's teardown, and add the Mute sound text",
-     "engine: bump upstream nxnative to fdbc3d0d4953",
-     "Merge pull request #1901 from LNPANDY/v0lumehi/engine-bump-deeec40"
+     "engine: keep controllers_mac.m after front_mac.m in the host Makefile, and list arm32_entry.S for the Windows host"
     ]
    }
   ]
@@ -10304,21 +10304,21 @@
   "branches": []
  },
  "Xc1Ym/LumaNX": {
-  "pushed_at": "2026-12-10T08:21:45Z",
+  "pushed_at": "2026-12-13T10:31:39Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-10T08:21:37Z",
+    "last_commit": "2026-12-13T10:31:29Z",
     "subjects": [
      "chore: sync tested nxnative snapshot",
-     "chore: sync tested nxnative snapshot",
-     "Merge pull request #73 from Xc1Ym/codex/fix-nxnative-metalfx-motion-sdk",
-     "Retry ad-hoc packaging signatures after timestamp mismatch",
-     "Guard MetalFX output-size motion vectors on older SDKs",
-     "chore: sync tested nxnative snapshot",
-     "chore: sync tested nxnative snapshot",
-     "Merge pull request #72 from Xc1Ym/codex/restore-derived-profile-59"
+     "Merge pull request #82 from Xc1Ym/codex/integrate-library-prs-20261213",
+     "Merge pull request #81 from Xc1Ym/codex/fix-nxnative-sync-20261213",
+     "Integrate independent NUP installations from PR #80",
+     "Integrate Game Details and language preferences from PR #76",
+     "Integrate opt-in cover art from PR #75",
+     "Integrate library storage report from PR #74",
+     "Merge pull request #77 from aniceberg/codex/import-version-warnings"
     ]
    }
   ]
@@ -10495,21 +10495,21 @@
   "branches": []
  },
  "Carter54git/Greates-Games-Decompilations-List": {
-  "pushed_at": "2026-12-12T12:27:07Z",
+  "pushed_at": "2026-12-13T08:36:54Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-12T12:27:05Z",
+    "last_commit": "2026-12-13T08:36:51Z",
     "subjects": [
+     "Update game catalogs for December 13",
      "Add newly verified game ports and refresh latest additions",
      "Update catalog for December 12, 2026",
      "Add files via upload",
      "Update catalog for December 10, 2026",
      "Add files via upload",
      "Update catalog for December 9, 2026",
-     "Add files via upload",
-     "Update catalog for December 7, 2026"
+     "Add files via upload"
     ]
    }
   ]
@@ -10586,21 +10586,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-13T03:51:55Z",
+  "pushed_at": "2026-12-13T12:40:01Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T01:47:11Z",
+    "last_commit": "2026-12-13T12:35:17Z",
     "subjects": [
+     "Merge pull request #738 from mamcjr/rel/0.7.1",
+     "0.7.1-beta (versionCode 65): README",
+     "Merge pull request #733 from mamcjr/feat/coop-enemy-hp",
      "Start screen banner: 1.4K+ stars",
+     "Co-op: enemies get more life with more players in the room (ENEMYHP)",
      "Merge pull request #727 from mamcjr/rel/0.7.0",
      "Mods: a mod found in a title ID's folder (atmosphere/contents/01007EF00011E000) takes the picked folder's name",
-     "Mods: a Switch mod's romfs is looked for 6 levels down, not in the Wii U's content/ (#724)",
-     "PanVK: compute shaders that never finish compiling are skipped, a new worker replaces the stuck one",
-     "Watchdog: a shader job over 10 s is logged, with its thread's frames",
-     "Mali: depth and stencil state set again after each pipeline bind (erratum 3809538, from TOTKDroid)",
-     "Vulkan: BC textures decoded on the CPU under PanVK (from TOTKDroid 60ec7423)"
+     "Mods: a Switch mod's romfs is looked for 6 levels down, not in the Wii U's content/ (#724)"
     ]
    }
   ]
@@ -10802,7 +10802,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-12T18:53:48Z",
+  "pushed_at": "2026-12-13T20:36:13Z",
   "branches": [
    {
     "branch": "main",
@@ -11339,21 +11339,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-13T04:09:27Z",
+  "pushed_at": "2026-12-13T18:46:35Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-13T04:09:27Z",
+    "last_commit": "2026-12-13T18:46:35Z",
     "subjects": [
-     "Merge pull request #470 from TechnoOerba/mod-state-loads",
-     "Merge pull request #473 from TechnoOerba/pr/file-cancel",
-     "Keep a menu Load's site re-move armed until its world loads",
-     "Move a held save's FrontierNav sites at the title after a Return to Title",
-     "Merge master into mod-state-loads",
-     "Merge master into pr/file-cancel",
-     "Merge pull request #474 from TechnoOerba/pr/exp-rates",
-     "Merge pull request #427 from WarpedEdge/pr/beard-field-player-model"
+     "Merge pull request #477 from TechnoOerba/docs-pictures",
+     "Merge pull request #475 from TechnoOerba/pr/docs-index",
+     "Merge pull request #252 from WarpedEdge/docs/hot-path-cost",
+     "Tell agents to keep hot paths cheap and to measure the frame rate",
+     "Merge pull request #476 from WarpedEdge/feature/imgui-clipboard-sdl",
+     "Merge pull request #204 from WarpedEdge/save-expansion",
+     "Count an empty save-pages.txt as read, so Continue and the page names keep working after the game writes one",
+     "Merge upstream master into save-expansion"
     ]
    }
   ]
@@ -11868,21 +11868,21 @@
   ]
  },
  "simipoB/Galar-Native-Android": {
-  "pushed_at": "2026-12-13T04:16:27Z",
+  "pushed_at": "2026-12-13T07:52:08Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T04:00:29Z",
+    "last_commit": "2026-12-13T05:49:32Z",
     "subjects": [
+     "Take every pipeline the driver crashed on, not the skip file's first 32 lines (Arceus #205)",
+     "Keep render targets as recorded, not the game's view objects (Paldea #37)",
+     "Upload-ahead worker: GPU conversion paced to one small batch a frame while the game plays (Arceus #206)",
+     "Name the phone Arceus #194 came from in the present stack comment",
      "Present on the thread's own pthread stack, not the game's (Arceus #194)",
      "Back out the recompiled code's stack move: it was not Arceus #194's cause",
      "Texture worker: a failed batch ends the run like a failed frame submission (Arceus #202)",
-     "Upload-ahead worker: BC textures the GPU converts sent in batches of about 8 ms of the GPU",
-     "Recompiled code's C stack inside the thread's pthread stack (Arceus #194)",
-     "PowerVR: mirrored pools where the driver's memory cannot be exported (Galar #462)",
-     "Draw shadow maps and reflection cubes every frame, also under GPU load",
-     "Hold the 3D render scale slider's percentage exactly"
+     "Upload-ahead worker: BC textures the GPU converts sent in batches of about 8 ms of the GPU"
     ]
    }
   ]
@@ -12267,21 +12267,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-13T05:56:46Z",
+  "pushed_at": "2026-12-13T21:14:11Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T03:53:13Z",
+    "last_commit": "2026-12-13T17:49:07Z",
     "subjects": [
-     "Merge fix/s2-aregion-diag into main（gate2）",
-     "SDK 地址区申请失败时打一行请求现场（x1–x7、x19–x28）",
-     "Merge fix/disk-admit-no-walk-in-lock into main（gate2）",
-     "工作盘准入：拿着锁时不遍历目录，量已写挪到锁外",
-     "Merge fix/rp-pre-overlap-deps into main（gate2）",
-     "fix(android/vk): 渲染通道预暖的依赖条数跟现建同口径（重叠开时 0 条），修 main pipe-cache-ctl 红",
-     "Merge fix/mac-cflags-override into main（gate2）",
-     "顶层 Makefile：路径修正的 override 挪到 */build.mk 之后，Mac 片段的 CFLAGS 不再被吃掉"
+     "Merge fix/compute-lib-numeric into main（gate2）",
+     "Merge fix/save-page-status-text into main（gate2）",
+     "存档页：查完「上一份存档」后把状态文字放回去，不再一直停在「正在处理存档」",
+     "Merge fix/glslc-gamedec-order into main（gate2）",
+     "Merge fix/android-keys-repick into main（gate2）",
+     "出包：Windows / Linux 上自带 GLSLC 的游戏首次出包，离线着色器不再是 0 支",
+     "Merge fix/vk-runtime-shader-note into main（gate2）",
+     "Merge fix/nostall-ps-decode into main（gate2）"
     ]
    }
   ]
@@ -12632,21 +12632,21 @@
   ]
  },
  "simipoB/Arceus-Native-Android": {
-  "pushed_at": "2026-12-13T04:16:29Z",
+  "pushed_at": "2026-12-13T07:52:27Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T04:00:30Z",
+    "last_commit": "2026-12-13T05:49:31Z",
     "subjects": [
+     "Take every pipeline the driver crashed on, not the skip file's first 32 lines (Arceus #205)",
+     "Keep render targets as recorded, not the game's view objects (Paldea #37)",
+     "Upload-ahead worker: GPU conversion paced to one small batch a frame while the game plays (Arceus #206)",
+     "Name the phone Arceus #194 came from in the present stack comment",
      "Present on the thread's own pthread stack, not the game's (Arceus #194)",
      "Back out the recompiled code's stack move: it was not Arceus #194's cause",
      "PowerVR: mirrored pools where the driver's memory cannot be exported (Galar #462)",
-     "Texture worker: a failed batch ends the run like a failed frame submission (Arceus #202)",
-     "Upload-ahead worker: BC textures the GPU converts sent in batches of about 8 ms of the GPU",
-     "Recompiled code's C stack inside the thread's pthread stack (Arceus #194)",
-     "Shadow maps every other frame only with DM_NR_SHADOW_HALF=auto, as in Galar / Paldea",
-     "Hold the 3D render scale slider's percentage exactly"
+     "Texture worker: a failed batch ends the run like a failed frame submission (Arceus #202)"
     ]
    }
   ]
@@ -13708,21 +13708,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-12-12T18:40:14Z",
+  "pushed_at": "2026-12-13T18:10:15Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-12T18:40:13Z",
+    "last_commit": "2026-12-13T18:10:14Z",
     "subjects": [
+     "chore: daily refresh 2026-12-13",
      "chore: daily refresh 2026-12-12",
      "chore: daily refresh 2026-12-11",
      "chore: daily refresh 2026-12-10",
      "chore: daily refresh 2026-12-09",
      "chore: daily refresh 2026-12-08",
      "chore: daily refresh 2026-12-07",
-     "chore: daily refresh 2026-12-06",
-     "chore: daily refresh 2026-12-05"
+     "chore: daily refresh 2026-12-06"
     ]
    }
   ]
@@ -14067,21 +14067,21 @@
   "branches": []
  },
  "thunderfireCN/livecontainer-sources": {
-  "pushed_at": "2026-12-12T19:20:53Z",
+  "pushed_at": "2026-12-13T19:27:19Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-12T19:20:52Z",
+    "last_commit": "2026-12-13T19:27:19Z",
     "subjects": [
      "chore: update sources from upstream releases",
-     "Update utility sources with APP",
-     "Update utility sources with APP",
-     "Update utility sources with APP",
-     "Add APP to utility sources",
+     "Pass GITHUB_TOKEN to update script to avoid unauthenticated API rate limits",
+     "Remove iDuanJu source",
+     "Add AirBeep to utilities, remove iDuanJu",
      "chore: update sources from upstream releases",
-     "chore: update sources from upstream releases",
-     "chore: update sources from upstream releases"
+     "Update utility sources with APP",
+     "Update utility sources with APP",
+     "Update utility sources with APP"
     ]
    }
   ]
@@ -14114,21 +14114,21 @@
   ]
  },
  "simipoB/Paldea-Native-Android": {
-  "pushed_at": "2026-12-13T04:19:42Z",
+  "pushed_at": "2026-12-13T07:52:46Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T04:00:30Z",
+    "last_commit": "2026-12-13T05:49:32Z",
     "subjects": [
+     "Take every pipeline the driver crashed on, not the skip file's first 32 lines (Arceus #205)",
+     "Keep render targets as recorded, not the game's view objects (Paldea #37)",
+     "Upload-ahead worker: GPU conversion paced to one small batch a frame while the game plays (Arceus #206)",
+     "Name the phone Arceus #194 came from in the present stack comment",
      "Present on the thread's own pthread stack, not the game's (Arceus #194)",
      "Back out the recompiled code's stack move: it was not Arceus #194's cause",
      "PowerVR: mirrored pools where the driver's memory cannot be exported (Galar #462)",
-     "Texture worker: a failed batch ends the run like a failed frame submission (Arceus #202)",
-     "Upload-ahead worker: BC textures the GPU converts sent in batches of about 8 ms of the GPU",
-     "Recompiled code's C stack inside the thread's pthread stack (Arceus #194)",
-     "Draw shadow maps and reflection cubes every frame, also under GPU load",
-     "Leave 0.25 GB between the node area and Scarlet / Violet's allocator block"
+     "Texture worker: a failed batch ends the run like a failed frame submission (Arceus #202)"
     ]
    }
   ]
