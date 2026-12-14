@@ -1771,21 +1771,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-13T13:00:55Z",
+  "pushed_at": "2026-12-14T13:38:30Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T13:00:54Z",
+    "last_commit": "2026-12-14T13:38:29Z",
     "subjects": [
+     "radar 2026-12-14",
      "radar 2026-12-13",
      "radar 2026-12-12",
      "radar 2026-12-11",
      "radar 2026-12-10",
      "radar 2026-12-09",
      "radar 2026-12-08",
-     "radar 2026-12-07",
-     "radar 2026-12-06"
+     "radar 2026-12-07"
     ]
    }
   ]
@@ -1871,21 +1871,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-13T18:09:25Z",
+  "pushed_at": "2026-12-14T14:13:17Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T18:00:56Z",
+    "last_commit": "2026-12-14T14:08:45Z",
     "subjects": [
-     "games/ff7r: add FINAL FANTASY VII REMAKE INTERGRADE (Switch 2) 1.0.1",
-     "gfx/nvn: run pressure census off the submit thread and log Mac power state",
-     "gfx/nvn: evict idle sparse textures, unmapped virtual targets, and duplicate spans (#4063)",
-     "games/picross-s9: register PICROSS S9 1.0.0",
-     "games/picross-s8: register PICROSS S8 1.0.0",
-     "games/picross: add Picross S+ 1.0.0",
-     "games/picross-s7: register PICROSS S7 1.2.0",
-     "games/crysis3: target 60 fps in Crysis 3 Remastered"
+     "gui/mac: allow trashing game apps and fix library removal",
+     "tools/sdk_patches: locate node area and alignment structurally",
+     "tools/prewarm: import inbox seed lists",
+     "tools/patches: add automatic patch classification and audit",
+     "packing/shader_split: read YCD v8 packs and support Mina the Hollower",
+     "game/cyberpunk: locate shader-cache loader structurally",
+     "tools/docs: report patch update resilience in game-patches.md",
+     "game/ocarina: register 1.1.3 and locate core patches structurally"
     ]
    }
   ]
@@ -1951,12 +1951,12 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-13T21:30:33Z",
+  "pushed_at": "2026-12-14T13:59:50Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T21:30:32Z",
+    "last_commit": "2026-12-14T13:59:49Z",
     "subjects": [
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
@@ -1964,8 +1964,8 @@
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
-     "chore: 自动同步 Star 地图（222 个项目）",
-     "chore: 自动同步 Star 地图（221 个项目）"
+     "chore: 自动同步 Star 地图（223 个项目）",
+     "chore: 自动同步 Star 地图（222 个项目）"
     ]
    }
   ]
@@ -1979,12 +1979,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-13T05:59:54Z",
+  "pushed_at": "2026-12-13T21:51:48Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T05:59:53Z",
+    "last_commit": "2026-12-13T21:51:47Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4183,21 +4183,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-13T19:51:03Z",
+  "pushed_at": "2026-12-14T02:03:28Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T19:35:30Z",
+    "last_commit": "2026-12-14T01:15:15Z",
     "subjects": [
-     "Merge PR #2550: a Switch 2 app built from a .nup takes the game's icon from the player's .nup (peachtaozhutou)",
-     "feat(error reports): a crash says what the game was doing, names its registers and why macOS ended it",
-     "fix(fefw): its own game_slot.c lets the user's game start beside others too; every copy is checked (after 0bfd3985)",
-     "feat: the player's games run side by side; only test games still wait until no other game runs",
-     "fix(loader): bind a symbol reference by rtld's rule, so a weak definition two modules share is one object (#2546)",
-     "feat: every exit of a game's process states its reason (shared/runtime/exit_reason.h)",
-     "feat(tk2): a Switch 2 app takes its icon from the player's .nup, not a drawn one",
-     "fix(tmnt): list runtime/crash_log.h among its own files (after 1b65532f)"
+     "docs(launcher): 1.2.5's update notes, the four lines the user kept",
+     "fix(mods): OoT's texture pack installer is TotK's again, byte for byte",
+     "fix(mods): a mod's own heap table is kept without a rebuild (#2551)",
+     "fix(mods): TKMM merges save models whose flags are a combination (#2551)",
+     "fix(launcher): an app deleted with its folder leaves the list while its disk is connected",
+     "fix(launcher): an app taken off the list stays off, and one folder spelled two ways is listed once",
+     "fix(shader cache): a new cache folder takes the Metal 4 archive along too, and older folders' archives go",
+     "test: no maintainer's path in test_shader_libs_kept's note (after cb95aff6)"
     ]
    }
   ]
@@ -9539,21 +9539,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-13T16:22:09Z",
+  "pushed_at": "2026-12-14T13:44:14Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T16:22:07Z",
+    "last_commit": "2026-12-14T14:24:21Z",
     "subjects": [
+     "feat(pages): add /10k portal entry, refresh 300K+ stats, and mount 26s film (#1922)",
+     "fix(pages): remove undefined renderCompareVisual call blocking /10k nebula (#1921)",
+     "feat(pages): add bilingual /10k milestone showcase to GitHub Pages portal (#1862)",
      "docs(games): sync compatibility docs, READMEs and Pages index to 621 profiles (#1918)",
      "engine: bump upstream nxnative to c12cbc9a4211 (#1917)",
      "fix(ios,win): restore shell Picture Stretch setting and generate arm32_bridges_gen.h on Windows (#1916)",
      "Merge pull request #1913 from LNPANDY/v0lumehi/engine-bump-fdbc3d0",
-     "engine: fix the bump's pipeline scope, library save path and host test build step",
-     "l10n(de): say \"Ton aus\" for the audio mute setting",
-     "test(qt): load the shim's sitecustomize even when Python preloaded its own",
-     "engine: keep controllers_mac.m after front_mac.m in the host Makefile, and list arm32_entry.S for the Windows host"
+     "engine: fix the bump's pipeline scope, library save path and host test build step"
     ]
    }
   ]
@@ -10304,21 +10304,21 @@
   "branches": []
  },
  "Xc1Ym/LumaNX": {
-  "pushed_at": "2026-12-13T10:31:39Z",
+  "pushed_at": "2026-12-14T13:01:51Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T10:31:29Z",
+    "last_commit": "2026-12-14T13:01:26Z",
     "subjects": [
+     "docs: correct LumaNX 0.5.1 installer size figures",
+     "chore: prepare LumaNX 0.5.1 release",
+     "Merge pull request #83 from Xc1Ym/perf/optimize-installer-size",
+     "Merge branch 'main' into perf/optimize-installer-size",
+     "fix: address PR review feedback on notices, binary audits, and tests",
+     "perf: reduce installer DMG size by over 60%",
      "chore: sync tested nxnative snapshot",
-     "Merge pull request #82 from Xc1Ym/codex/integrate-library-prs-20261213",
-     "Merge pull request #81 from Xc1Ym/codex/fix-nxnative-sync-20261213",
-     "Integrate independent NUP installations from PR #80",
-     "Integrate Game Details and language preferences from PR #76",
-     "Integrate opt-in cover art from PR #75",
-     "Integrate library storage report from PR #74",
-     "Merge pull request #77 from aniceberg/codex/import-version-warnings"
+     "chore: prepare LumaNX 0.4.8 release"
     ]
    }
   ]
@@ -10495,20 +10495,20 @@
   "branches": []
  },
  "Carter54git/Greates-Games-Decompilations-List": {
-  "pushed_at": "2026-12-13T08:36:54Z",
+  "pushed_at": "2026-12-14T08:18:32Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T08:36:51Z",
+    "last_commit": "2026-12-14T08:18:30Z",
     "subjects": [
+     "Add newly verified recompilations and web ports",
+     "Update game catalogs for December 14",
      "Update game catalogs for December 13",
      "Add newly verified game ports and refresh latest additions",
      "Update catalog for December 12, 2026",
      "Add files via upload",
      "Update catalog for December 10, 2026",
-     "Add files via upload",
-     "Update catalog for December 9, 2026",
      "Add files via upload"
     ]
    }
@@ -10586,21 +10586,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-13T12:40:01Z",
+  "pushed_at": "2026-12-14T14:10:47Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T12:35:17Z",
+    "last_commit": "2026-12-14T14:10:47Z",
     "subjects": [
-     "Merge pull request #738 from mamcjr/rel/0.7.1",
-     "0.7.1-beta (versionCode 65): README",
-     "Merge pull request #733 from mamcjr/feat/coop-enemy-hp",
-     "Start screen banner: 1.4K+ stars",
-     "Co-op: enemies get more life with more players in the room (ENEMYHP)",
-     "Merge pull request #727 from mamcjr/rel/0.7.0",
-     "Mods: a mod found in a title ID's folder (atmosphere/contents/01007EF00011E000) takes the picked folder's name",
-     "Mods: a Switch mod's romfs is looked for 6 levels down, not in the Wii U's content/ (#724)"
+     "Merge pull request #771 from mamcjr/fix/mali-vb-compact",
+     "Mali: vertex bindings without gaps when the driver has only 16",
+     "Merge pull request #770 from mamcjr/fix/turn-priority-inheritance",
+     "Core turns: a mutex's owner takes the priority of a thread waiting for it",
+     "Merge pull request #769 from mamcjr/feat/core-turn-priority",
+     "Core turns by priority: a waiter of higher priority takes the turn at a safe point",
+     "Merge pull request #767 from mamcjr/feat/coop-weapontake",
+     "Merge pull request #766 from mamcjr/fix/scaling-filter-costs"
     ]
    }
   ]
@@ -10802,7 +10802,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-13T20:36:13Z",
+  "pushed_at": "2026-12-14T06:41:20Z",
   "branches": [
    {
     "branch": "main",
@@ -11700,21 +11700,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-12T21:14:58Z",
+  "pushed_at": "2026-12-13T23:08:58Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-12T21:14:58Z",
+    "last_commit": "2026-12-13T22:41:53Z",
     "subjects": [
-     "Merge pull request #349 from ShannoonRuaaa/codex/qte-battle-speed",
-     "Merge pull request #354 from ShannoonRuaaa/codex/half-shadow-maps",
-     "Merge pull request #353 from ShannoonRuaaa/codex/material-anisotropy",
-     "Merge pull request #352 from ShannoonRuaaa/codex/triple-monitor-presets",
-     "Merge pull request #351 from ShannoonRuaaa/codex/installer-probe-timer",
-     "Merge pull request #350 from ShannoonRuaaa/codex/voice-language-help",
-     "Merge pull request #347 from ShannoonRuaaa/codex/input-script-prefix",
-     "Merge pull request #346 from ShannoonRuaaa/codex/empty-mod-list"
+     "Merge pull request #364 from AksharDP/fix/freeze-idle-docs",
+     "Merge remote-tracking branch 'origin/main' into t3/freeze-idle-docs-followup",
+     "Merge pull request #341 from ShannoonRuaaa/codex/document-freeze-idle",
+     "Merge pull request #348 from ShannoonRuaaa/codex/frametime-title-transition",
+     "Merge pull request #345 from ShannoonRuaaa/codex/preserve-ini-bom",
+     "Merge pull request #359 from ShannoonRuaaa/codex/controller-only",
+     "Merge pull request #361 from ShannoonRuaaa/codex/pad-background",
+     "Merge pull request #363 from ShannoonRuaaa/codex/commit-pressure"
     ]
    }
   ]
@@ -12267,21 +12267,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-13T21:14:11Z",
+  "pushed_at": "2026-12-14T12:31:56Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T17:49:07Z",
+    "last_commit": "2026-12-14T12:26:39Z",
     "subjects": [
-     "Merge fix/compute-lib-numeric into main（gate2）",
-     "Merge fix/save-page-status-text into main（gate2）",
-     "存档页：查完「上一份存档」后把状态文字放回去，不再一直停在「正在处理存档」",
-     "Merge fix/glslc-gamedec-order into main（gate2）",
-     "Merge fix/android-keys-repick into main（gate2）",
-     "出包：Windows / Linux 上自带 GLSLC 的游戏首次出包，离线着色器不再是 0 支",
-     "Merge fix/vk-runtime-shader-note into main（gate2）",
-     "Merge fix/nostall-ps-decode into main（gate2）"
+     "Merge fix/phone-pack-extract-fail into main（gate2）",
+     "Merge fix/idle-weak-mac into main（gate2）",
+     "安卓：GPU 提频读闲时状态改为普通引用，修 Mac 上宿主单测链接红",
+     "Merge feat/linux-one-launcher into main（gate2）",
+     "Merge fix/source-in-use into main（gate2）",
+     "Merge fix/two-pass-progress-words into main（gate2）",
+     "Merge feat/android-local-pads into main（gate2）",
+     "Merge fix/android-fragcoord-origin into main（gate2）"
     ]
    }
   ]
@@ -14067,21 +14067,21 @@
   "branches": []
  },
  "thunderfireCN/livecontainer-sources": {
-  "pushed_at": "2026-12-13T19:27:19Z",
+  "pushed_at": "2026-12-14T12:08:05Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T19:27:19Z",
+    "last_commit": "2026-12-14T12:08:04Z",
     "subjects": [
+     "chore: update sources from upstream releases",
+     "fix: odd-day 03:00 cadence, single failure must not block rest",
+     "fix: transient upstream error must not fail whole run",
      "chore: update sources from upstream releases",
      "Pass GITHUB_TOKEN to update script to avoid unauthenticated API rate limits",
      "Remove iDuanJu source",
      "Add AirBeep to utilities, remove iDuanJu",
-     "chore: update sources from upstream releases",
-     "Update utility sources with APP",
-     "Update utility sources with APP",
-     "Update utility sources with APP"
+     "chore: update sources from upstream releases"
     ]
    }
   ]
