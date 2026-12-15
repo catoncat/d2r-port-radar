@@ -488,12 +488,12 @@
   "branches": []
  },
  "GirlNet/d2r-mobile": {
-  "pushed_at": "2026-10-26T19:04:36Z",
+  "pushed_at": "2026-12-14T18:15:45Z",
   "branches": [
    {
     "branch": "codex/p5r-runtime",
     "ahead": 260,
-    "behind": 37,
+    "behind": 206,
     "files": 255,
     "real_files": 246,
     "dirs": [
@@ -519,7 +519,7 @@
    {
     "branch": "codex/p5r-shaders-verified",
     "ahead": 44,
-    "behind": 37,
+    "behind": 206,
     "files": 118,
     "real_files": 113,
     "dirs": [
@@ -543,9 +543,22 @@
     ]
    },
    {
+    "branch": "docs/p5r-validation-status",
+    "ahead": 2,
+    "behind": 206,
+    "files": 2,
+    "real_files": 0,
+    "dirs": [],
+    "last_commit": "2026-12-14T18:15:45Z",
+    "subjects": [
+     "Document what the P5R validation runs actually verified",
+     "Add manual synthetic exact-math GPU verification"
+    ]
+   },
+   {
     "branch": "main",
     "ahead": 1,
-    "behind": 37,
+    "behind": 206,
     "files": 1,
     "real_files": 0,
     "dirs": [],
@@ -1871,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-14T14:13:17Z",
+  "pushed_at": "2026-12-15T11:00:19Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-14T14:08:45Z",
+    "last_commit": "2026-12-15T10:56:02Z",
     "subjects": [
-     "gui/mac: allow trashing game apps and fix library removal",
-     "tools/sdk_patches: locate node area and alignment structurally",
-     "tools/prewarm: import inbox seed lists",
-     "tools/patches: add automatic patch classification and audit",
-     "packing/shader_split: read YCD v8 packs and support Mina the Hollower",
-     "game/cyberpunk: locate shader-cache loader structurally",
-     "tools/docs: report patch update resilience in game-patches.md",
-     "game/ocarina: register 1.1.3 and locate core patches structurally"
+     "games/0400965017338001: port Super Mario Party Jamboree – Nintendo Switch 2 Edition + Jamboree TV",
+     "game: Minecraft: Story Mode - Season Two 1.0.0 runs on Mac",
+     "gfx/nvn: keep .mtl4a archives mapped for lazy lookupArchives opens and parallelize prewarm bundle opens (#4007)",
+     "game: The Expanse defaults to 60 fps",
+     "rewriter/botw: pace Havok deactivation and scale slow-body thresholds at high frame rates",
+     "games/snap: record the first course on the 5 GiB profile (#4079)",
+     "host/fs: encode host file descriptors as fd + 1 so fd 0 is valid",
+     "game/04007EF01F8AE000: scale cloth Verlet solver and PhysX timestep above 30 fps"
     ]
    }
   ]
@@ -1911,21 +1924,21 @@
   ]
  },
  "HachiMiku39/pjdv_mega39s_ios": {
-  "pushed_at": "2026-12-11T11:04:08Z",
+  "pushed_at": "2026-12-14T16:20:58Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-11T11:04:08Z",
+    "last_commit": "2026-12-14T16:20:47Z",
     "subjects": [
+     "Enable verified Mac 0.3.0b5 updates and the build 4 delta",
+     "Release 0.3.0b5 with Mac MetalFX, pipeline warm-up and character lighting",
      "docs: add standalone IPA troubleshooting to the English iOS guide",
      "docs: 说明 LiveContainer 下选取 XCI 后无法读取时的安装步骤",
      "Enable verified 0.3.0b4 Mac update feed",
      "Release 0.3.0b4 with folder-based XCI and key import",
      "Enable verified 0.3.0b3 Mac update feed",
-     "Release 0.3.0b3: fix XCI and key selection on iPhone and iPad",
-     "Enable verified 0.3.0b2 feed and exercise Mac update and recovery",
-     "Release 0.3.0b2 with full installers and signed Mac delta updates"
+     "Release 0.3.0b3: fix XCI and key selection on iPhone and iPad"
     ]
    }
   ]
@@ -1979,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-13T21:51:48Z",
+  "pushed_at": "2026-12-14T14:24:38Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T21:51:47Z",
+    "last_commit": "2026-12-14T14:24:37Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4183,21 +4196,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-14T02:03:28Z",
+  "pushed_at": "2026-12-15T02:55:26Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-14T01:15:15Z",
+    "last_commit": "2026-12-15T02:15:56Z",
     "subjects": [
-     "docs(launcher): 1.2.5's update notes, the four lines the user kept",
-     "fix(mods): OoT's texture pack installer is TotK's again, byte for byte",
-     "fix(mods): a mod's own heap table is kept without a rebuild (#2551)",
-     "fix(mods): TKMM merges save models whose flags are a combination (#2551)",
-     "fix(launcher): an app deleted with its folder leaves the list while its disk is connected",
-     "fix(launcher): an app taken off the list stays off, and one folder spelled two ways is listed once",
-     "fix(shader cache): a new cache folder takes the Metal 4 archive along too, and older folders' archives go",
-     "test: no maintainer's path in test_shader_libs_kept's note (after cb95aff6)"
+     "docs(launcher): 1.2.6's update notes, as the user approved them",
+     "perf(tk2, dkb): their translators write HMMA on the matrix unit and skip the raw write log nobody reads; the runtime patch goes (#2560)",
+     "fix(runtime): a game without DualSense haptics does not ask a new rumble controller for its gamepad (after #2557)",
+     "fix(runtime): the DualSense's stop of Core Haptics goes through haptics_call.h; the rumble window is signed by its bundle ID (after #2557)",
+     "perf(totk): Switch 2 movies run at full speed: HMMA on the GPU's matrix unit, the page log reads first (#2560)",
+     "feat(totk): rumble for Link's moves is off until the player turns it on (after #2557)",
+     "fix(tmnt): list the service_exit.h link in its inventory (after b09151ff)",
+     "Merge DualSense features from sbhaleraoopen/MacNativeGames dualsense (#2557)"
     ]
    }
   ]
@@ -9279,7 +9292,7 @@
   ]
  },
  "edison7719/d2r-mobile": {
-  "pushed_at": "2026-11-02T05:53:15Z",
+  "pushed_at": "2026-12-15T09:24:08Z",
   "branches": []
  },
  "epruseal/d2r-mobile": {
@@ -9539,21 +9552,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-14T13:44:14Z",
+  "pushed_at": "2026-12-14T18:14:15Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-14T14:24:21Z",
+    "last_commit": "2026-12-14T18:14:13Z",
     "subjects": [
+     "docs(readme): refresh hero feature banners to 621 profiles (49 Switch 2) and latest highlights (#1931)",
+     "docs(readme): add 10K milestone badge, callout, and collapsible 26s film across all 6 READMEs (#1926)",
      "feat(pages): add /10k portal entry, refresh 300K+ stats, and mount 26s film (#1922)",
      "fix(pages): remove undefined renderCompareVisual call blocking /10k nebula (#1921)",
      "feat(pages): add bilingual /10k milestone showcase to GitHub Pages portal (#1862)",
      "docs(games): sync compatibility docs, READMEs and Pages index to 621 profiles (#1918)",
      "engine: bump upstream nxnative to c12cbc9a4211 (#1917)",
-     "fix(ios,win): restore shell Picture Stretch setting and generate arm32_bridges_gen.h on Windows (#1916)",
-     "Merge pull request #1913 from LNPANDY/v0lumehi/engine-bump-fdbc3d0",
-     "engine: fix the bump's pipeline scope, library save path and host test build step"
+     "fix(ios,win): restore shell Picture Stretch setting and generate arm32_bridges_gen.h on Windows (#1916)"
     ]
    }
   ]
@@ -10058,21 +10071,21 @@
   ]
  },
  "PowerBeef/d2r-metal": {
-  "pushed_at": "2026-11-12T16:03:31Z",
+  "pushed_at": "2026-12-14T18:30:31Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-11T13:41:25Z",
+    "last_commit": "2026-12-14T18:30:29Z",
     "subjects": [
+     "Migrate development and verification workflows to Codex",
      "Warm-up: a second recording of every class's skills adds 15 rows",
      "Seed test: no game files needed for the classes' routes",
      "Engine changes: the four small GPU-side ideas measured again at Recommended",
      "Switch table: DM_NVN_FSROLE is documented",
      "Host at -O2; pass descriptors fetched once; shader roles",
      "Warm-up: the seven other classes' skills in the seed",
-     "Warm-up: a route that casts every Warlock skill, and its 117 pipelines in the seed",
-     "Rays: the five blurs run as one kernel"
+     "Warm-up: a route that casts every Warlock skill, and its 117 pipelines in the seed"
     ]
    }
   ]
@@ -10586,21 +10599,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-14T14:10:47Z",
+  "pushed_at": "2026-12-14T18:51:32Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-14T14:10:47Z",
+    "last_commit": "2026-12-14T18:46:48Z",
     "subjects": [
-     "Merge pull request #771 from mamcjr/fix/mali-vb-compact",
-     "Mali: vertex bindings without gaps when the driver has only 16",
-     "Merge pull request #770 from mamcjr/fix/turn-priority-inheritance",
-     "Core turns: a mutex's owner takes the priority of a thread waiting for it",
-     "Merge pull request #769 from mamcjr/feat/core-turn-priority",
-     "Core turns by priority: a waiter of higher priority takes the turn at a safe point",
-     "Merge pull request #767 from mamcjr/feat/coop-weapontake",
-     "Merge pull request #766 from mamcjr/fix/scaling-filter-costs"
+     "Merge pull request #779 from mamcjr/rel/0.8.0",
+     "0.8.0-beta (versionCode 66): README",
+     "Merge pull request #778 from mamcjr/fix/pad-gyro-log",
+     "Merge pull request #777 from mamcjr/feat/cheat-import",
+     "Merge pull request #776 from mamcjr/fix/folder-mod-rstb",
+     "Merge pull request #775 from mamcjr/fix/gres-learned-lru",
+     "Merge pull request #774 from mamcjr/fix/romfs-no-version",
+     "Controllers: the log says when the system gives no gyroscope for a controller (#634)"
     ]
    }
   ]
@@ -10802,21 +10815,21 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-14T06:41:20Z",
+  "pushed_at": "2026-12-14T20:05:34Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-05T10:09:28Z",
+    "last_commit": "2026-12-14T20:05:34Z",
     "subjects": [
-     "Version 0.5.2",
-     "Merge task/round1204: six group switches, off by default, make draw preparation cheaper on the render thread (#2, #733)",
-     "Sixteen performance switches become six group switches: TOTK_DRAW_MEMO, TOTK_USNAP_FAST, TOTK_PIPE_KEEP, TOTK_PROG_TRIM, TOTK_BIND_FAST and TOTK_REC_COPY",
-     "ab_summary.py takes the logs of a series and prints each pair's estimate, the order bias and whether the pairs agree",
-     "Revert \"Freeze a 2 MiB region after 8 idle submissions instead of 60 unless a write undid an earlier fast freeze, so write-watch queries stop scanning regions written once and then left alone\"",
-     "Revert \"Keep a region from freezing only while a file read or pool import into it runs instead of for 5 s after it, so the regions a load imports and reads stop sitting in every write-watch query\"",
-     "Revert \"TOTK_FREEZE_FAST=ab switches the fast freeze and the in-flight-only hold of file reads and pool imports with the A/B blocks\"",
-     "Revert \"The write-watch probe accepts the 5 s hold after a file read that TOTK_FREEZE_FAST off keeps\""
+     "Update README.md",
+     "Revert \"Prevent periodic GPU waits for streamed textures (#1852)\"",
+     "Version 0.5.3",
+     "Prevent periodic GPU waits for streamed textures (#1852)",
+     "Update text",
+     "Add the download, install, Discord and Recomp Launcher links at the top of the README, and drop the planned VRR line.",
+     "Move menu language and Discord presence onto the Game tab.",
+     "Sync the local release candidate with the installer theme switch (#765)"
     ]
    }
   ]
@@ -11339,21 +11352,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-13T18:46:35Z",
+  "pushed_at": "2026-12-14T23:38:38Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-13T18:46:35Z",
+    "last_commit": "2026-12-14T23:38:37Z",
     "subjects": [
-     "Merge pull request #477 from TechnoOerba/docs-pictures",
-     "Merge pull request #475 from TechnoOerba/pr/docs-index",
-     "Merge pull request #252 from WarpedEdge/docs/hot-path-cost",
-     "Tell agents to keep hot paths cheap and to measure the frame rate",
-     "Merge pull request #476 from WarpedEdge/feature/imgui-clipboard-sdl",
-     "Merge pull request #204 from WarpedEdge/save-expansion",
-     "Count an empty save-pages.txt as read, so Continue and the page names keep working after the game writes one",
-     "Merge upstream master into save-expansion"
+     "Merge pull request #503 from JulienLEUILLIER/fsr4up-in-tree",
+     "Address the review of the in-tree fsr4up-vk source.",
+     "Merge pull request #502 from JulienLEUILLIER/worktree-master",
+     "Merge pull request #501 from JulienLEUILLIER/launcher-fsr4",
+     "Merge pull request #504 from TechnoOerba/pr/core-suites",
+     "Merge pull request #499 from TechnoOerba/pr/test-suites",
+     "Merge pull request #498 from TechnoOerba/pr/run-game-states",
+     "Merge pull request #505 from TechnoOerba/pr/ci-cache"
     ]
    }
   ]
@@ -11700,21 +11713,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-13T23:08:58Z",
+  "pushed_at": "2026-12-14T22:51:37Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T22:41:53Z",
+    "last_commit": "2026-12-14T22:51:36Z",
     "subjects": [
-     "Merge pull request #364 from AksharDP/fix/freeze-idle-docs",
-     "Merge remote-tracking branch 'origin/main' into t3/freeze-idle-docs-followup",
-     "Merge pull request #341 from ShannoonRuaaa/codex/document-freeze-idle",
-     "Merge pull request #348 from ShannoonRuaaa/codex/frametime-title-transition",
-     "Merge pull request #345 from ShannoonRuaaa/codex/preserve-ini-bom",
-     "Merge pull request #359 from ShannoonRuaaa/codex/controller-only",
-     "Merge pull request #361 from ShannoonRuaaa/codex/pad-background",
-     "Merge pull request #363 from ShannoonRuaaa/codex/commit-pressure"
+     "Merge pull request #373 from ShannoonRuaaa/codex/texture-pressure-link",
+     "Avoid linking duplicate platform functions in the Linux texture pressure test",
+     "Merge pull request #372 from ShannoonRuaaa/codex/texture-pool",
+     "Merge main into codex/texture-pool; keep the texture retry on the pool fallback path",
+     "Merge pull request #356 from ShannoonRuaaa/codex/rt-ao",
+     "Merge pull request #371 from ShannoonRuaaa/codex/vma-block-size",
+     "Merge pull request #369 from ShannoonRuaaa/codex/texture-budget",
+     "Merge pull request #368 from ShannoonRuaaa/codex/texture-memory-retry"
     ]
    }
   ]
@@ -11868,21 +11881,21 @@
   ]
  },
  "simipoB/Galar-Native-Android": {
-  "pushed_at": "2026-12-13T07:52:08Z",
+  "pushed_at": "2026-12-14T17:04:08Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T05:49:32Z",
+    "last_commit": "2026-12-14T16:57:39Z",
     "subjects": [
-     "Take every pipeline the driver crashed on, not the skip file's first 32 lines (Arceus #205)",
-     "Keep render targets as recorded, not the game's view objects (Paldea #37)",
-     "Upload-ahead worker: GPU conversion paced to one small batch a frame while the game plays (Arceus #206)",
-     "Name the phone Arceus #194 came from in the present stack comment",
-     "Present on the thread's own pthread stack, not the game's (Arceus #194)",
-     "Back out the recompiled code's stack move: it was not Arceus #194's cause",
-     "Texture worker: a failed batch ends the run like a failed frame submission (Arceus #202)",
-     "Upload-ahead worker: BC textures the GPU converts sent in batches of about 8 ms of the GPU"
+     "Debug report: no issue link and no after-crash offer now that updates have ended (issue page closed)",
+     "Mali: a pipeline the cap destroyed is made again at once when a draw needs it (#469, #474)",
+     "PowerVR: textures uploaded at first use, not ahead by a worker (#472, #462)",
+     "spirv-cross build: SPIRV_CROSS_TAG picks a source already in src/ (offline builds)",
+     "Touch: the right stick tilts from where the thumb landed (#467)",
+     "Setup: captured and mod shaders merge into a pack of an older compatible chain (#465)",
+     "Pipeline cache: a file without our header is written with it at the first save, also when the cache did not grow",
+     "Shader pack: written in two passes, no blob held in memory"
     ]
    }
   ]
@@ -12267,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-14T12:31:56Z",
+  "pushed_at": "2026-12-15T11:28:00Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-14T12:26:39Z",
+    "last_commit": "2026-12-15T11:20:59Z",
     "subjects": [
-     "Merge fix/phone-pack-extract-fail into main（gate2）",
-     "Merge fix/idle-weak-mac into main（gate2）",
-     "安卓：GPU 提频读闲时状态改为普通引用，修 Mac 上宿主单测链接红",
-     "Merge feat/linux-one-launcher into main（gate2）",
-     "Merge fix/source-in-use into main（gate2）",
-     "Merge fix/two-pass-progress-words into main（gate2）",
-     "Merge feat/android-local-pads into main（gate2）",
-     "Merge fix/android-fragcoord-origin into main（gate2）"
+     "Merge fix/gate-keep-nostall-stacks into main（gate2）",
+     "Merge fix/test-zero-case into main（gate2）",
+     "Merge arch/pre-unify into main（gate2）",
+     "Merge fix/report-settle-monotonic into main（gate2）",
+     "Merge fix/ios-empty-library-pack-entry into main（gate2）",
+     "Merge fix/dsh-build-lock-wait into main（gate2）",
+     "test(nvn): 上屏设置链接清单补库成员 mono_wait.h",
+     "fix(shell): offer \"Pack on this iPhone\" on the empty library and put it first in Settings"
     ]
    }
   ]
@@ -12422,12 +12435,12 @@
   ]
  },
  "hwl513782273/d2r-mobile": {
-  "pushed_at": "2026-11-26T04:43:00Z",
+  "pushed_at": "2026-12-15T09:03:46Z",
   "branches": [
    {
     "branch": "main",
     "ahead": 1,
-    "behind": 155,
+    "behind": 210,
     "files": 1,
     "real_files": 0,
     "dirs": [],
@@ -13395,13 +13408,14 @@
   ]
  },
  "AIshihzong/awesome-switch-recomp": {
-  "pushed_at": "2026-12-07T13:23:30Z",
+  "pushed_at": "2026-12-14T19:12:57Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-07T13:23:29Z",
+    "last_commit": "2026-12-14T19:12:56Z",
     "subjects": [
+     "Refresh star counts",
      "Refresh star counts",
      "Refresh star counts",
      "Refresh star counts",
@@ -13708,21 +13722,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-12-13T18:10:15Z",
+  "pushed_at": "2026-12-14T19:48:24Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T18:10:14Z",
+    "last_commit": "2026-12-14T19:48:22Z",
     "subjects": [
+     "chore: daily refresh 2026-12-14",
      "chore: daily refresh 2026-12-13",
      "chore: daily refresh 2026-12-12",
      "chore: daily refresh 2026-12-11",
      "chore: daily refresh 2026-12-10",
      "chore: daily refresh 2026-12-09",
      "chore: daily refresh 2026-12-08",
-     "chore: daily refresh 2026-12-07",
-     "chore: daily refresh 2026-12-06"
+     "chore: daily refresh 2026-12-07"
     ]
    }
   ]
@@ -14067,21 +14081,21 @@
   "branches": []
  },
  "thunderfireCN/livecontainer-sources": {
-  "pushed_at": "2026-12-14T12:08:05Z",
+  "pushed_at": "2026-12-14T18:55:54Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-14T12:08:04Z",
+    "last_commit": "2026-12-14T18:55:53Z",
     "subjects": [
+     "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "fix: odd-day 03:00 cadence, single failure must not block rest",
      "fix: transient upstream error must not fail whole run",
      "chore: update sources from upstream releases",
      "Pass GITHUB_TOKEN to update script to avoid unauthenticated API rate limits",
      "Remove iDuanJu source",
-     "Add AirBeep to utilities, remove iDuanJu",
-     "chore: update sources from upstream releases"
+     "Add AirBeep to utilities, remove iDuanJu"
     ]
    }
   ]
@@ -14136,5 +14150,45 @@
  "yuen70103/fork_d2r-mobile": {
   "pushed_at": "2026-12-12T04:36:24Z",
   "branches": []
+ },
+ "Link-248/asterwake": {
+  "pushed_at": "2026-12-15T02:49:13Z",
+  "branches": [
+   {
+    "branch": "main",
+    "mirror": false,
+    "last_commit": "2026-12-15T02:49:01Z",
+    "subjects": [
+     "docs: point downloads to Asterwake 1.2.0",
+     "Merge pull request #43: Dual-screen stats, display controls and optional on-device upscaling",
+     "chore: bump the optional NPU companion to version 3",
+     "docs: explain optional NPU setup and frame generation requirements",
+     "fix: route paired controller rumble in handheld and docked modes",
+     "feat: separate screen scaling and add optional on-device NPU processing",
+     "feat: add dual-screen stats and simplify recommended game settings",
+     "docs: point downloads to Asterwake 1.1.1"
+    ]
+   }
+  ]
+ },
+ "Dittobyte/Zonith": {
+  "pushed_at": "2026-12-08T19:00:38Z",
+  "branches": [
+   {
+    "branch": "main",
+    "mirror": false,
+    "last_commit": "2026-12-08T18:53:00Z",
+    "subjects": [
+     "Version 0.7.0",
+     "Merge pull request #25 from Dittobyte/sweep/2026-12-08",
+     "Merge remote-tracking branch 'private/main' into sweep/2026-12-08",
+     "USNAP_HINT is a member of the usnap_fast group, as upstream has it, so it leaves known[]; the nvn_list_check row goes with its switch",
+     "Stop run_game.py background threads before cleanup so run.log is not held open",
+     "Allow symlinked and junctioned profile and save directories across commits (#1605, #1044)",
+     "Stub runtime helpers in sync_ahead_check.py so it compiles against runtime/nvn_api_core.c",
+     "Keep shortcut mouse selection working with menu_cursor = 1 when L ability wheel or D-pad strip has no focus box (#1676)"
+    ]
+   }
+  ]
  }
 }
