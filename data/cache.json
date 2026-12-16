@@ -1784,21 +1784,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-15T19:18:17Z",
+  "pushed_at": "2026-12-16T11:36:43Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-15T19:18:15Z",
+    "last_commit": "2026-12-16T11:36:41Z",
     "subjects": [
+     "radar 2026-12-16",
      "radar 2026-12-15",
      "radar 2026-12-14",
      "radar 2026-12-13",
      "radar 2026-12-12",
      "radar 2026-12-11",
      "radar 2026-12-10",
-     "radar 2026-12-09",
-     "radar 2026-12-08"
+     "radar 2026-12-09"
     ]
    }
   ]
@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-16T04:39:50Z",
+  "pushed_at": "2026-12-16T16:51:18Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T04:23:06Z",
+    "last_commit": "2026-12-16T16:37:20Z",
     "subjects": [
-     "host/fpslock: find indirect Frostbite settings for FC 26 at 60 FPS",
-     "gfx/nvn: wait for the writing command buffer at InvalidateMappedRange (#4114)",
-     "rewriter/exclusive: support split windows across unconditional branches",
-     "host/hitch: log non-idle host threads in DM_HITCH_DUMP",
-     "nvn/mtl: label guest Metal shader libraries by filename stem",
-     "nvn/dirty: skip untouched shadow syncs and index sampled packaged texture checks",
-     "gfx/nvn: support atomic integer views on non-integer buffer textures",
-     "gfx/nvn: warm lookupArchives off the submit thread, probe prewarm archives, and cache warm keys (#4007)"
+     "host/patches: remove DM_VARIABLE_STEP and variable-step clock stubs",
+     "tools/patch-classify: surface hidden fingerprint helpers on watch list",
+     "games/harvest-moon: add Echoes of Teradea for Switch 2",
+     "gfx/nvn: gate NQ_COMMANDS coalescing on submission boundaries (#4129)",
+     "tools/prewarm: import inbox seed lists",
+     "engine/hal-basil: convert BaseSystem init barrier to structural locator",
+     "engine/monolith: convert frame interval and XC3 event completion to structural locators",
+     "mac: hand termination to AppKit at the final exit unlock"
     ]
    }
   ]
@@ -1964,14 +1964,14 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-15T13:54:22Z",
+  "pushed_at": "2026-12-16T08:31:28Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-15T13:54:21Z",
+    "last_commit": "2026-12-16T08:31:27Z",
     "subjects": [
-     "chore: 自动同步 Star 地图（223 个项目）",
+     "chore: 自动同步 Star 地图（224 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-15T12:04:58Z",
+  "pushed_at": "2026-12-16T06:00:06Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-15T12:04:56Z",
+    "last_commit": "2026-12-16T06:00:05Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4196,21 +4196,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-15T18:48:25Z",
+  "pushed_at": "2026-12-16T13:17:03Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-15T18:44:22Z",
+    "last_commit": "2026-12-16T13:03:02Z",
     "subjects": [
-     "test(translator): another game's scripts on the path no longer decide the seed's module",
-     "ci: the core tests run in two jobs side by side",
-     "test(oot): the translator check's order is read by the app's new staging call",
-     "fix(build): an app in a folder iCloud Drive syncs can be signed",
-     "fix(exit): logging out, restarting or shutting down with a game open is no crash",
-     "fix(build): an app built on an HFS+ disk without Metal's compiler passes its signature check",
-     "test(vsync): the stand-in timer's check goes by the clock, not by how busy the machine is",
-     "fix(build): an app from another Mac and the leftovers of a stopped build no longer stop an update"
+     "docs: the README lists Breath of the Wild – Nintendo Switch 2 Edition",
+     "feat(botw2): Breath of the Wild NS2 has its shader list, carried from the Switch 1 list",
+     "test(runtime): the profiler test judges a half-busy thread's share only where it had its core",
+     "fix(prompts): a texture without prompts is looked at once, and Ocarina of Time says why its prompts are off (after PR #2574)",
+     "Merge pull request #2574 from MrChang0: Ocarina of Time's button prompts and controls diagram follow the controller on the Mac",
+     "chore: the inbox rows that came in while the last round was marked (2026-12-16)",
+     "chore: collect players' shaders and pipelines from the website inbox (2026-12-16)",
+     "test(oot): the character-pick test waits for the menu presses, not a fixed two seconds"
     ]
    }
   ]
@@ -9552,21 +9552,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-15T21:19:09Z",
+  "pushed_at": "2026-12-16T14:08:52Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-15T21:18:45Z",
+    "last_commit": "2026-12-16T14:08:49Z",
     "subjects": [
+     "Merge pull request #1952 from LNPANDY/fix/qt-build-cheats-amiibo",
+     "fix(qt): fix build-page Cheats/Amiibo buttons, Amiibo folder reveal, and zh Mac wording",
+     "chore(l10n,docs): clean up iOS wording and update v1.5.5 release notes (#1949)",
+     "fix(desktop): resolve v1.5.5 Mac and Qt P0/P1 build, queue and l10n issues (#1947)",
+     "fix(ios): fix shell cache poisoning, device-save slot isolation, focus, dock, stretch, and banner (#1946)",
      "fix(win): harden arm32_xlate, metal-pack, IPA parity, and upstream contracts (#1942)",
      "win: cap shader_split workers when using emulated Oodle (#1839)",
-     "win: normalize romfs abspath and dirname to POSIX slashes (#1840)",
-     "fix(ci): unpack glslang.zip with Python zipfile on Windows runner (#1941)",
-     "fix(ci): fetch commit-pinned SPIRV-Cross in Windows build workflow (#1940)",
-     "chore(release): prepare v1.5.5 version, changelog, and release notes (#1939)",
-     "feat(ios): add landscape square-icon grid library mode (#1938)",
-     "docs(games): sync compatibility docs, READMEs and Pages index to 645 profiles (#1937)"
+     "win: normalize romfs abspath and dirname to POSIX slashes (#1840)"
     ]
    }
   ]
@@ -10317,21 +10317,21 @@
   "branches": []
  },
  "Xc1Ym/LumaNX": {
-  "pushed_at": "2026-12-14T13:01:51Z",
+  "pushed_at": "2026-12-16T09:07:46Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-14T13:01:26Z",
+    "last_commit": "2026-12-16T09:01:46Z",
     "subjects": [
-     "docs: correct LumaNX 0.5.1 installer size figures",
-     "chore: prepare LumaNX 0.5.1 release",
-     "Merge pull request #83 from Xc1Ym/perf/optimize-installer-size",
-     "Merge branch 'main' into perf/optimize-installer-size",
-     "fix: address PR review feedback on notices, binary audits, and tests",
-     "perf: reduce installer DMG size by over 60%",
-     "chore: sync tested nxnative snapshot",
-     "chore: prepare LumaNX 0.4.8 release"
+     "chore: prepare LumaNX 0.5.2 release",
+     "Merge pull request #85 from aniceberg/fix/pause-after-launcher-exec",
+     "Merge pull request #84 from aniceberg/feat/change-cover",
+     "Report undelivered cancellation and pin refreshed tokens to the original child",
+     "Keep custom covers in the checked library and across re-imports",
+     "Keep pause and cancel working after the Python launcher execs",
+     "Let players replace a game's cover with their own image",
+     "docs: correct LumaNX 0.5.1 installer size figures"
     ]
    }
   ]
@@ -10508,21 +10508,21 @@
   "branches": []
  },
  "Carter54git/Greates-Games-Decompilations-List": {
-  "pushed_at": "2026-12-15T14:12:59Z",
+  "pushed_at": "2026-12-16T12:57:48Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-15T14:12:56Z",
+    "last_commit": "2026-12-16T12:57:41Z",
     "subjects": [
+     "Expand catalogs with verified web ports and recompilations",
+     "Update game catalogs for December 16",
      "Update game catalogs for December 15",
      "Add newly verified recompilations and web ports",
      "Update game catalogs for December 14",
      "Update game catalogs for December 13",
      "Add newly verified game ports and refresh latest additions",
-     "Update catalog for December 12, 2026",
-     "Add files via upload",
-     "Update catalog for December 10, 2026"
+     "Update catalog for December 12, 2026"
     ]
    }
   ]
@@ -10815,7 +10815,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-14T20:05:34Z",
+  "pushed_at": "2026-12-16T14:33:28Z",
   "branches": [
    {
     "branch": "main",
@@ -11352,21 +11352,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-16T05:49:41Z",
+  "pushed_at": "2026-12-16T17:15:24Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-16T05:49:41Z",
+    "last_commit": "2026-12-16T14:55:39Z",
     "subjects": [
+     "Merge pull request #536 from TechnoOerba/pr/f1-restyle",
+     "Merge pull request #538 from TechnoOerba/pr/far-zone",
+     "Merge master into pr/f1-restyle",
+     "Merge pull request #534 from TechnoOerba/pr/grass-far",
+     "Merge master into pr/grass-far",
      "Merge pull request #488 from ShannoonRuaaa/codex/texture-pressure",
      "Keep the fit, fence and texture tests together in CI.",
-     "Merge pull request #487 from ShannoonRuaaa/codex/fence-writeback",
-     "Merge pull request #480 from ShannoonRuaaa/codex/wide-display-options",
-     "Keep the texture threshold alongside the merged Vulkan block size.",
-     "Test fence policy in CI and synchronize streak reads.",
-     "Filter wide presets by monitor shape and run the fit test in CI.",
-     "Merge pull request #531 from TechnoOerba/pr/battle-spoils-gear"
+     "Merge pull request #487 from ShannoonRuaaa/codex/fence-writeback"
     ]
    }
   ]
@@ -11881,21 +11881,21 @@
   ]
  },
  "simipoB/Galar-Native-Android": {
-  "pushed_at": "2026-12-16T05:51:56Z",
+  "pushed_at": "2026-12-16T15:37:03Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T05:51:37Z",
+    "last_commit": "2026-12-16T15:30:59Z",
     "subjects": [
+     "Edge smoothing, screenshot sharing and a Capture key, a Touch test, setup notices; Korean and Traditional Chinese",
      "Merge the public main (troubleshooting guide, README link) into Galar 1.1.14",
      "README: a .nup dump (from a Switch 2 console) sets the game up too, without keys",
      "Setup: a .nup of another app's game is refused before it is unpacked",
      "Setup screen: accept a .nup game file, no keys needed for it",
      "Setup from a Switch 2 dump in one .nup file: unpacked without keys, profile by program ID",
      "Renderer selector: no answer kept before the renderer is chosen (a cold start drew Z-A black)",
-     "Mali: layered draws into more than 8 layers drawn 8 at a time on Arm's own driver (the colour-grading table was mostly empty: a dark world)",
-     "Mali: BC textures converted on the CPU on Arm's own driver (the GPU converter hung the GPU: a black screen after the title)"
+     "Mali: layered draws into more than 8 layers drawn 8 at a time on Arm's own driver (the colour-grading table was mostly empty: a dark world)"
     ]
    }
   ]
@@ -12280,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-16T05:44:51Z",
+  "pushed_at": "2026-12-16T17:13:36Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T05:43:30Z",
+    "last_commit": "2026-12-16T17:12:48Z",
     "subjects": [
-     "Merge fix/unpack-update-program into main（gate2）",
-     "nx_unpack：更新新加的子程序（本体清单没有、更新里是完整一份）能解，支数按本体 ∪ 更新算",
-     "Merge arch/split-3b-rs-vac into main（gate2）",
-     "Merge fix/android-robust-image into main（gate2）",
-     "Merge fix/park-byres into main（gate2）",
-     "Merge arch/split-6-rcas-easu-mp into main（gate2）",
-     "Merge fix/test-focus-guard into main（gate2）",
-     "Merge fix/ctr-host-below-per-game into main（gate2）"
+     "Merge fix/fps-slow-inject into main（gate2）",
+     "Merge take/pr3269 into main（gate2）",
+     "安卓：触控层新增按需功能键微震动（hapticKeys）与纯滑屏摇杆（swipeOnly），同步优化 01001B300B9BE000 预设",
+     "Merge fix/push-clear-reasons into main（gate2）",
+     "帧率上限单测：NVN 原生节拍慢注入改 25 ms、核心场景数补上这一格",
+     "Merge arch/canon-hint into main（gate2）",
+     "规范预热按程序创建提前建：游戏设定程序阶段时，把表里这对的配方提到前面",
+     "Merge fix/hud-menu-closes-panel into main（gate2）"
     ]
    }
   ]
@@ -12645,21 +12645,21 @@
   ]
  },
  "simipoB/Arceus-Native-Android": {
-  "pushed_at": "2026-12-16T05:52:23Z",
+  "pushed_at": "2026-12-16T15:48:28Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T05:44:21Z",
+    "last_commit": "2026-12-16T15:31:00Z",
     "subjects": [
+     "Sword / Shield's helpers in this game too, Edge smoothing, a Touch test; Korean and Traditional Chinese",
      "README: a .nup dump (from a Switch 2 console) sets the game up too, without keys",
      "Setup: a .nup of another app's game is refused before it is unpacked",
      "Setup screen: accept a .nup game file, no keys needed for it",
      "Setup from a Switch 2 dump in one .nup file: unpacked without keys, profile by program ID",
      "Merge the public main (troubleshooting guide, README link) into Arceus 1.1.12",
      "Menu: a Shadows setting in every game (Auto / Normal / Low), from the next start",
-     "Renderer selector: no answer kept before the renderer is chosen (a cold start drew Z-A black)",
-     "Mali: layered draws into more than 8 layers drawn 8 at a time on Arm's own driver (the colour-grading table was mostly empty: a dark world)"
+     "Renderer selector: no answer kept before the renderer is chosen (a cold start drew Z-A black)"
     ]
    }
   ]
@@ -13722,21 +13722,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-12-15T23:35:55Z",
+  "pushed_at": "2026-12-16T14:58:12Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-15T23:35:53Z",
+    "last_commit": "2026-12-16T14:58:10Z",
     "subjects": [
+     "chore: daily refresh 2026-12-16",
      "chore: daily refresh 2026-12-15",
      "chore: daily refresh 2026-12-14",
      "chore: daily refresh 2026-12-13",
      "chore: daily refresh 2026-12-12",
      "chore: daily refresh 2026-12-11",
      "chore: daily refresh 2026-12-10",
-     "chore: daily refresh 2026-12-09",
-     "chore: daily refresh 2026-12-08"
+     "chore: daily refresh 2026-12-09"
     ]
    }
   ]
@@ -14128,21 +14128,21 @@
   ]
  },
  "simipoB/Paldea-Native-Android": {
-  "pushed_at": "2026-12-16T05:54:02Z",
+  "pushed_at": "2026-12-16T15:48:35Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T05:44:20Z",
+    "last_commit": "2026-12-16T15:31:01Z",
     "subjects": [
+     "Sword / Shield's helpers in this game too, Edge smoothing, a Touch test; Korean and Traditional Chinese",
+     "Scarlet / Violet: the game's own shadows on every phone (one cascade and the lighter shadow filters drew hair with blocky squares)",
      "README: a .nup dump (from a Switch 2 console) sets the game up too, without keys",
      "Setup: a .nup of another app's game is refused before it is unpacked",
      "Setup: the shader translator path for a game on its own chain (xlate_tool called itself: every Scarlet / Violet setup failed)",
      "Merge the public main (troubleshooting guide, README link) into Paldea 1.1.9",
      "Menu: a Shadows setting in every game (Auto / Normal / Low), from the next start",
-     "PC replay build: tex_prefill.c left out (its main() broke the golden players' link)",
-     "Mali layered draws in groups: vertices outside the group's layers clipped, a barrier after each group (Arm's driver hung the GPU)",
-     "Renderer selector: no answer kept before the renderer is chosen (a cold start drew Z-A black)"
+     "PC replay build: tex_prefill.c left out (its main() broke the golden players' link)"
     ]
    }
   ]
@@ -14152,21 +14152,21 @@
   "branches": []
  },
  "Link-248/asterwake": {
-  "pushed_at": "2026-12-15T02:49:13Z",
+  "pushed_at": "2026-12-16T16:59:10Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-15T02:49:01Z",
+    "last_commit": "2026-12-16T04:39:30Z",
     "subjects": [
-     "docs: point downloads to Asterwake 1.2.0",
-     "Merge pull request #43: Dual-screen stats, display controls and optional on-device upscaling",
-     "chore: bump the optional NPU companion to version 3",
-     "docs: explain optional NPU setup and frame generation requirements",
-     "fix: route paired controller rumble in handheld and docked modes",
-     "feat: separate screen scaling and add optional on-device NPU processing",
-     "feat: add dual-screen stats and simplify recommended game settings",
-     "docs: point downloads to Asterwake 1.1.1"
+     "fix: preserve GPU-painted mip levels across CPU texture copies",
+     "fix: prevent indexed draw GPU faults on Adreno 830 and 831",
+     "docs: point both download links to Asterwake 1.3.1",
+     "fix: identify paired NUP bases by program ID",
+     "docs: update downloads and guides for Asterwake 1.3.0",
+     "feat: improve rendering, game storage and Android preparation (#46)",
+     "Merge pull request #41 from cerroverb/thor-companion",
+     "test: cover cache separation and mip snapshot lifetime"
     ]
    }
   ]
