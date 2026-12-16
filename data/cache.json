@@ -1784,21 +1784,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-14T13:38:30Z",
+  "pushed_at": "2026-12-15T19:18:17Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-14T13:38:29Z",
+    "last_commit": "2026-12-15T19:18:15Z",
     "subjects": [
+     "radar 2026-12-15",
      "radar 2026-12-14",
      "radar 2026-12-13",
      "radar 2026-12-12",
      "radar 2026-12-11",
      "radar 2026-12-10",
      "radar 2026-12-09",
-     "radar 2026-12-08",
-     "radar 2026-12-07"
+     "radar 2026-12-08"
     ]
    }
   ]
@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-15T11:00:19Z",
+  "pushed_at": "2026-12-16T04:39:50Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-15T10:56:02Z",
+    "last_commit": "2026-12-16T04:23:06Z",
     "subjects": [
-     "games/0400965017338001: port Super Mario Party Jamboree – Nintendo Switch 2 Edition + Jamboree TV",
-     "game: Minecraft: Story Mode - Season Two 1.0.0 runs on Mac",
-     "gfx/nvn: keep .mtl4a archives mapped for lazy lookupArchives opens and parallelize prewarm bundle opens (#4007)",
-     "game: The Expanse defaults to 60 fps",
-     "rewriter/botw: pace Havok deactivation and scale slow-body thresholds at high frame rates",
-     "games/snap: record the first course on the 5 GiB profile (#4079)",
-     "host/fs: encode host file descriptors as fd + 1 so fd 0 is valid",
-     "game/04007EF01F8AE000: scale cloth Verlet solver and PhysX timestep above 30 fps"
+     "host/fpslock: find indirect Frostbite settings for FC 26 at 60 FPS",
+     "gfx/nvn: wait for the writing command buffer at InvalidateMappedRange (#4114)",
+     "rewriter/exclusive: support split windows across unconditional branches",
+     "host/hitch: log non-idle host threads in DM_HITCH_DUMP",
+     "nvn/mtl: label guest Metal shader libraries by filename stem",
+     "nvn/dirty: skip untouched shadow syncs and index sampled packaged texture checks",
+     "gfx/nvn: support atomic integer views on non-integer buffer textures",
+     "gfx/nvn: warm lookupArchives off the submit thread, probe prewarm archives, and cache warm keys (#4007)"
     ]
    }
   ]
@@ -1924,21 +1924,21 @@
   ]
  },
  "HachiMiku39/pjdv_mega39s_ios": {
-  "pushed_at": "2026-12-14T16:20:58Z",
+  "pushed_at": "2026-12-15T13:59:36Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-14T16:20:47Z",
+    "last_commit": "2026-12-15T13:59:35Z",
     "subjects": [
+     "Enable verified Mac 0.3.0b6 updates and the build 5 delta",
+     "Release 0.3.0b6 with iOS rendering optimizations, concurrency fixes and regression tests",
      "Enable verified Mac 0.3.0b5 updates and the build 4 delta",
      "Release 0.3.0b5 with Mac MetalFX, pipeline warm-up and character lighting",
      "docs: add standalone IPA troubleshooting to the English iOS guide",
      "docs: 说明 LiveContainer 下选取 XCI 后无法读取时的安装步骤",
      "Enable verified 0.3.0b4 Mac update feed",
-     "Release 0.3.0b4 with folder-based XCI and key import",
-     "Enable verified 0.3.0b3 Mac update feed",
-     "Release 0.3.0b3: fix XCI and key selection on iPhone and iPad"
+     "Release 0.3.0b4 with folder-based XCI and key import"
     ]
    }
   ]
@@ -1964,12 +1964,12 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-14T13:59:50Z",
+  "pushed_at": "2026-12-15T13:54:22Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-14T13:59:49Z",
+    "last_commit": "2026-12-15T13:54:21Z",
     "subjects": [
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
@@ -1978,7 +1978,7 @@
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
-     "chore: 自动同步 Star 地图（222 个项目）"
+     "chore: 自动同步 Star 地图（223 个项目）"
     ]
    }
   ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-14T14:24:38Z",
+  "pushed_at": "2026-12-15T12:04:58Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-14T14:24:37Z",
+    "last_commit": "2026-12-15T12:04:56Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4196,21 +4196,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-15T02:55:26Z",
+  "pushed_at": "2026-12-15T18:48:25Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-15T02:15:56Z",
+    "last_commit": "2026-12-15T18:44:22Z",
     "subjects": [
-     "docs(launcher): 1.2.6's update notes, as the user approved them",
-     "perf(tk2, dkb): their translators write HMMA on the matrix unit and skip the raw write log nobody reads; the runtime patch goes (#2560)",
-     "fix(runtime): a game without DualSense haptics does not ask a new rumble controller for its gamepad (after #2557)",
-     "fix(runtime): the DualSense's stop of Core Haptics goes through haptics_call.h; the rumble window is signed by its bundle ID (after #2557)",
-     "perf(totk): Switch 2 movies run at full speed: HMMA on the GPU's matrix unit, the page log reads first (#2560)",
-     "feat(totk): rumble for Link's moves is off until the player turns it on (after #2557)",
-     "fix(tmnt): list the service_exit.h link in its inventory (after b09151ff)",
-     "Merge DualSense features from sbhaleraoopen/MacNativeGames dualsense (#2557)"
+     "test(translator): another game's scripts on the path no longer decide the seed's module",
+     "ci: the core tests run in two jobs side by side",
+     "test(oot): the translator check's order is read by the app's new staging call",
+     "fix(build): an app in a folder iCloud Drive syncs can be signed",
+     "fix(exit): logging out, restarting or shutting down with a game open is no crash",
+     "fix(build): an app built on an HFS+ disk without Metal's compiler passes its signature check",
+     "test(vsync): the stand-in timer's check goes by the clock, not by how busy the machine is",
+     "fix(build): an app from another Mac and the leftovers of a stopped build no longer stop an update"
     ]
    }
   ]
@@ -9552,21 +9552,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-14T18:14:15Z",
+  "pushed_at": "2026-12-15T21:19:09Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-14T18:14:13Z",
+    "last_commit": "2026-12-15T21:18:45Z",
     "subjects": [
-     "docs(readme): refresh hero feature banners to 621 profiles (49 Switch 2) and latest highlights (#1931)",
-     "docs(readme): add 10K milestone badge, callout, and collapsible 26s film across all 6 READMEs (#1926)",
-     "feat(pages): add /10k portal entry, refresh 300K+ stats, and mount 26s film (#1922)",
-     "fix(pages): remove undefined renderCompareVisual call blocking /10k nebula (#1921)",
-     "feat(pages): add bilingual /10k milestone showcase to GitHub Pages portal (#1862)",
-     "docs(games): sync compatibility docs, READMEs and Pages index to 621 profiles (#1918)",
-     "engine: bump upstream nxnative to c12cbc9a4211 (#1917)",
-     "fix(ios,win): restore shell Picture Stretch setting and generate arm32_bridges_gen.h on Windows (#1916)"
+     "fix(win): harden arm32_xlate, metal-pack, IPA parity, and upstream contracts (#1942)",
+     "win: cap shader_split workers when using emulated Oodle (#1839)",
+     "win: normalize romfs abspath and dirname to POSIX slashes (#1840)",
+     "fix(ci): unpack glslang.zip with Python zipfile on Windows runner (#1941)",
+     "fix(ci): fetch commit-pinned SPIRV-Cross in Windows build workflow (#1940)",
+     "chore(release): prepare v1.5.5 version, changelog, and release notes (#1939)",
+     "feat(ios): add landscape square-icon grid library mode (#1938)",
+     "docs(games): sync compatibility docs, READMEs and Pages index to 645 profiles (#1937)"
     ]
    }
   ]
@@ -10071,21 +10071,21 @@
   ]
  },
  "PowerBeef/d2r-metal": {
-  "pushed_at": "2026-12-14T18:30:31Z",
+  "pushed_at": "2026-12-16T05:41:50Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-14T18:30:29Z",
+    "last_commit": "2026-12-16T01:06:57Z",
     "subjects": [
+     "Checkpoint Mac development, PC repairs, audio QC and benchmarks",
      "Migrate development and verification workflows to Codex",
      "Warm-up: a second recording of every class's skills adds 15 rows",
      "Seed test: no game files needed for the classes' routes",
      "Engine changes: the four small GPU-side ideas measured again at Recommended",
      "Switch table: DM_NVN_FSROLE is documented",
      "Host at -O2; pass descriptors fetched once; shader roles",
-     "Warm-up: the seven other classes' skills in the seed",
-     "Warm-up: a route that casts every Warlock skill, and its 117 pipelines in the seed"
+     "Warm-up: the seven other classes' skills in the seed"
     ]
    }
   ]
@@ -10508,21 +10508,21 @@
   "branches": []
  },
  "Carter54git/Greates-Games-Decompilations-List": {
-  "pushed_at": "2026-12-14T08:18:32Z",
+  "pushed_at": "2026-12-15T14:12:59Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-14T08:18:30Z",
+    "last_commit": "2026-12-15T14:12:56Z",
     "subjects": [
+     "Update game catalogs for December 15",
      "Add newly verified recompilations and web ports",
      "Update game catalogs for December 14",
      "Update game catalogs for December 13",
      "Add newly verified game ports and refresh latest additions",
      "Update catalog for December 12, 2026",
      "Add files via upload",
-     "Update catalog for December 10, 2026",
-     "Add files via upload"
+     "Update catalog for December 10, 2026"
     ]
    }
   ]
@@ -11352,21 +11352,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-14T23:38:38Z",
+  "pushed_at": "2026-12-16T05:49:41Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-14T23:38:37Z",
+    "last_commit": "2026-12-16T05:49:41Z",
     "subjects": [
-     "Merge pull request #503 from JulienLEUILLIER/fsr4up-in-tree",
-     "Address the review of the in-tree fsr4up-vk source.",
-     "Merge pull request #502 from JulienLEUILLIER/worktree-master",
-     "Merge pull request #501 from JulienLEUILLIER/launcher-fsr4",
-     "Merge pull request #504 from TechnoOerba/pr/core-suites",
-     "Merge pull request #499 from TechnoOerba/pr/test-suites",
-     "Merge pull request #498 from TechnoOerba/pr/run-game-states",
-     "Merge pull request #505 from TechnoOerba/pr/ci-cache"
+     "Merge pull request #488 from ShannoonRuaaa/codex/texture-pressure",
+     "Keep the fit, fence and texture tests together in CI.",
+     "Merge pull request #487 from ShannoonRuaaa/codex/fence-writeback",
+     "Merge pull request #480 from ShannoonRuaaa/codex/wide-display-options",
+     "Keep the texture threshold alongside the merged Vulkan block size.",
+     "Test fence policy in CI and synchronize streak reads.",
+     "Filter wide presets by monitor shape and run the fit test in CI.",
+     "Merge pull request #531 from TechnoOerba/pr/battle-spoils-gear"
     ]
    }
   ]
@@ -11713,21 +11713,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-14T22:51:37Z",
+  "pushed_at": "2026-12-15T22:28:49Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-14T22:51:36Z",
+    "last_commit": "2026-12-15T22:27:45Z",
     "subjects": [
-     "Merge pull request #373 from ShannoonRuaaa/codex/texture-pressure-link",
-     "Avoid linking duplicate platform functions in the Linux texture pressure test",
-     "Merge pull request #372 from ShannoonRuaaa/codex/texture-pool",
-     "Merge main into codex/texture-pool; keep the texture retry on the pool fallback path",
-     "Merge pull request #356 from ShannoonRuaaa/codex/rt-ao",
-     "Merge pull request #371 from ShannoonRuaaa/codex/vma-block-size",
-     "Merge pull request #369 from ShannoonRuaaa/codex/texture-budget",
-     "Merge pull request #368 from ShannoonRuaaa/codex/texture-memory-retry"
+     "Merge pull request #387 from AksharDP/t3/release-test-build",
+     "Look up GetCurrentThreadStackLimits in kernel32, since the release toolchain's headers do not declare it and the Windows release build failed.",
+     "Merge pull request #386 from AksharDP/ci/run-new-unit-tests",
+     "Merge pull request #384 from ShannoonRuaaa/codex/compact-astc-bands",
+     "Merge pull request #375 from ShannoonRuaaa/codex/stick-camera-speed",
+     "Merge pull request #374 from ShannoonRuaaa/codex/shader-slot-snapshots",
+     "Build SDL3 for the audio tests as a console build, since the runner has no X11 or Wayland headers.",
+     "Run the audio, shader census and launcher tests in CI."
     ]
    }
   ]
@@ -11881,21 +11881,21 @@
   ]
  },
  "simipoB/Galar-Native-Android": {
-  "pushed_at": "2026-12-14T17:04:08Z",
+  "pushed_at": "2026-12-16T05:51:56Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-14T16:57:39Z",
+    "last_commit": "2026-12-16T05:51:37Z",
     "subjects": [
-     "Debug report: no issue link and no after-crash offer now that updates have ended (issue page closed)",
-     "Mali: a pipeline the cap destroyed is made again at once when a draw needs it (#469, #474)",
-     "PowerVR: textures uploaded at first use, not ahead by a worker (#472, #462)",
-     "spirv-cross build: SPIRV_CROSS_TAG picks a source already in src/ (offline builds)",
-     "Touch: the right stick tilts from where the thumb landed (#467)",
-     "Setup: captured and mod shaders merge into a pack of an older compatible chain (#465)",
-     "Pipeline cache: a file without our header is written with it at the first save, also when the cache did not grow",
-     "Shader pack: written in two passes, no blob held in memory"
+     "Merge the public main (troubleshooting guide, README link) into Galar 1.1.14",
+     "README: a .nup dump (from a Switch 2 console) sets the game up too, without keys",
+     "Setup: a .nup of another app's game is refused before it is unpacked",
+     "Setup screen: accept a .nup game file, no keys needed for it",
+     "Setup from a Switch 2 dump in one .nup file: unpacked without keys, profile by program ID",
+     "Renderer selector: no answer kept before the renderer is chosen (a cold start drew Z-A black)",
+     "Mali: layered draws into more than 8 layers drawn 8 at a time on Arm's own driver (the colour-grading table was mostly empty: a dark world)",
+     "Mali: BC textures converted on the CPU on Arm's own driver (the GPU converter hung the GPU: a black screen after the title)"
     ]
    }
   ]
@@ -12280,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-15T11:28:00Z",
+  "pushed_at": "2026-12-16T05:44:51Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-15T11:20:59Z",
+    "last_commit": "2026-12-16T05:43:30Z",
     "subjects": [
-     "Merge fix/gate-keep-nostall-stacks into main（gate2）",
-     "Merge fix/test-zero-case into main（gate2）",
-     "Merge arch/pre-unify into main（gate2）",
-     "Merge fix/report-settle-monotonic into main（gate2）",
-     "Merge fix/ios-empty-library-pack-entry into main（gate2）",
-     "Merge fix/dsh-build-lock-wait into main（gate2）",
-     "test(nvn): 上屏设置链接清单补库成员 mono_wait.h",
-     "fix(shell): offer \"Pack on this iPhone\" on the empty library and put it first in Settings"
+     "Merge fix/unpack-update-program into main（gate2）",
+     "nx_unpack：更新新加的子程序（本体清单没有、更新里是完整一份）能解，支数按本体 ∪ 更新算",
+     "Merge arch/split-3b-rs-vac into main（gate2）",
+     "Merge fix/android-robust-image into main（gate2）",
+     "Merge fix/park-byres into main（gate2）",
+     "Merge arch/split-6-rcas-easu-mp into main（gate2）",
+     "Merge fix/test-focus-guard into main（gate2）",
+     "Merge fix/ctr-host-below-per-game into main（gate2）"
     ]
    }
   ]
@@ -12645,21 +12645,21 @@
   ]
  },
  "simipoB/Arceus-Native-Android": {
-  "pushed_at": "2026-12-13T07:52:27Z",
+  "pushed_at": "2026-12-16T05:52:23Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T05:49:31Z",
+    "last_commit": "2026-12-16T05:44:21Z",
     "subjects": [
-     "Take every pipeline the driver crashed on, not the skip file's first 32 lines (Arceus #205)",
-     "Keep render targets as recorded, not the game's view objects (Paldea #37)",
-     "Upload-ahead worker: GPU conversion paced to one small batch a frame while the game plays (Arceus #206)",
-     "Name the phone Arceus #194 came from in the present stack comment",
-     "Present on the thread's own pthread stack, not the game's (Arceus #194)",
-     "Back out the recompiled code's stack move: it was not Arceus #194's cause",
-     "PowerVR: mirrored pools where the driver's memory cannot be exported (Galar #462)",
-     "Texture worker: a failed batch ends the run like a failed frame submission (Arceus #202)"
+     "README: a .nup dump (from a Switch 2 console) sets the game up too, without keys",
+     "Setup: a .nup of another app's game is refused before it is unpacked",
+     "Setup screen: accept a .nup game file, no keys needed for it",
+     "Setup from a Switch 2 dump in one .nup file: unpacked without keys, profile by program ID",
+     "Merge the public main (troubleshooting guide, README link) into Arceus 1.1.12",
+     "Menu: a Shadows setting in every game (Auto / Normal / Low), from the next start",
+     "Renderer selector: no answer kept before the renderer is chosen (a cold start drew Z-A black)",
+     "Mali: layered draws into more than 8 layers drawn 8 at a time on Arm's own driver (the colour-grading table was mostly empty: a dark world)"
     ]
    }
   ]
@@ -13722,21 +13722,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-12-14T19:48:24Z",
+  "pushed_at": "2026-12-15T23:35:55Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-14T19:48:22Z",
+    "last_commit": "2026-12-15T23:35:53Z",
     "subjects": [
+     "chore: daily refresh 2026-12-15",
      "chore: daily refresh 2026-12-14",
      "chore: daily refresh 2026-12-13",
      "chore: daily refresh 2026-12-12",
      "chore: daily refresh 2026-12-11",
      "chore: daily refresh 2026-12-10",
      "chore: daily refresh 2026-12-09",
-     "chore: daily refresh 2026-12-08",
-     "chore: daily refresh 2026-12-07"
+     "chore: daily refresh 2026-12-08"
     ]
    }
   ]
@@ -14128,21 +14128,21 @@
   ]
  },
  "simipoB/Paldea-Native-Android": {
-  "pushed_at": "2026-12-13T07:52:46Z",
+  "pushed_at": "2026-12-16T05:54:02Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-13T05:49:32Z",
+    "last_commit": "2026-12-16T05:44:20Z",
     "subjects": [
-     "Take every pipeline the driver crashed on, not the skip file's first 32 lines (Arceus #205)",
-     "Keep render targets as recorded, not the game's view objects (Paldea #37)",
-     "Upload-ahead worker: GPU conversion paced to one small batch a frame while the game plays (Arceus #206)",
-     "Name the phone Arceus #194 came from in the present stack comment",
-     "Present on the thread's own pthread stack, not the game's (Arceus #194)",
-     "Back out the recompiled code's stack move: it was not Arceus #194's cause",
-     "PowerVR: mirrored pools where the driver's memory cannot be exported (Galar #462)",
-     "Texture worker: a failed batch ends the run like a failed frame submission (Arceus #202)"
+     "README: a .nup dump (from a Switch 2 console) sets the game up too, without keys",
+     "Setup: a .nup of another app's game is refused before it is unpacked",
+     "Setup: the shader translator path for a game on its own chain (xlate_tool called itself: every Scarlet / Violet setup failed)",
+     "Merge the public main (troubleshooting guide, README link) into Paldea 1.1.9",
+     "Menu: a Shadows setting in every game (Auto / Normal / Low), from the next start",
+     "PC replay build: tex_prefill.c left out (its main() broke the golden players' link)",
+     "Mali layered draws in groups: vertices outside the group's layers clipped, a barrier after each group (Arm's driver hung the GPU)",
+     "Renderer selector: no answer kept before the renderer is chosen (a cold start drew Z-A black)"
     ]
    }
   ]
