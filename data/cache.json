@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-17T11:26:47Z",
+  "pushed_at": "2026-12-17T18:08:14Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T11:12:41Z",
+    "last_commit": "2026-12-17T18:02:39Z",
     "subjects": [
-     "gfx/nvn: scale DM_DETCLOCK_PACE by frame-step cap below 60 fps",
-     "games/lis2: target 60 fps with the shared Unreal limiter",
-     "gfx/nvn: zero new render targets via pass load-clear and main CB",
-     "host/time: make Adjustable{User,Network}SystemClock::Adjust host no-ops (PR #4137)",
-     "rewriter/exclusive: support store-first compare-exchange split windows",
-     "games/liesofp: port Lies of P: Complete Edition 1.13.0",
-     "gfx/nvn: track per-range dirty generation on tex_fast lookups",
-     "nvn/mtl: cover pre-fragment stages in relaxed alias-scope flushes"
+     "gui/mac: link active macOS SDK and keep toolbar busy during repo unpack (#4167)",
+     "games: add Eternal Palace Sakura 1.0.1",
+     "games/lies-of-p: target 60 fps with the shared Unreal limiter",
+     "tools/mods: support --romfs-overlay on Mac and nested ExeFS patches",
+     "game: PowerSlave Exhumed 1.0.1624 runs on KEX's NVN renderer",
+     "games: add Resident Evil Village Gold Edition 1.1.0",
+     "packing/cache: reuse Mac prewarm batches when an update removes a few pipelines (#4119)",
+     "packing/nup: read a NUP whose table of contents comes after the data"
     ]
    }
   ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-17T06:11:16Z",
+  "pushed_at": "2026-12-17T13:20:58Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T06:11:15Z",
+    "last_commit": "2026-12-17T13:20:56Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4196,21 +4196,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-17T10:22:17Z",
+  "pushed_at": "2026-12-17T19:14:31Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T09:32:49Z",
+    "last_commit": "2026-12-17T18:40:38Z",
     "subjects": [
-     "fix(botw2): the list carried from the Switch 1 game named the wrong programs' pipelines",
-     "chore(launcher): the 1.2.7 release notes",
-     "fix(build): the website's build and crash reports 341-439: open fonts, compressed packages, leftovers",
-     "feat(botw2): Breath of the Wild NS2 has the picture ratios, and the map's ground keeps under its markers",
-     "feat(botw2): Breath of the Wild NS2 has the settings panel's resolution, up to 4K and 5K",
-     "docs: the README lists Breath of the Wild – Nintendo Switch 2 Edition",
-     "feat(botw2): Breath of the Wild NS2 has its shader list, carried from the Switch 1 list",
-     "test(runtime): the profiler test judges a half-busy thread's share only where it had its core"
+     "chore: one more row of Tears of the Kingdom NS2 from the inbox",
+     "chore: shader lists from the players' inbox, 2026-12-17 evening (botw2 +126 variants, fefw +103, acnh +93)",
+     "chore(launcher): the 1.2.8 release notes, short",
+     "fix(gfx): no mesh pipelines ahead of their draw on an M1 or M2 by default (#2582)",
+     "fix(update): an express update adds the game's shaders its startup seed lacks (#2570)",
+     "feat(launcher): the mouse wheel moves the game cases, a notch a case",
+     "chore(launcher): the 1.2.8 notes name the crash fixes",
+     "fix(launcher): a dump without its romfs folder says so too"
     ]
    }
   ]
@@ -10599,21 +10599,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-14T18:51:32Z",
+  "pushed_at": "2026-12-17T16:38:27Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-14T18:46:48Z",
+    "last_commit": "2026-12-17T16:33:47Z",
     "subjects": [
-     "Merge pull request #779 from mamcjr/rel/0.8.0",
-     "0.8.0-beta (versionCode 66): README",
-     "Merge pull request #778 from mamcjr/fix/pad-gyro-log",
-     "Merge pull request #777 from mamcjr/feat/cheat-import",
-     "Merge pull request #776 from mamcjr/fix/folder-mod-rstb",
-     "Merge pull request #775 from mamcjr/fix/gres-learned-lru",
-     "Merge pull request #774 from mamcjr/fix/romfs-no-version",
-     "Controllers: the log says when the system gives no gyroscope for a controller (#634)"
+     "Merge pull request #798 from mamcjr/rel/0.8.1",
+     "0.8.1-beta",
+     "Merge pull request #797 from mamcjr/port/totk-056",
+     "Show holiday banner on the start screen",
+     "vk: integrate Mesa Android shader cache (#783), gcopy_active slot removal (#752), Xclipse RT format list (#789), and RADV warm cache fastpath (#782)",
+     "fix: resolve Android 11 hook_impl crash (#790/#786), Mali bicubic flicker (#784), AAMP BE SARC mods (#793), and ETC2 feature enable",
+     "port(totk): batch 3b - Mali M09 input attachments, M05 BC4/BC5->EAC, texture trace, and dynamic GPU writeback",
+     "port(totk): batch 3a - Mali core, display, and shader translator optimizations"
     ]
    }
   ]
@@ -10815,7 +10815,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-17T11:18:30Z",
+  "pushed_at": "2026-12-17T19:00:38Z",
   "branches": [
    {
     "branch": "main",
@@ -11352,21 +11352,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-17T04:00:18Z",
+  "pushed_at": "2026-12-17T18:38:09Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-17T04:00:18Z",
+    "last_commit": "2026-12-17T18:38:09Z",
     "subjects": [
-     "Merge pull request #494 from ShannoonRuaaa/codex/menu-cjk",
-     "Update the Asian menu translations and credits and use consistent Korean cheat terminology",
-     "Merge pull request #592 from m90403/coop/5a-link",
-     "Merge pull request #601 from TechnoOerba/pr/ideas-and-designs",
-     "Merge pull request #596 from TechnoOerba/pr/input-script-pad",
-     "Merge pull request #607 from HK47196/pr/pause-active-time-and-day-length",
-     "Merge pull request #586 from HK47196/pr/high-fps-host-runtime",
-     "Merge pull request #582 from HK47196/pr/ap-init-range-fallback"
+     "Merge pull request #587 from m90403/coop/4b-provider",
+     "Merge pull request #593 from m90403/coop/5a-transport",
+     "Log once when the game names our topic on another thread",
+     "Merge remote-tracking branch 'origin/master' into coop/4b-provider",
+     "Merge pull request #584 from TechnoOerba/pr/setting-variants",
+     "Test that a declared flag's answer wins over a next-start field of the same name",
+     "Merge origin/master into pr/setting-variants",
+     "Merge pull request #611 from TechnoOerba/pr/ground-builder-area"
     ]
    }
   ]
@@ -12280,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-17T11:52:31Z",
+  "pushed_at": "2026-12-17T19:33:28Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T11:51:53Z",
+    "last_commit": "2026-12-17T19:15:48Z",
     "subjects": [
-     "Merge take/touch-placed-3286 into main（gate2）",
-     "触屏直通视口：画面被铺满方式裁掉一部分时不发布视口，只说一次原因；补 s2a_present_placed 回归单测（#3286 复审）",
-     "安卓触屏直通：实现 s2a_present_placed 钩子，把回放层给的画面矩形发布成触屏视口（#3286，含 #3286）",
-     "Merge fix/wdflat-rdsize into main（gate2）",
-     "fix(nvn/widen): 按内容量测的内容哈希只读到池尾（诊断#dc0920）",
-     "Merge fix/utf8-clip into main（gate2）",
-     "Merge fix/s7-alloc into main（gate2）",
-     "刷新失败给玩家的原因：阶段没打【红】时取阶段末行接 refresh.sh 收尾那句，不再只剩「刷新停在：（日志路径）」"
+     "Merge fix/tex-reclaim-idle-age into main（gate2）",
+     "Merge fix/vp9-mt-decode-error into main（gate2）",
+     "VP9 多线程分块解码：坏帧按单线程同样判解码失败，不再从 Parallel.For 漏出 AggregateException 让宿主 abort",
+     "Merge fix/ue3-need-cache into main（gate2）",
+     "UE3 式包判定只付一次：结果按游戏输入键 + ue3pkg.py 哈希记在根外，键命中的热出包不再扫 RomFS",
+     "Merge fix/stage-keys-shaders into main（gate2）",
+     "stage_keys.sh 改调 stage_extract.sh / stage_direct.sh：原先调仓库里从来没有的 stage_shaders.sh，抽取 / 直连两行一直缺",
+     "Merge fix/ue3-pkg-shaders into main（gate2）"
     ]
    }
   ]
@@ -14192,21 +14192,21 @@
   ]
  },
  "lovish-batya/diablo-2-resurrected-recomp-android": {
-  "pushed_at": "2026-12-16T21:52:14Z",
+  "pushed_at": "2026-12-17T18:24:13Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T21:52:14Z",
+    "last_commit": "2026-12-17T18:24:12Z",
     "subjects": [
+     "Revert premature v0.3.1 release preparation",
+     "Keep docs accurate while v0.3.1 APK is pending",
+     "Update release docs for v0.3.1",
+     "Bump Android version to 0.3.1",
      "Keep setup links on published v0.3.0",
      "Update Android setup guide for v0.3.1",
      "Update Android setup guides for 0.3.0",
-     "Release Android 0.3.0",
-     "Update Android guide release status",
-     "Rewrite README for Android fork release",
-     "Trace: 0.2.0 published",
-     "Add NOTICE and an honest fork description to the READMEs"
+     "Release Android 0.3.0"
     ]
    }
   ]
