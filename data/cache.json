@@ -1784,21 +1784,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-16T11:36:43Z",
+  "pushed_at": "2026-12-17T05:31:21Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T11:36:41Z",
+    "last_commit": "2026-12-17T05:31:20Z",
     "subjects": [
+     "radar 2026-12-17",
      "radar 2026-12-16",
      "radar 2026-12-15",
      "radar 2026-12-14",
      "radar 2026-12-13",
      "radar 2026-12-12",
      "radar 2026-12-11",
-     "radar 2026-12-10",
-     "radar 2026-12-09"
+     "radar 2026-12-10"
     ]
    }
   ]
@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-16T23:57:20Z",
+  "pushed_at": "2026-12-17T06:09:22Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T23:51:55Z",
+    "last_commit": "2026-12-17T05:49:41Z",
     "subjects": [
-     "engine/redengine: convert VA reservation and 3.x histogram barrier to structural locators",
-     "sdk/vamm: convert Older VammManager pair to structural locator",
-     "game: No More Heroes 3 1.1.1 runs through the Deathman opening",
-     "engine/snowdrop: convert unused 272-byte slot pool cut to structural locator",
-     "gfx/packing: enable Metal 4 pipelines by default on iOS and drop pso_mtl4/pso_gpu",
-     "gfx/nvn: make InvalidateMappedRange GPU wait opt-in per profile (#4146)",
-     "engine/idtech: convert adaptive present and tick scale stubs to structural locators",
-     "gfx/nvn: decouple pacing and show newest frame on slow displays (#4132)"
+     "gfx/nvn: enable dirty-page texture uploads host-wide and retire tex_dirty_upload",
+     "games/overcooked2: port Overcooked! 2 – Nintendo Switch 2 Edition 1.0.19",
+     "nvn/mtl: invalidate depth feedback snapshots when a writing pass closes",
+     "game: Travis Strikes Again: No More Heroes reaches the Mac tutorial",
+     "engine/unreal: keep end markers out of movie frame timing",
+     "rewriter/sdk: match saved arguments in SDK 5 node constructors",
+     "engine/anvil: convert indirect culling count barrier to structural locator",
+     "games/nmh: port No More Heroes 1.2.0"
     ]
    }
   ]
@@ -1964,16 +1964,16 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-16T21:01:53Z",
+  "pushed_at": "2026-12-17T05:49:29Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T21:01:52Z",
+    "last_commit": "2026-12-17T05:49:28Z",
     "subjects": [
      "chore: 自动同步 Star 地图（224 个项目）",
      "chore: 自动同步 Star 地图（224 个项目）",
-     "chore: 自动同步 Star 地图（223 个项目）",
+     "chore: 自动同步 Star 地图（224 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-16T17:23:00Z",
+  "pushed_at": "2026-12-17T00:17:04Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T17:22:59Z",
+    "last_commit": "2026-12-17T00:17:03Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -10815,7 +10815,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-16T19:39:01Z",
+  "pushed_at": "2026-12-17T05:54:51Z",
   "branches": [
    {
     "branch": "main",
@@ -11352,21 +11352,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-16T23:57:22Z",
+  "pushed_at": "2026-12-17T04:00:18Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-16T23:57:21Z",
+    "last_commit": "2026-12-17T04:00:18Z",
     "subjects": [
-     "Merge pull request #550 from TechnoOerba/pr/ground-draw",
-     "Merge master into pr/ground-draw",
-     "Merge pull request #549 from TechnoOerba/pr/ground-builder",
-     "Merge pull request #548 from TechnoOerba/pr/shader-lock",
-     "Merge pull request #547 from TechnoOerba/pr/builtin-mods",
-     "Merge pr/ground-builder into pr/ground-draw",
-     "Merge master into pr/ground-draw",
-     "Merge pull request #490 from ShannoonRuaaa/codex/texture-cache-limit"
+     "Merge pull request #494 from ShannoonRuaaa/codex/menu-cjk",
+     "Update the Asian menu translations and credits and use consistent Korean cheat terminology",
+     "Merge pull request #592 from m90403/coop/5a-link",
+     "Merge pull request #601 from TechnoOerba/pr/ideas-and-designs",
+     "Merge pull request #596 from TechnoOerba/pr/input-script-pad",
+     "Merge pull request #607 from HK47196/pr/pause-active-time-and-day-length",
+     "Merge pull request #586 from HK47196/pr/high-fps-host-runtime",
+     "Merge pull request #582 from HK47196/pr/ap-init-range-fallback"
     ]
    }
   ]
@@ -11881,21 +11881,21 @@
   ]
  },
  "simipoB/Galar-Native-Android": {
-  "pushed_at": "2026-12-16T15:37:03Z",
+  "pushed_at": "2026-12-17T04:12:02Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T15:30:59Z",
+    "last_commit": "2026-12-17T01:36:20Z",
     "subjects": [
+     "Shared touch code: Legends Arceus' moves-only battle touch and Menu taps option",
      "Edge smoothing, screenshot sharing and a Capture key, a Touch test, setup notices; Korean and Traditional Chinese",
      "Merge the public main (troubleshooting guide, README link) into Galar 1.1.14",
      "README: a .nup dump (from a Switch 2 console) sets the game up too, without keys",
      "Setup: a .nup of another app's game is refused before it is unpacked",
      "Setup screen: accept a .nup game file, no keys needed for it",
      "Setup from a Switch 2 dump in one .nup file: unpacked without keys, profile by program ID",
-     "Renderer selector: no answer kept before the renderer is chosen (a cold start drew Z-A black)",
-     "Mali: layered draws into more than 8 layers drawn 8 at a time on Arm's own driver (the colour-grading table was mostly empty: a dark world)"
+     "Renderer selector: no answer kept before the renderer is chosen (a cold start drew Z-A black)"
     ]
    }
   ]
@@ -12280,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-16T23:58:56Z",
+  "pushed_at": "2026-12-17T05:48:19Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T23:58:14Z",
+    "last_commit": "2026-12-17T05:47:46Z",
     "subjects": [
-     "Merge fix/scrub-game-abbr-all into main（gate2）",
-     "Merge fix/scrub-rewriter-abbr into main（gate2）",
-     "改写器注释：一处游戏名缩写改泛指（公开仓不写游戏名）",
-     "注释与文档串：存量游戏名缩写改泛指（公开仓不写游戏名）",
-     "Merge fix/ap-wait-fallback into main（gate2）",
-     "fix(autoplay): 驾驶员一直说等时兜底按固定顺序轮，不每次从头挑",
-     "Merge fix/ap-text-advance into main（gate2）",
-     "Merge fix/widen-no-cap into main（gate2）"
+     "Merge contrib/pr3275 into main（gate2）",
+     "fix(nvn/widen): 补齐换回 16:9（g_wd_restore）时计算图像缩容与连续换屏标志保留",
+     "Merge fix/shell-only-size-gate into main（gate2）",
+     "出包：只有本体解出不到 16 MB 才说「本体不完整」，静态链接的完整本体照报没认出图形接口（#3274）",
+     "Merge fix/testchain-no-bg-rebuild into main（gate2）",
+     "测试链推送不起后台着色器库重编（只拦重编后再推不够）",
+     "Merge fix/onphone-notbuilt-label into main（gate2）",
+     "手机出包完成页：没编成离线着色器库时，那一步标「未编成」，不再显示「未接入，已跳过」"
     ]
    }
   ]
@@ -12645,21 +12645,21 @@
   ]
  },
  "simipoB/Arceus-Native-Android": {
-  "pushed_at": "2026-12-16T15:48:28Z",
+  "pushed_at": "2026-12-17T01:43:51Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T15:31:00Z",
+    "last_commit": "2026-12-17T01:36:20Z",
     "subjects": [
+     "Battle touch picks moves only; a Menu taps option; other menus take no taps",
      "Sword / Shield's helpers in this game too, Edge smoothing, a Touch test; Korean and Traditional Chinese",
      "README: a .nup dump (from a Switch 2 console) sets the game up too, without keys",
      "Setup: a .nup of another app's game is refused before it is unpacked",
      "Setup screen: accept a .nup game file, no keys needed for it",
      "Setup from a Switch 2 dump in one .nup file: unpacked without keys, profile by program ID",
      "Merge the public main (troubleshooting guide, README link) into Arceus 1.1.12",
-     "Menu: a Shadows setting in every game (Auto / Normal / Low), from the next start",
-     "Renderer selector: no answer kept before the renderer is chosen (a cold start drew Z-A black)"
+     "Menu: a Shadows setting in every game (Auto / Normal / Low), from the next start"
     ]
    }
   ]
@@ -14128,21 +14128,21 @@
   ]
  },
  "simipoB/Paldea-Native-Android": {
-  "pushed_at": "2026-12-16T15:48:35Z",
+  "pushed_at": "2026-12-17T04:12:06Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T15:31:01Z",
+    "last_commit": "2026-12-17T01:36:21Z",
     "subjects": [
+     "Shared touch code: Legends Arceus' moves-only battle touch and Menu taps option",
      "Sword / Shield's helpers in this game too, Edge smoothing, a Touch test; Korean and Traditional Chinese",
      "Scarlet / Violet: the game's own shadows on every phone (one cascade and the lighter shadow filters drew hair with blocky squares)",
      "README: a .nup dump (from a Switch 2 console) sets the game up too, without keys",
      "Setup: a .nup of another app's game is refused before it is unpacked",
      "Setup: the shader translator path for a game on its own chain (xlate_tool called itself: every Scarlet / Violet setup failed)",
      "Merge the public main (troubleshooting guide, README link) into Paldea 1.1.9",
-     "Menu: a Shadows setting in every game (Auto / Normal / Low), from the next start",
-     "PC replay build: tex_prefill.c left out (its main() broke the golden players' link)"
+     "Menu: a Shadows setting in every game (Auto / Normal / Low), from the next start"
     ]
    }
   ]
