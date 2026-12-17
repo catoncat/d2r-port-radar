@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-16T16:51:18Z",
+  "pushed_at": "2026-12-16T23:57:20Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T16:37:20Z",
+    "last_commit": "2026-12-16T23:51:55Z",
     "subjects": [
-     "host/patches: remove DM_VARIABLE_STEP and variable-step clock stubs",
-     "tools/patch-classify: surface hidden fingerprint helpers on watch list",
-     "games/harvest-moon: add Echoes of Teradea for Switch 2",
-     "gfx/nvn: gate NQ_COMMANDS coalescing on submission boundaries (#4129)",
-     "tools/prewarm: import inbox seed lists",
-     "engine/hal-basil: convert BaseSystem init barrier to structural locator",
-     "engine/monolith: convert frame interval and XC3 event completion to structural locators",
-     "mac: hand termination to AppKit at the final exit unlock"
+     "engine/redengine: convert VA reservation and 3.x histogram barrier to structural locators",
+     "sdk/vamm: convert Older VammManager pair to structural locator",
+     "game: No More Heroes 3 1.1.1 runs through the Deathman opening",
+     "engine/snowdrop: convert unused 272-byte slot pool cut to structural locator",
+     "gfx/packing: enable Metal 4 pipelines by default on iOS and drop pso_mtl4/pso_gpu",
+     "gfx/nvn: make InvalidateMappedRange GPU wait opt-in per profile (#4146)",
+     "engine/idtech: convert adaptive present and tick scale stubs to structural locators",
+     "gfx/nvn: decouple pacing and show newest frame on slow displays (#4132)"
     ]
    }
   ]
@@ -1964,15 +1964,15 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-16T08:31:28Z",
+  "pushed_at": "2026-12-16T21:01:53Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T08:31:27Z",
+    "last_commit": "2026-12-16T21:01:52Z",
     "subjects": [
      "chore: 自动同步 Star 地图（224 个项目）",
-     "chore: 自动同步 Star 地图（223 个项目）",
+     "chore: 自动同步 Star 地图（224 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-16T06:00:06Z",
+  "pushed_at": "2026-12-16T17:23:00Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T06:00:05Z",
+    "last_commit": "2026-12-16T17:22:59Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -9552,21 +9552,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-16T14:08:52Z",
+  "pushed_at": "2026-12-16T21:33:53Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T14:08:49Z",
+    "last_commit": "2026-12-16T21:33:45Z",
     "subjects": [
+     "docs(release): update v1.5.5 release notes and changelogs for rc5 (#1956)",
+     "fix(ios): unblock GL shell teardown deadlock and preserve active player across launches (#1955)",
+     "fix(ios): use single-icon native toolbar button for landscape view toggle (#1954)",
+     "fix(qt): make top-bar LauncherSegmented switch on press with hover and expanded hit area (#1953)",
      "Merge pull request #1952 from LNPANDY/fix/qt-build-cheats-amiibo",
      "fix(qt): fix build-page Cheats/Amiibo buttons, Amiibo folder reveal, and zh Mac wording",
      "chore(l10n,docs): clean up iOS wording and update v1.5.5 release notes (#1949)",
-     "fix(desktop): resolve v1.5.5 Mac and Qt P0/P1 build, queue and l10n issues (#1947)",
-     "fix(ios): fix shell cache poisoning, device-save slot isolation, focus, dock, stretch, and banner (#1946)",
-     "fix(win): harden arm32_xlate, metal-pack, IPA parity, and upstream contracts (#1942)",
-     "win: cap shader_split workers when using emulated Oodle (#1839)",
-     "win: normalize romfs abspath and dirname to POSIX slashes (#1840)"
+     "fix(desktop): resolve v1.5.5 Mac and Qt P0/P1 build, queue and l10n issues (#1947)"
     ]
    }
   ]
@@ -10815,7 +10815,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-16T14:33:28Z",
+  "pushed_at": "2026-12-16T19:39:01Z",
   "branches": [
    {
     "branch": "main",
@@ -11352,21 +11352,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-16T17:15:24Z",
+  "pushed_at": "2026-12-16T23:57:22Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-16T14:55:39Z",
+    "last_commit": "2026-12-16T23:57:21Z",
     "subjects": [
-     "Merge pull request #536 from TechnoOerba/pr/f1-restyle",
-     "Merge pull request #538 from TechnoOerba/pr/far-zone",
-     "Merge master into pr/f1-restyle",
-     "Merge pull request #534 from TechnoOerba/pr/grass-far",
-     "Merge master into pr/grass-far",
-     "Merge pull request #488 from ShannoonRuaaa/codex/texture-pressure",
-     "Keep the fit, fence and texture tests together in CI.",
-     "Merge pull request #487 from ShannoonRuaaa/codex/fence-writeback"
+     "Merge pull request #550 from TechnoOerba/pr/ground-draw",
+     "Merge master into pr/ground-draw",
+     "Merge pull request #549 from TechnoOerba/pr/ground-builder",
+     "Merge pull request #548 from TechnoOerba/pr/shader-lock",
+     "Merge pull request #547 from TechnoOerba/pr/builtin-mods",
+     "Merge pr/ground-builder into pr/ground-draw",
+     "Merge master into pr/ground-draw",
+     "Merge pull request #490 from ShannoonRuaaa/codex/texture-cache-limit"
     ]
    }
   ]
@@ -11713,21 +11713,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-15T22:28:49Z",
+  "pushed_at": "2026-12-16T21:00:54Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-15T22:27:45Z",
+    "last_commit": "2026-12-16T21:00:53Z",
     "subjects": [
-     "Merge pull request #387 from AksharDP/t3/release-test-build",
-     "Look up GetCurrentThreadStackLimits in kernel32, since the release toolchain's headers do not declare it and the Windows release build failed.",
-     "Merge pull request #386 from AksharDP/ci/run-new-unit-tests",
-     "Merge pull request #384 from ShannoonRuaaa/codex/compact-astc-bands",
-     "Merge pull request #375 from ShannoonRuaaa/codex/stick-camera-speed",
-     "Merge pull request #374 from ShannoonRuaaa/codex/shader-slot-snapshots",
-     "Build SDL3 for the audio tests as a console build, since the runner has no X11 or Wayland headers.",
-     "Run the audio, shader census and launcher tests in CI."
+     "Merge pull request #408 from AksharDP/ci/wire-new-unit-tests",
+     "Merge remote-tracking branch 'origin/main' into ci/wire-new-unit-tests",
+     "Merge pull request #407 from ShannoonRuaaa/codex/xc2-pipeline-key-reuse",
+     "Merge pull request #406 from ShannoonRuaaa/codex/xc2-vertex-input-reuse",
+     "Merge pull request #404 from ShannoonRuaaa/codex/xc2-async-submit",
+     "Merge pull request #401 from ShannoonRuaaa/codex/xc2-perf-census",
+     "Stub vk_device_fault_report in the recorder begin test, which no longer linked once the recorder could submit.",
+     "Merge pull request #400 from ShannoonRuaaa/codex/xc2-windows-heap-demand"
     ]
    }
   ]
@@ -12280,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-16T17:13:36Z",
+  "pushed_at": "2026-12-16T23:58:56Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T17:12:48Z",
+    "last_commit": "2026-12-16T23:58:14Z",
     "subjects": [
-     "Merge fix/fps-slow-inject into main（gate2）",
-     "Merge take/pr3269 into main（gate2）",
-     "安卓：触控层新增按需功能键微震动（hapticKeys）与纯滑屏摇杆（swipeOnly），同步优化 01001B300B9BE000 预设",
-     "Merge fix/push-clear-reasons into main（gate2）",
-     "帧率上限单测：NVN 原生节拍慢注入改 25 ms、核心场景数补上这一格",
-     "Merge arch/canon-hint into main（gate2）",
-     "规范预热按程序创建提前建：游戏设定程序阶段时，把表里这对的配方提到前面",
-     "Merge fix/hud-menu-closes-panel into main（gate2）"
+     "Merge fix/scrub-game-abbr-all into main（gate2）",
+     "Merge fix/scrub-rewriter-abbr into main（gate2）",
+     "改写器注释：一处游戏名缩写改泛指（公开仓不写游戏名）",
+     "注释与文档串：存量游戏名缩写改泛指（公开仓不写游戏名）",
+     "Merge fix/ap-wait-fallback into main（gate2）",
+     "fix(autoplay): 驾驶员一直说等时兜底按固定顺序轮，不每次从头挑",
+     "Merge fix/ap-text-advance into main（gate2）",
+     "Merge fix/widen-no-cap into main（gate2）"
     ]
    }
   ]
@@ -14081,21 +14081,21 @@
   "branches": []
  },
  "thunderfireCN/livecontainer-sources": {
-  "pushed_at": "2026-12-14T18:55:54Z",
+  "pushed_at": "2026-12-16T18:55:52Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-14T18:55:53Z",
+    "last_commit": "2026-12-16T18:55:51Z",
     "subjects": [
+     "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "fix: odd-day 03:00 cadence, single failure must not block rest",
      "fix: transient upstream error must not fail whole run",
      "chore: update sources from upstream releases",
      "Pass GITHUB_TOKEN to update script to avoid unauthenticated API rate limits",
-     "Remove iDuanJu source",
-     "Add AirBeep to utilities, remove iDuanJu"
+     "Remove iDuanJu source"
     ]
    }
   ]
@@ -14152,21 +14152,21 @@
   "branches": []
  },
  "Link-248/asterwake": {
-  "pushed_at": "2026-12-16T16:59:10Z",
+  "pushed_at": "2026-12-16T21:01:59Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T04:39:30Z",
+    "last_commit": "2026-12-16T21:01:58Z",
     "subjects": [
-     "fix: preserve GPU-painted mip levels across CPU texture copies",
-     "fix: prevent indexed draw GPU faults on Adreno 830 and 831",
-     "docs: point both download links to Asterwake 1.3.1",
-     "fix: identify paired NUP bases by program ID",
-     "docs: update downloads and guides for Asterwake 1.3.0",
-     "feat: improve rendering, game storage and Android preparation (#46)",
-     "Merge pull request #41 from cerroverb/thor-companion",
-     "test: cover cache separation and mip snapshot lifetime"
+     "docs: update Android download links for 1.3.4",
+     "fix: keep shader layer cleanup off the UI thread during game launch",
+     "Merge pull request #56 from Link-248/fix/ram-saver-transitions",
+     "test: reconcile texture replay and buffer tests with main",
+     "Merge pull request #53 from Link-248/bugfix/shaders-v133",
+     "test: cover opt-in GPU diagnostics and document how to share logs",
+     "feat: add optional per-game GPU diagnostics for hangs and visual glitches",
+     "fix: preserve painted mip chains across older readers and CPU reuse"
     ]
    }
   ]
@@ -14187,6 +14187,26 @@
      "Allow symlinked and junctioned profile and save directories across commits (#1605, #1044)",
      "Stub runtime helpers in sync_ahead_check.py so it compiles against runtime/nvn_api_core.c",
      "Keep shortcut mouse selection working with menu_cursor = 1 when L ability wheel or D-pad strip has no focus box (#1676)"
+    ]
+   }
+  ]
+ },
+ "lovish-batya/diablo-2-resurrected-recomp-android": {
+  "pushed_at": "2026-12-16T21:52:14Z",
+  "branches": [
+   {
+    "branch": "main",
+    "mirror": false,
+    "last_commit": "2026-12-16T21:52:14Z",
+    "subjects": [
+     "Keep setup links on published v0.3.0",
+     "Update Android setup guide for v0.3.1",
+     "Update Android setup guides for 0.3.0",
+     "Release Android 0.3.0",
+     "Update Android guide release status",
+     "Rewrite README for Android fork release",
+     "Trace: 0.2.0 published",
+     "Add NOTICE and an honest fork description to the READMEs"
     ]
    }
   ]
