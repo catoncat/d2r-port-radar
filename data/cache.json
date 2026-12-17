@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-17T06:09:22Z",
+  "pushed_at": "2026-12-17T11:26:47Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T05:49:41Z",
+    "last_commit": "2026-12-17T11:12:41Z",
     "subjects": [
-     "gfx/nvn: enable dirty-page texture uploads host-wide and retire tex_dirty_upload",
-     "games/overcooked2: port Overcooked! 2 – Nintendo Switch 2 Edition 1.0.19",
-     "nvn/mtl: invalidate depth feedback snapshots when a writing pass closes",
-     "game: Travis Strikes Again: No More Heroes reaches the Mac tutorial",
-     "engine/unreal: keep end markers out of movie frame timing",
-     "rewriter/sdk: match saved arguments in SDK 5 node constructors",
-     "engine/anvil: convert indirect culling count barrier to structural locator",
-     "games/nmh: port No More Heroes 1.2.0"
+     "gfx/nvn: scale DM_DETCLOCK_PACE by frame-step cap below 60 fps",
+     "games/lis2: target 60 fps with the shared Unreal limiter",
+     "gfx/nvn: zero new render targets via pass load-clear and main CB",
+     "host/time: make Adjustable{User,Network}SystemClock::Adjust host no-ops (PR #4137)",
+     "rewriter/exclusive: support store-first compare-exchange split windows",
+     "games/liesofp: port Lies of P: Complete Edition 1.13.0",
+     "gfx/nvn: track per-range dirty generation on tex_fast lookups",
+     "nvn/mtl: cover pre-fragment stages in relaxed alias-scope flushes"
     ]
    }
   ]
@@ -1964,17 +1964,17 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-17T05:49:29Z",
+  "pushed_at": "2026-12-17T12:59:32Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T05:49:28Z",
+    "last_commit": "2026-12-17T12:59:31Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（225 个项目）",
      "chore: 自动同步 Star 地图（224 个项目）",
      "chore: 自动同步 Star 地图（224 个项目）",
      "chore: 自动同步 Star 地图（224 个项目）",
-     "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-17T00:17:04Z",
+  "pushed_at": "2026-12-17T06:11:16Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T00:17:03Z",
+    "last_commit": "2026-12-17T06:11:15Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4196,21 +4196,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-16T13:17:03Z",
+  "pushed_at": "2026-12-17T10:22:17Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T13:03:02Z",
+    "last_commit": "2026-12-17T09:32:49Z",
     "subjects": [
+     "fix(botw2): the list carried from the Switch 1 game named the wrong programs' pipelines",
+     "chore(launcher): the 1.2.7 release notes",
+     "fix(build): the website's build and crash reports 341-439: open fonts, compressed packages, leftovers",
+     "feat(botw2): Breath of the Wild NS2 has the picture ratios, and the map's ground keeps under its markers",
+     "feat(botw2): Breath of the Wild NS2 has the settings panel's resolution, up to 4K and 5K",
      "docs: the README lists Breath of the Wild – Nintendo Switch 2 Edition",
      "feat(botw2): Breath of the Wild NS2 has its shader list, carried from the Switch 1 list",
-     "test(runtime): the profiler test judges a half-busy thread's share only where it had its core",
-     "fix(prompts): a texture without prompts is looked at once, and Ocarina of Time says why its prompts are off (after PR #2574)",
-     "Merge pull request #2574 from MrChang0: Ocarina of Time's button prompts and controls diagram follow the controller on the Mac",
-     "chore: the inbox rows that came in while the last round was marked (2026-12-16)",
-     "chore: collect players' shaders and pipelines from the website inbox (2026-12-16)",
-     "test(oot): the character-pick test waits for the menu presses, not a fixed two seconds"
+     "test(runtime): the profiler test judges a half-busy thread's share only where it had its core"
     ]
    }
   ]
@@ -10815,7 +10815,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-17T05:54:51Z",
+  "pushed_at": "2026-12-17T11:18:30Z",
   "branches": [
    {
     "branch": "main",
@@ -12280,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-17T05:48:19Z",
+  "pushed_at": "2026-12-17T11:52:31Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T05:47:46Z",
+    "last_commit": "2026-12-17T11:51:53Z",
     "subjects": [
-     "Merge contrib/pr3275 into main（gate2）",
-     "fix(nvn/widen): 补齐换回 16:9（g_wd_restore）时计算图像缩容与连续换屏标志保留",
-     "Merge fix/shell-only-size-gate into main（gate2）",
-     "出包：只有本体解出不到 16 MB 才说「本体不完整」，静态链接的完整本体照报没认出图形接口（#3274）",
-     "Merge fix/testchain-no-bg-rebuild into main（gate2）",
-     "测试链推送不起后台着色器库重编（只拦重编后再推不够）",
-     "Merge fix/onphone-notbuilt-label into main（gate2）",
-     "手机出包完成页：没编成离线着色器库时，那一步标「未编成」，不再显示「未接入，已跳过」"
+     "Merge take/touch-placed-3286 into main（gate2）",
+     "触屏直通视口：画面被铺满方式裁掉一部分时不发布视口，只说一次原因；补 s2a_present_placed 回归单测（#3286 复审）",
+     "安卓触屏直通：实现 s2a_present_placed 钩子，把回放层给的画面矩形发布成触屏视口（#3286，含 #3286）",
+     "Merge fix/wdflat-rdsize into main（gate2）",
+     "fix(nvn/widen): 按内容量测的内容哈希只读到池尾（诊断#dc0920）",
+     "Merge fix/utf8-clip into main（gate2）",
+     "Merge fix/s7-alloc into main（gate2）",
+     "刷新失败给玩家的原因：阶段没打【红】时取阶段末行接 refresh.sh 收尾那句，不再只剩「刷新停在：（日志路径）」"
     ]
    }
   ]
@@ -13722,21 +13722,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-12-16T14:58:12Z",
+  "pushed_at": "2026-12-17T10:21:34Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T14:58:10Z",
+    "last_commit": "2026-12-17T10:21:32Z",
     "subjects": [
+     "chore: daily refresh 2026-12-17",
      "chore: daily refresh 2026-12-16",
      "chore: daily refresh 2026-12-15",
      "chore: daily refresh 2026-12-14",
      "chore: daily refresh 2026-12-13",
      "chore: daily refresh 2026-12-12",
      "chore: daily refresh 2026-12-11",
-     "chore: daily refresh 2026-12-10",
-     "chore: daily refresh 2026-12-09"
+     "chore: daily refresh 2026-12-10"
     ]
    }
   ]
@@ -14037,21 +14037,21 @@
   ]
  },
  "diablo2org/D2-MCP": {
-  "pushed_at": "2026-12-05T07:33:35Z",
+  "pushed_at": "2026-12-17T10:36:45Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-05T07:33:33Z",
+    "last_commit": "2026-12-17T10:36:43Z",
     "subjects": [
+     "d2history: seperaGG's unofficial patch notes for 1.01 to 1.07 as a code source, pointed to from search_code and compare_versions (asked by Kieran in the Phrozen Keep)",
+     "d2hausos: index its new branches v1.04b to v1.07; search_code and read_code take a version to read one, and compare_versions diffs them (asked by Mir Drualga, approved by Meanski in SlashDiablo)",
      "HTTP mode: the first health check starts the background loading, so the first user after a restart isn't told a source isn't loaded",
      "Fly: suspend when idle again; the always-on workaround isn't needed now the sources load once",
      "Code sources: a clone cut off before its checkout (only .git) is cloned again at startup, instead of loading 0 files until the next daily refresh",
      "HTTP mode: start the background jobs once. Stateless HTTP enters the server lifespan for every request, so every request reloaded all code sources and cancelled their first downloads when it ended; the hosted server never finished starting",
      "Fly: always on (one machine, no suspend). Suspending froze the first clones and loads part-way, so the server never finished starting; always on costs the same ceiling",
-     "Fly: back to 1 GB; with every code source loaded the server holds about 470 MB plus the new sources, which 512 MB couldn't fit",
-     "README: the public server's address under the title, and Get started goes to Use it now",
-     "Pinned code sources: CodeBase(pin=<commit>) serves only that commit (fetch by id, refuse to load a copy at any other commit); the three sources added by their own author are pinned to the commits reviewed today, and moving a pin is a reviewed PR; D2MCP_UNPIN=1 follows latest locally"
+     "Fly: back to 1 GB; with every code source loaded the server holds about 470 MB plus the new sources, which 512 MB couldn't fit"
     ]
    }
   ]
