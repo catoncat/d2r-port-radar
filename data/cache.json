@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-18T09:06:46Z",
+  "pushed_at": "2026-12-18T17:27:10Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T08:59:39Z",
+    "last_commit": "2026-12-18T17:01:30Z",
     "subjects": [
-     "game: register Clubhouse Games: 51 Worldwide Classics 2.0.1",
-     "tools/prewarm: import inbox seed lists",
-     "nvn/shaders: gate static storage-buffer bounds checks under dm_sb_fits (FC 223)",
-     "games: add The Room 4: Old Sins 1.00",
-     "host/hid: reuse stick direction bits for cheat input",
-     "tools/arm32: share bridge generation and drop unused encoders",
-     "rewriter/nso_match: share function lookup and aligned word search",
-     "ios/prewarm: remove unused launcher views and gzip decoder"
+     "mac/packer: fix save backups, NVN reuse, mic/HDR prefs, and notes",
+     "gfx/shaders: implement Ampere TTU inline RayQuery",
+     "game: register Tetris Effect: Connected 2.0.2.2 and retire EOS stub",
+     "host/input: fall back to report 0x30 for silent Switch Pro Controllers (#4203)",
+     "nvn/upscaler: make one MetalFX scaler per input box",
+     "games/star-wars-outlaws: port Star Wars Outlaws (Switch 2) with Snowdrop v43 and NVN2 fixes",
+     "games: add Wreckfest 1.0.2",
+     "gfx/xlate: omit immutable support_buffer render-scale and RowWrap 2D repack"
     ]
    }
   ]
@@ -1964,20 +1964,20 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-18T05:19:22Z",
+  "pushed_at": "2026-12-18T12:42:09Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T05:19:21Z",
+    "last_commit": "2026-12-18T12:42:08Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（225 个项目）",
      "chore: 自动同步 Star 地图（225 个项目）",
      "chore: 自动同步 Star 地图（224 个项目）",
      "chore: 自动同步 Star 地图（224 个项目）",
      "chore: 自动同步 Star 地图（224 个项目）",
-     "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）"
     ]
    }
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-18T00:44:26Z",
+  "pushed_at": "2026-12-18T09:47:41Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T00:44:24Z",
+    "last_commit": "2026-12-18T09:47:40Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -10317,21 +10317,21 @@
   "branches": []
  },
  "Xc1Ym/LumaNX": {
-  "pushed_at": "2026-12-16T09:07:46Z",
+  "pushed_at": "2026-12-18T13:22:17Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T09:01:46Z",
+    "last_commit": "2026-12-18T13:22:06Z",
     "subjects": [
+     "chore: sync tested nxnative snapshot",
+     "Merge pull request #86 from Xc1Ym/codex/fix-nxnative-fs-sync",
+     "fix: decouple nxnative compression patch from file handle initialization",
      "chore: prepare LumaNX 0.5.2 release",
      "Merge pull request #85 from aniceberg/fix/pause-after-launcher-exec",
      "Merge pull request #84 from aniceberg/feat/change-cover",
      "Report undelivered cancellation and pin refreshed tokens to the original child",
-     "Keep custom covers in the checked library and across re-imports",
-     "Keep pause and cancel working after the Python launcher execs",
-     "Let players replace a game's cover with their own image",
-     "docs: correct LumaNX 0.5.1 installer size figures"
+     "Keep custom covers in the checked library and across re-imports"
     ]
    }
   ]
@@ -10599,21 +10599,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-17T21:57:05Z",
+  "pushed_at": "2026-12-18T16:09:09Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T21:51:51Z",
+    "last_commit": "2026-12-18T16:09:09Z",
     "subjects": [
-     "Merge pull request #799 from mamcjr/fix/mali-white-water",
-     "0.8.2-beta",
-     "fix(mali): prevent white water on non-heap-import GPUs and version PanVK CS hanglist",
-     "Merge pull request #798 from mamcjr/rel/0.8.1",
-     "0.8.1-beta",
-     "Merge pull request #797 from mamcjr/port/totk-056",
-     "Show holiday banner on the start screen",
-     "vk: integrate Mesa Android shader cache (#783), gcopy_active slot removal (#752), Xclipse RT format list (#789), and RADV warm cache fastpath (#782)"
+     "Merge pull request #807 from mamcjr/feat/coop-128",
+     "Co-op: a chest locked for a partner this frame is not freed at once (its age wrapped)",
+     "Co-op PC mode: Savage Wind Co-op 0.6.9.1 (protocols 127 and 128); a chest's rupees and small keys are shared",
+     "Merge pull request #804 from mamcjr/fix/gres-merge",
+     "Mali: nearby learned global-memory windows join into one slot, one table entry (#607)",
+     "Merge pull request #803 from mamcjr/fix/cheat-glyphs",
+     "Menus: a cheat file's names in Chinese, Japanese, Korean or Russian show their letters (#791)",
+     "Merge pull request #799 from mamcjr/fix/mali-white-water"
     ]
    }
   ]
@@ -10815,7 +10815,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-17T19:00:38Z",
+  "pushed_at": "2026-12-18T16:20:27Z",
   "branches": [
    {
     "branch": "main",
@@ -11352,21 +11352,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-17T21:22:30Z",
+  "pushed_at": "2026-12-18T17:10:30Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-17T21:22:29Z",
+    "last_commit": "2026-12-18T17:10:30Z",
     "subjects": [
-     "Merge pull request #619 from m90403/coop/5a-invite",
-     "Merge origin/master into coop/5a-invite",
-     "Merge pull request #587 from m90403/coop/4b-provider",
-     "Name a coop_address entry the invite cannot use by its place, not its text",
-     "Test that Copy system info shows the co-op room's settings only as (set)",
-     "Merge pull request #593 from m90403/coop/5a-transport",
-     "Log once when the game names our topic on another thread",
-     "Merge remote-tracking branch 'origin/master' into coop/4b-provider"
+     "Merge pull request #495 from ShannoonRuaaa/codex/menu-fr-it-es",
+     "Merge pull request #622 from TechnoOerba/pr/mod-land-saves",
+     "Merge pull request #614 from TechnoOerba/pr/mbedtls-upkeep",
+     "Merge pull request #640 from TechnoOerba/pr/updater-faq",
+     "Merge pull request #497 from TechnoOerba/codegen-speedups",
+     "Changelog: README note for RecompLauncher players",
+     "Preserve the new menu languages and correct cutscene terminology",
+     "README: when RecompLauncher players get a new release"
     ]
    }
   ]
@@ -12280,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-18T09:31:09Z",
+  "pushed_at": "2026-12-18T17:34:47Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T09:25:17Z",
+    "last_commit": "2026-12-18T17:28:49Z",
     "subjects": [
-     "Merge fix/mic-category-churn into main（gate2）",
-     "Merge fix/big-pool-one-object into main（gate2）",
-     "大池同一片游戏内存只建一个缓冲对象：块互不重叠、碰到就并，旧块下次提交开头连同视图退（#2696 / D-RX4B）",
-     "iOS 收音：权限被拒不切 PlayAndRecord，收音会话关掉后保持 3 秒再切回（D-XAF9 一款体育游戏声音断续）",
-     "Merge fix/vpool-span-one-view into main（gate2）",
-     "Merge revert/android-spv-dump into main（gate2）",
-     "Revert \"Merge feat/android-spv-dump into main（gate2）\"",
-     "Merge fix/test-wallclock-limits into main（gate2）"
+     "Merge fix/present-fps-line into main（gate2）",
+     "Merge fix/test-pool-leak into main（gate2）",
+     "单测：分时（目标帧率）三段期望去掉「实际 X 帧/秒」（随格式改，漏改的三行）",
+     "Merge take/pr3293 into main（gate2）",
+     "Merge take/pr3297 into main（gate2）",
+     "Merge fix/fps-limit-link-pace into main（gate2）",
+     "Merge fix/cpatch-reloc-slots into main（gate2）",
+     "Merge fix/patch-index-local-tree into main（gate2）"
     ]
    }
   ]
@@ -13722,21 +13722,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-12-17T10:21:34Z",
+  "pushed_at": "2026-12-18T10:04:06Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T10:21:32Z",
+    "last_commit": "2026-12-18T10:04:04Z",
     "subjects": [
+     "chore: daily refresh 2026-12-18",
      "chore: daily refresh 2026-12-17",
      "chore: daily refresh 2026-12-16",
      "chore: daily refresh 2026-12-15",
      "chore: daily refresh 2026-12-14",
      "chore: daily refresh 2026-12-13",
      "chore: daily refresh 2026-12-12",
-     "chore: daily refresh 2026-12-11",
-     "chore: daily refresh 2026-12-10"
+     "chore: daily refresh 2026-12-11"
     ]
    }
   ]
