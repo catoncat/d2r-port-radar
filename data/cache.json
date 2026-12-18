@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-18T17:27:10Z",
+  "pushed_at": "2026-12-18T19:30:13Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T17:01:30Z",
+    "last_commit": "2026-12-18T19:18:36Z",
     "subjects": [
+     "host/rewriter: adapt Switch 2 RE Engine VA and GPU pool to alias_room()",
+     "game: add Atelier Lydie & Suelle DX 1.0.3 profile and boot race cut",
+     "gfx/nvn: tag host MSL libraries and keep lookupArchives archives under 4 GiB (#4007)",
+     "packing/shader_split: name the files a dead split worker held",
      "mac/packer: fix save backups, NVN reuse, mic/HDR prefs, and notes",
      "gfx/shaders: implement Ampere TTU inline RayQuery",
      "game: register Tetris Effect: Connected 2.0.2.2 and retire EOS stub",
-     "host/input: fall back to report 0x30 for silent Switch Pro Controllers (#4203)",
-     "nvn/upscaler: make one MetalFX scaler per input box",
-     "games/star-wars-outlaws: port Star Wars Outlaws (Switch 2) with Snowdrop v43 and NVN2 fixes",
-     "games: add Wreckfest 1.0.2",
-     "gfx/xlate: omit immutable support_buffer render-scale and RowWrap 2D repack"
+     "host/input: fall back to report 0x30 for silent Switch Pro Controllers (#4203)"
     ]
    }
   ]
@@ -1964,21 +1964,21 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-18T12:42:09Z",
+  "pushed_at": "2026-12-18T21:57:33Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T12:42:08Z",
+    "last_commit": "2026-12-18T21:57:32Z",
     "subjects": [
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
+     "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（225 个项目）",
      "chore: 自动同步 Star 地图（225 个项目）",
      "chore: 自动同步 Star 地图（224 个项目）",
      "chore: 自动同步 Star 地图（224 个项目）",
-     "chore: 自动同步 Star 地图（224 个项目）",
-     "chore: 自动同步 Star 地图（223 个项目）"
+     "chore: 自动同步 Star 地图（224 个项目）"
     ]
    }
   ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-18T09:47:41Z",
+  "pushed_at": "2026-12-18T17:45:29Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T09:47:40Z",
+    "last_commit": "2026-12-18T17:45:27Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4196,21 +4196,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-17T19:14:31Z",
+  "pushed_at": "2026-12-18T20:42:54Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T18:40:38Z",
+    "last_commit": "2026-12-18T20:32:55Z",
     "subjects": [
-     "chore: one more row of Tears of the Kingdom NS2 from the inbox",
-     "chore: shader lists from the players' inbox, 2026-12-17 evening (botw2 +126 variants, fefw +103, acnh +93)",
-     "chore(launcher): the 1.2.8 release notes, short",
-     "fix(gfx): no mesh pipelines ahead of their draw on an M1 or M2 by default (#2582)",
-     "fix(update): an express update adds the game's shaders its startup seed lacks (#2570)",
-     "feat(launcher): the mouse wheel moves the game cases, a notch a case",
-     "chore(launcher): the 1.2.8 notes name the crash fixes",
-     "fix(launcher): a dump without its romfs folder says so too"
+     "chore: shader lists, rows that came in during the 2026-12-18 evening round (totk +34, fefw +89, botw +4)",
+     "docs(launcher): 1.2.9 update notes",
+     "chore: shader lists from the players' inbox, 2026-12-18 evening (totk +79 variants / +514 pipelines, botw2 +31 / +298, odyssey +280 pipelines, dkb +221, totk2 +104)",
+     "feat(crash): a crash file says which memory pool its addresses lie in, live or finalised, with the fences of the pool's end",
+     "fix(odyssey): step 1 says the update is missing, instead of step 2's \"Expected exactly one Odyssey update Program NCA\" (reports 757-765)",
+     "perf(gfx): Tears of the Kingdom NS2 shares one heap among the sizes of a texture at one address (reports 617-623)",
+     "fix(build): three build stops from the website reports say why or go on (#650, #663, #737)",
+     "chore: one more row of Tears of the Kingdom NS2 from the inbox"
     ]
    }
   ]
@@ -10508,21 +10508,21 @@
   "branches": []
  },
  "Carter54git/Greates-Games-Decompilations-List": {
-  "pushed_at": "2026-12-18T07:37:25Z",
+  "pushed_at": "2026-12-18T17:51:24Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T07:37:25Z",
+    "last_commit": "2026-12-18T17:51:23Z",
     "subjects": [
+     "Add PS2 racing recompilations and verified game ports",
      "Update game catalogs for December 18",
      "Expand catalogs with verified web ports and recompilations",
      "Update game catalogs for December 16",
      "Update game catalogs for December 15",
      "Add newly verified recompilations and web ports",
      "Update game catalogs for December 14",
-     "Update game catalogs for December 13",
-     "Add newly verified game ports and refresh latest additions"
+     "Update game catalogs for December 13"
     ]
    }
   ]
@@ -10815,7 +10815,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-18T16:20:27Z",
+  "pushed_at": "2026-12-18T19:37:08Z",
   "branches": [
    {
     "branch": "main",
@@ -11352,21 +11352,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-18T17:10:30Z",
+  "pushed_at": "2026-12-18T20:17:59Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-18T17:10:30Z",
+    "last_commit": "2026-12-18T20:17:58Z",
     "subjects": [
-     "Merge pull request #495 from ShannoonRuaaa/codex/menu-fr-it-es",
-     "Merge pull request #622 from TechnoOerba/pr/mod-land-saves",
-     "Merge pull request #614 from TechnoOerba/pr/mbedtls-upkeep",
-     "Merge pull request #640 from TechnoOerba/pr/updater-faq",
-     "Merge pull request #497 from TechnoOerba/codegen-speedups",
-     "Changelog: README note for RecompLauncher players",
-     "Preserve the new menu languages and correct cutscene terminology",
-     "README: when RecompLauncher players get a new release"
+     "Merge pull request #633 from TechnoOerba/pr/updater",
+     "Merge pull request #648 from HK47196/pr/nvn-program-pin",
+     "Pin programs eagerly in SetShaders and log pin counts on exit",
+     "Merge pull request #649 from HK47196/pr/fsr4-fused-depth-mv",
+     "Merge pull request #626 from TechnoOerba/pr/shake-fps",
+     "Merge master into pr/updater",
+     "Merge pull request #496 from ShannoonRuaaa/codex/menu-de-nl-pt",
+     "Merge master and keep all twelve menu languages and their credits"
     ]
    }
   ]
@@ -11713,21 +11713,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-17T23:22:35Z",
+  "pushed_at": "2026-12-18T22:05:00Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T23:22:28Z",
+    "last_commit": "2026-12-18T22:04:59Z",
     "subjects": [
-     "Merge pull request #410 from AksharDP/docs/jp-301-wording",
-     "Say how to check the re-recorded Japanese base hashes.",
-     "Bring the Japanese 3.0.1 docs in line with the code.",
-     "Merge pull request #409 from jmwangde3/support-jp-3.0.1",
-     "Support the Japanese 3.0.1 update",
-     "Merge pull request #408 from AksharDP/ci/wire-new-unit-tests",
-     "Merge remote-tracking branch 'origin/main' into ci/wire-new-unit-tests",
-     "Merge pull request #407 from ShannoonRuaaa/codex/xc2-pipeline-key-reuse"
+     "Merge pull request #414 from ShannoonRuaaa/codex/isolate-shader-stages",
+     "Merge pull request #412 from ShannoonRuaaa/codex/skip-clean-texture-regions",
+     "Merge pull request #416 from ShannoonRuaaa/codex/full-shot-buffer",
+     "Merge pull request #417 from ShannoonRuaaa/codex/shot-clock-step",
+     "Merge pull request #415 from ShannoonRuaaa/codex/count-pending-draws",
+     "Merge pull request #413 from ShannoonRuaaa/codex/replay-split-comparison",
+     "Merge remote-tracking branch 'origin/main' into pr-413",
+     "Merge pull request #411 from ShannoonRuaaa/codex/radeon-igpu-profile"
     ]
    }
   ]
@@ -12280,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-18T17:34:47Z",
+  "pushed_at": "2026-12-18T22:05:51Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T17:28:49Z",
+    "last_commit": "2026-12-18T22:00:00Z",
     "subjects": [
-     "Merge fix/present-fps-line into main（gate2）",
-     "Merge fix/test-pool-leak into main（gate2）",
-     "单测：分时（目标帧率）三段期望去掉「实际 X 帧/秒」（随格式改，漏改的三行）",
-     "Merge take/pr3293 into main（gate2）",
-     "Merge take/pr3297 into main（gate2）",
-     "Merge fix/fps-limit-link-pace into main（gate2）",
-     "Merge fix/cpatch-reloc-slots into main（gate2）",
-     "Merge fix/patch-index-local-tree into main（gate2）"
+     "Merge fix/rwc-tmp into main（gate2）",
+     "改写器语料执行器的临时目录随进程走：正常结束、异常、SIGTERM、SIGINT 后都删",
+     "Merge fix/memsplit-own-storage into main（gate2）",
+     "fix(nvn/mtl): 显存拆账与按行驻留账只记自己有存储的字节（D-MN9Q）",
+     "Merge fix/img-fit-buffer-tex into main（gate2）",
+     "fix(nvn/mtl): 挂缓冲的贴图换格式读写时在同一缓冲上另建一张，不再等「格式视图」升级（D-HG3B）",
+     "Merge fix/pool-obj-key2 into main（gate2）",
+     "回放池查找：删掉全局单格无锁快路，只留线程内备忘 + 锁内二分"
     ]
    }
   ]
@@ -14081,21 +14081,21 @@
   "branches": []
  },
  "thunderfireCN/livecontainer-sources": {
-  "pushed_at": "2026-12-16T18:55:52Z",
+  "pushed_at": "2026-12-18T18:55:55Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T18:55:51Z",
+    "last_commit": "2026-12-18T18:55:54Z",
     "subjects": [
+     "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "fix: odd-day 03:00 cadence, single failure must not block rest",
      "fix: transient upstream error must not fail whole run",
      "chore: update sources from upstream releases",
-     "Pass GITHUB_TOKEN to update script to avoid unauthenticated API rate limits",
-     "Remove iDuanJu source"
+     "Pass GITHUB_TOKEN to update script to avoid unauthenticated API rate limits"
     ]
    }
   ]
