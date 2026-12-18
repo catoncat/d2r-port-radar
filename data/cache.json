@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-17T18:08:14Z",
+  "pushed_at": "2026-12-18T00:39:20Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T18:02:39Z",
+    "last_commit": "2026-12-18T00:39:06Z",
     "subjects": [
+     "tools/prewarm: import inbox seed lists",
+     "host/ldn: handle nn::ldn::SetProtocol (#4192)",
+     "games: add Hades II – Nintendo Switch 2 Edition 1.0.132876",
+     "gfx/xlate: normalize branch guards and filter handle banks in bindless elimination",
      "gui/mac: link active macOS SDK and keep toolbar busy during repo unpack (#4167)",
      "games: add Eternal Palace Sakura 1.0.1",
      "games/lies-of-p: target 60 fps with the shared Unreal limiter",
-     "tools/mods: support --romfs-overlay on Mac and nested ExeFS patches",
-     "game: PowerSlave Exhumed 1.0.1624 runs on KEX's NVN renderer",
-     "games: add Resident Evil Village Gold Edition 1.1.0",
-     "packing/cache: reuse Mac prewarm batches when an update removes a few pipelines (#4119)",
-     "packing/nup: read a NUP whose table of contents comes after the data"
+     "tools/mods: support --romfs-overlay on Mac and nested ExeFS patches"
     ]
    }
   ]
@@ -1964,18 +1964,18 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-17T12:59:32Z",
+  "pushed_at": "2026-12-17T22:02:53Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T12:59:31Z",
+    "last_commit": "2026-12-17T22:02:51Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（225 个项目）",
      "chore: 自动同步 Star 地图（225 个项目）",
      "chore: 自动同步 Star 地图（224 个项目）",
      "chore: 自动同步 Star 地图（224 个项目）",
      "chore: 自动同步 Star 地图（224 个项目）",
-     "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）"
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-17T13:20:58Z",
+  "pushed_at": "2026-12-17T19:47:27Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T13:20:56Z",
+    "last_commit": "2026-12-17T19:47:25Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -10599,21 +10599,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-17T16:38:27Z",
+  "pushed_at": "2026-12-17T21:57:05Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T16:33:47Z",
+    "last_commit": "2026-12-17T21:51:51Z",
     "subjects": [
+     "Merge pull request #799 from mamcjr/fix/mali-white-water",
+     "0.8.2-beta",
+     "fix(mali): prevent white water on non-heap-import GPUs and version PanVK CS hanglist",
      "Merge pull request #798 from mamcjr/rel/0.8.1",
      "0.8.1-beta",
      "Merge pull request #797 from mamcjr/port/totk-056",
      "Show holiday banner on the start screen",
-     "vk: integrate Mesa Android shader cache (#783), gcopy_active slot removal (#752), Xclipse RT format list (#789), and RADV warm cache fastpath (#782)",
-     "fix: resolve Android 11 hook_impl crash (#790/#786), Mali bicubic flicker (#784), AAMP BE SARC mods (#793), and ETC2 feature enable",
-     "port(totk): batch 3b - Mali M09 input attachments, M05 BC4/BC5->EAC, texture trace, and dynamic GPU writeback",
-     "port(totk): batch 3a - Mali core, display, and shader translator optimizations"
+     "vk: integrate Mesa Android shader cache (#783), gcopy_active slot removal (#752), Xclipse RT format list (#789), and RADV warm cache fastpath (#782)"
     ]
    }
   ]
@@ -11352,21 +11352,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-17T18:38:09Z",
+  "pushed_at": "2026-12-17T21:22:30Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-17T18:38:09Z",
+    "last_commit": "2026-12-17T21:22:29Z",
     "subjects": [
+     "Merge pull request #619 from m90403/coop/5a-invite",
+     "Merge origin/master into coop/5a-invite",
      "Merge pull request #587 from m90403/coop/4b-provider",
+     "Name a coop_address entry the invite cannot use by its place, not its text",
+     "Test that Copy system info shows the co-op room's settings only as (set)",
      "Merge pull request #593 from m90403/coop/5a-transport",
      "Log once when the game names our topic on another thread",
-     "Merge remote-tracking branch 'origin/master' into coop/4b-provider",
-     "Merge pull request #584 from TechnoOerba/pr/setting-variants",
-     "Test that a declared flag's answer wins over a next-start field of the same name",
-     "Merge origin/master into pr/setting-variants",
-     "Merge pull request #611 from TechnoOerba/pr/ground-builder-area"
+     "Merge remote-tracking branch 'origin/master' into coop/4b-provider"
     ]
    }
   ]
@@ -11713,21 +11713,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-16T21:00:54Z",
+  "pushed_at": "2026-12-17T23:22:35Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T21:00:53Z",
+    "last_commit": "2026-12-17T23:22:28Z",
     "subjects": [
+     "Merge pull request #410 from AksharDP/docs/jp-301-wording",
+     "Say how to check the re-recorded Japanese base hashes.",
+     "Bring the Japanese 3.0.1 docs in line with the code.",
+     "Merge pull request #409 from jmwangde3/support-jp-3.0.1",
+     "Support the Japanese 3.0.1 update",
      "Merge pull request #408 from AksharDP/ci/wire-new-unit-tests",
      "Merge remote-tracking branch 'origin/main' into ci/wire-new-unit-tests",
-     "Merge pull request #407 from ShannoonRuaaa/codex/xc2-pipeline-key-reuse",
-     "Merge pull request #406 from ShannoonRuaaa/codex/xc2-vertex-input-reuse",
-     "Merge pull request #404 from ShannoonRuaaa/codex/xc2-async-submit",
-     "Merge pull request #401 from ShannoonRuaaa/codex/xc2-perf-census",
-     "Stub vk_device_fault_report in the recorder begin test, which no longer linked once the recorder could submit.",
-     "Merge pull request #400 from ShannoonRuaaa/codex/xc2-windows-heap-demand"
+     "Merge pull request #407 from ShannoonRuaaa/codex/xc2-pipeline-key-reuse"
     ]
    }
   ]
@@ -12280,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-17T19:33:28Z",
+  "pushed_at": "2026-12-18T00:09:28Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T19:15:48Z",
+    "last_commit": "2026-12-17T23:55:00Z",
     "subjects": [
-     "Merge fix/tex-reclaim-idle-age into main（gate2）",
-     "Merge fix/vp9-mt-decode-error into main（gate2）",
-     "VP9 多线程分块解码：坏帧按单线程同样判解码失败，不再从 Parallel.For 漏出 AggregateException 让宿主 abort",
-     "Merge fix/ue3-need-cache into main（gate2）",
-     "UE3 式包判定只付一次：结果按游戏输入键 + ue3pkg.py 哈希记在根外，键命中的热出包不再扫 RomFS",
-     "Merge fix/stage-keys-shaders into main（gate2）",
-     "stage_keys.sh 改调 stage_extract.sh / stage_direct.sh：原先调仓库里从来没有的 stage_shaders.sh，抽取 / 直连两行一直缺",
-     "Merge fix/ue3-pkg-shaders into main（gate2）"
+     "Merge fix/wallclock-timing-key into main（gate2）",
+     "只能按墙钟判的三条断言单独成组 nvn_timing（门禁可单独一步夜间跑）",
+     "Merge fix/arch-wallclock into main（gate2）",
+     "墙钟上限普查（9 个单测文件）：冗余墙钟上沿删掉，旁边没有证明的改计数 / 先后",
+     "Merge fix/apple-wallclock-tests into main（gate2）",
+     "Merge fix/tests-no-wallclock into main（gate2）",
+     "Merge fix/vk-pace-judge into main（gate2）",
+     "Merge fix/pace-line-frame into main（gate2）"
     ]
    }
   ]
@@ -14128,21 +14128,21 @@
   ]
  },
  "simipoB/Paldea-Native-Android": {
-  "pushed_at": "2026-12-17T04:12:06Z",
+  "pushed_at": "2026-12-17T20:34:06Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T01:36:21Z",
+    "last_commit": "2026-12-17T20:03:16Z",
     "subjects": [
+     "Load mods' code plugins (exlaunch subsdks such as Pokémon Compass)",
      "Shared touch code: Legends Arceus' moves-only battle touch and Menu taps option",
      "Sword / Shield's helpers in this game too, Edge smoothing, a Touch test; Korean and Traditional Chinese",
      "Scarlet / Violet: the game's own shadows on every phone (one cascade and the lighter shadow filters drew hair with blocky squares)",
      "README: a .nup dump (from a Switch 2 console) sets the game up too, without keys",
      "Setup: a .nup of another app's game is refused before it is unpacked",
      "Setup: the shader translator path for a game on its own chain (xlate_tool called itself: every Scarlet / Violet setup failed)",
-     "Merge the public main (troubleshooting guide, README link) into Paldea 1.1.9",
-     "Menu: a Shadows setting in every game (Auto / Normal / Low), from the next start"
+     "Merge the public main (troubleshooting guide, README link) into Paldea 1.1.9"
     ]
    }
   ]
