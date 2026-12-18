@@ -1784,21 +1784,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-17T05:31:21Z",
+  "pushed_at": "2026-12-18T04:56:58Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T05:31:20Z",
+    "last_commit": "2026-12-18T04:56:57Z",
     "subjects": [
+     "radar 2026-12-18",
      "radar 2026-12-17",
      "radar 2026-12-16",
      "radar 2026-12-15",
      "radar 2026-12-14",
      "radar 2026-12-13",
      "radar 2026-12-12",
-     "radar 2026-12-11",
-     "radar 2026-12-10"
+     "radar 2026-12-11"
     ]
    }
   ]
@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-18T00:39:20Z",
+  "pushed_at": "2026-12-18T09:06:46Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T00:39:06Z",
+    "last_commit": "2026-12-18T08:59:39Z",
     "subjects": [
+     "game: register Clubhouse Games: 51 Worldwide Classics 2.0.1",
      "tools/prewarm: import inbox seed lists",
-     "host/ldn: handle nn::ldn::SetProtocol (#4192)",
-     "games: add Hades II – Nintendo Switch 2 Edition 1.0.132876",
-     "gfx/xlate: normalize branch guards and filter handle banks in bindless elimination",
-     "gui/mac: link active macOS SDK and keep toolbar busy during repo unpack (#4167)",
-     "games: add Eternal Palace Sakura 1.0.1",
-     "games/lies-of-p: target 60 fps with the shared Unreal limiter",
-     "tools/mods: support --romfs-overlay on Mac and nested ExeFS patches"
+     "nvn/shaders: gate static storage-buffer bounds checks under dm_sb_fits (FC 223)",
+     "games: add The Room 4: Old Sins 1.00",
+     "host/hid: reuse stick direction bits for cheat input",
+     "tools/arm32: share bridge generation and drop unused encoders",
+     "rewriter/nso_match: share function lookup and aligned word search",
+     "ios/prewarm: remove unused launcher views and gzip decoder"
     ]
    }
   ]
@@ -1964,19 +1964,19 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-17T22:02:53Z",
+  "pushed_at": "2026-12-18T05:19:22Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T22:02:51Z",
+    "last_commit": "2026-12-18T05:19:21Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（225 个项目）",
      "chore: 自动同步 Star 地图（225 个项目）",
      "chore: 自动同步 Star 地图（224 个项目）",
      "chore: 自动同步 Star 地图（224 个项目）",
      "chore: 自动同步 Star 地图（224 个项目）",
-     "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）",
      "chore: 自动同步 Star 地图（223 个项目）"
     ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-17T19:47:27Z",
+  "pushed_at": "2026-12-18T00:44:26Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T19:47:25Z",
+    "last_commit": "2026-12-18T00:44:24Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -10071,7 +10071,7 @@
   ]
  },
  "PowerBeef/d2r-metal": {
-  "pushed_at": "2026-12-16T05:41:50Z",
+  "pushed_at": "2026-12-18T07:58:03Z",
   "branches": [
    {
     "branch": "main",
@@ -10508,21 +10508,21 @@
   "branches": []
  },
  "Carter54git/Greates-Games-Decompilations-List": {
-  "pushed_at": "2026-12-16T12:57:48Z",
+  "pushed_at": "2026-12-18T07:37:25Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T12:57:41Z",
+    "last_commit": "2026-12-18T07:37:25Z",
     "subjects": [
+     "Update game catalogs for December 18",
      "Expand catalogs with verified web ports and recompilations",
      "Update game catalogs for December 16",
      "Update game catalogs for December 15",
      "Add newly verified recompilations and web ports",
      "Update game catalogs for December 14",
      "Update game catalogs for December 13",
-     "Add newly verified game ports and refresh latest additions",
-     "Update catalog for December 12, 2026"
+     "Add newly verified game ports and refresh latest additions"
     ]
    }
   ]
@@ -11881,21 +11881,21 @@
   ]
  },
  "simipoB/Galar-Native-Android": {
-  "pushed_at": "2026-12-17T04:12:02Z",
+  "pushed_at": "2026-12-18T08:59:00Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T01:36:20Z",
+    "last_commit": "2026-12-18T08:58:57Z",
     "subjects": [
+     "README: the project is discontinued",
+     "Galar 1.1.16: local play that works, online play, play with friends over a VPN",
+     "Photo mode for Sword and Shield, .ips code patches, local play state-event fix",
+     "Automatic resolution stops at 70 % on Mali",
      "Shared touch code: Legends Arceus' moves-only battle touch and Menu taps option",
      "Edge smoothing, screenshot sharing and a Capture key, a Touch test, setup notices; Korean and Traditional Chinese",
      "Merge the public main (troubleshooting guide, README link) into Galar 1.1.14",
-     "README: a .nup dump (from a Switch 2 console) sets the game up too, without keys",
-     "Setup: a .nup of another app's game is refused before it is unpacked",
-     "Setup screen: accept a .nup game file, no keys needed for it",
-     "Setup from a Switch 2 dump in one .nup file: unpacked without keys, profile by program ID",
-     "Renderer selector: no answer kept before the renderer is chosen (a cold start drew Z-A black)"
+     "README: a .nup dump (from a Switch 2 console) sets the game up too, without keys"
     ]
    }
   ]
@@ -12280,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-18T00:09:28Z",
+  "pushed_at": "2026-12-18T09:31:09Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T23:55:00Z",
+    "last_commit": "2026-12-18T09:25:17Z",
     "subjects": [
-     "Merge fix/wallclock-timing-key into main（gate2）",
-     "只能按墙钟判的三条断言单独成组 nvn_timing（门禁可单独一步夜间跑）",
-     "Merge fix/arch-wallclock into main（gate2）",
-     "墙钟上限普查（9 个单测文件）：冗余墙钟上沿删掉，旁边没有证明的改计数 / 先后",
-     "Merge fix/apple-wallclock-tests into main（gate2）",
-     "Merge fix/tests-no-wallclock into main（gate2）",
-     "Merge fix/vk-pace-judge into main（gate2）",
-     "Merge fix/pace-line-frame into main（gate2）"
+     "Merge fix/mic-category-churn into main（gate2）",
+     "Merge fix/big-pool-one-object into main（gate2）",
+     "大池同一片游戏内存只建一个缓冲对象：块互不重叠、碰到就并，旧块下次提交开头连同视图退（#2696 / D-RX4B）",
+     "iOS 收音：权限被拒不切 PlayAndRecord，收音会话关掉后保持 3 秒再切回（D-XAF9 一款体育游戏声音断续）",
+     "Merge fix/vpool-span-one-view into main（gate2）",
+     "Merge revert/android-spv-dump into main（gate2）",
+     "Revert \"Merge feat/android-spv-dump into main（gate2）\"",
+     "Merge fix/test-wallclock-limits into main（gate2）"
     ]
    }
   ]
@@ -12645,21 +12645,21 @@
   ]
  },
  "simipoB/Arceus-Native-Android": {
-  "pushed_at": "2026-12-17T01:43:51Z",
+  "pushed_at": "2026-12-18T08:59:02Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T01:36:20Z",
+    "last_commit": "2026-12-18T08:58:59Z",
     "subjects": [
+     "README: the project is discontinued",
+     "Arceus 1.1.16: local play, online play, play with friends over a VPN",
+     "Photo mode for Legends: Arceus, .ips code patches, local play state-event fix",
+     "Mali: automatic resolution stops at 70 %; smooth copy for scaled images",
      "Battle touch picks moves only; a Menu taps option; other menus take no taps",
      "Sword / Shield's helpers in this game too, Edge smoothing, a Touch test; Korean and Traditional Chinese",
      "README: a .nup dump (from a Switch 2 console) sets the game up too, without keys",
-     "Setup: a .nup of another app's game is refused before it is unpacked",
-     "Setup screen: accept a .nup game file, no keys needed for it",
-     "Setup from a Switch 2 dump in one .nup file: unpacked without keys, profile by program ID",
-     "Merge the public main (troubleshooting guide, README link) into Arceus 1.1.12",
-     "Menu: a Shadows setting in every game (Auto / Normal / Low), from the next start"
+     "Setup: a .nup of another app's game is refused before it is unpacked"
     ]
    }
   ]
@@ -14128,21 +14128,21 @@
   ]
  },
  "simipoB/Paldea-Native-Android": {
-  "pushed_at": "2026-12-17T20:34:06Z",
+  "pushed_at": "2026-12-18T08:59:04Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T20:03:16Z",
+    "last_commit": "2026-12-18T08:59:01Z",
     "subjects": [
+     "README: the project is discontinued",
+     "Paldea 1.1.13: local play, online play, play with friends over a VPN",
+     ".ips code patches, local play state-event fix",
+     "Mali: automatic resolution stops at 70 %; smooth copy for scaled images",
      "Load mods' code plugins (exlaunch subsdks such as Pokémon Compass)",
      "Shared touch code: Legends Arceus' moves-only battle touch and Menu taps option",
      "Sword / Shield's helpers in this game too, Edge smoothing, a Touch test; Korean and Traditional Chinese",
-     "Scarlet / Violet: the game's own shadows on every phone (one cascade and the lighter shadow filters drew hair with blocky squares)",
-     "README: a .nup dump (from a Switch 2 console) sets the game up too, without keys",
-     "Setup: a .nup of another app's game is refused before it is unpacked",
-     "Setup: the shader translator path for a game on its own chain (xlate_tool called itself: every Scarlet / Violet setup failed)",
-     "Merge the public main (troubleshooting guide, README link) into Paldea 1.1.9"
+     "Scarlet / Violet: the game's own shadows on every phone (one cascade and the lighter shadow filters drew hair with blocky squares)"
     ]
    }
   ]
