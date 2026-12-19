@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-19T05:16:00Z",
+  "pushed_at": "2026-12-19T12:17:22Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-19T05:10:58Z",
+    "last_commit": "2026-12-19T12:12:38Z",
     "subjects": [
-     "nvn/mtl: check sb_checked directly on g_sb_flip refetch",
-     "vulkan/surface: match Switch 2 VI resolution (PR #4226)",
-     "host/hid: add multi-player support to DM_REC and DM_KEYS",
-     "gfx/nvn: rotate archive-backed Metal 4 pipeline caches across two generations",
-     "gui/mac: stop labelling NxNative.app as a game so Game Mode stays off",
-     "nvn/textures: upload IMAGE textures filled by CPU before first use (PR #4221)",
-     "tools/regress: flag unexercised chain runs and map shared IR passes",
-     "gfx/xlate: enforce phi-merge dominance and reachability in guard matching (#4213)"
+     "tools/prewarm: import inbox seed lists",
+     "gfx/vk: use precise::normalize and relaxed math on Mac",
+     "nvn/pools: defer ordinary pool buffers and skip small-device heap slack",
+     "gfx/vk: lower Vulkan geometry shaders to Metal mesh pipelines",
+     "gfx/nvn: add pre-Apple10 single-pass mesh fallback for LDTRAM per-vertex attributes",
+     "tools/rewriter: defer HAL Basil BaseSystem UiSys OnSetup until Info finishes",
+     "host/hid: fix Joy-Con assignment and SwapNpadAssignment (PR #4210)",
+     "games: add Super Mario Galaxy 2 – Nintendo Switch 2 Edition (0400FD8022DAA000)"
     ]
    }
   ]
@@ -1964,20 +1964,20 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-19T05:08:32Z",
+  "pushed_at": "2026-12-19T12:01:12Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-19T05:08:31Z",
+    "last_commit": "2026-12-19T12:01:11Z",
     "subjects": [
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
+     "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（225 个项目）",
      "chore: 自动同步 Star 地图（225 个项目）",
-     "chore: 自动同步 Star 地图（224 个项目）",
      "chore: 自动同步 Star 地图（224 个项目）"
     ]
    }
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-18T22:08:11Z",
+  "pushed_at": "2026-12-19T05:24:19Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T22:08:09Z",
+    "last_commit": "2026-12-19T05:24:18Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4196,7 +4196,7 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-18T20:42:54Z",
+  "pushed_at": "2026-12-19T06:58:55Z",
   "branches": [
    {
     "branch": "main",
@@ -10071,7 +10071,7 @@
   ]
  },
  "PowerBeef/d2r-metal": {
-  "pushed_at": "2026-12-19T03:48:15Z",
+  "pushed_at": "2026-12-19T05:44:13Z",
   "branches": [
    {
     "branch": "main",
@@ -10508,21 +10508,21 @@
   "branches": []
  },
  "Carter54git/Greates-Games-Decompilations-List": {
-  "pushed_at": "2026-12-18T17:51:24Z",
+  "pushed_at": "2026-12-19T11:09:32Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T17:51:23Z",
+    "last_commit": "2026-12-19T11:09:30Z",
     "subjects": [
+     "Update game catalogs for December 19",
      "Add PS2 racing recompilations and verified game ports",
      "Update game catalogs for December 18",
      "Expand catalogs with verified web ports and recompilations",
      "Update game catalogs for December 16",
      "Update game catalogs for December 15",
      "Add newly verified recompilations and web ports",
-     "Update game catalogs for December 14",
-     "Update game catalogs for December 13"
+     "Update game catalogs for December 14"
     ]
    }
   ]
@@ -10815,7 +10815,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-18T19:37:08Z",
+  "pushed_at": "2026-12-19T10:01:08Z",
   "branches": [
    {
     "branch": "main",
@@ -11352,21 +11352,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-19T03:24:27Z",
+  "pushed_at": "2026-12-19T08:33:27Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-19T03:24:27Z",
+    "last_commit": "2026-12-19T08:33:27Z",
     "subjects": [
+     "Merge pull request #642 from TechnoOerba/pr/coop-test-loopback",
+     "Merge pull request #637 from TechnoOerba/pr/upscaler-rcas",
      "Merge pull request #638 from TechnoOerba/pr/mod-rules",
      "Merge pull request #630 from TechnoOerba/pr/mod-events",
      "Merge pr/mod-events (master with #629) into pr/mod-rules",
      "Merge master (with #629) into pr/mod-events",
      "Merge pull request #629 from TechnoOerba/pr/deck-desktop-keys",
-     "Merge pr/mod-events (master merged) into pr/mod-rules",
-     "Merge master into pr/mod-events",
-     "Merge master into pr/deck-desktop-keys"
+     "Merge pr/mod-events (master merged) into pr/mod-rules"
     ]
    }
   ]
@@ -12280,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-19T05:20:51Z",
+  "pushed_at": "2026-12-19T12:19:24Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-19T05:19:33Z",
+    "last_commit": "2026-12-19T12:10:08Z",
     "subjects": [
-     "Merge fix/pack-stages-cache-isolate into main（gate2）",
-     "pack_stages 单测：不继承本机导出的解包缓存，夹具不写进全机真缓存",
-     "Merge fix/csrc-wired into main（gate2）",
-     "单测接线扫描：tests 目录下的 C / ObjC 单测源也要有门禁走得到的构建编它；首扫出的 20 支没人编的全部处理完",
-     "Merge fix/aoc-test-fixture into main（gate2）",
-     "服务层单测 DLC 登记夹具跟上「原件里没有数据的不列」：仅授权那份改 files = -2，另加一份 -1 验不列",
-     "Merge fix/session-stamp into main（gate2）",
-     "启动器每局日志首行写开始时刻、版本、程序号（诊断分诊按它判旧局）"
+     "Merge contrib/pr3331 into main（gate2）",
+     "Merge fix/android-vk-direct-surface-detach into main（gate2）",
+     "Merge fix/gpw-land-before-write into main（gate2）",
+     "Merge take/pr3300 into main（gate2）",
+     "Merge take/pr3295 into main（gate2）",
+     "run_wsi_detach.py 接进安卓门禁（Linux 跑、其余登记未测），负对照输出包进标记",
+     "Merge fix/gate-step-par-heavy-cores into main（gate2）",
+     "test(replay): 将顶点属性和页界回归接入原生测试"
     ]
    }
   ]
@@ -12509,12 +12509,12 @@
   ]
  },
  "icechriszen/d2r-mobile": {
-  "pushed_at": "2026-11-29T21:42:42Z",
+  "pushed_at": "2026-12-19T12:16:07Z",
   "branches": [
    {
     "branch": "codex/readme-r2-guide-20261111",
     "ahead": 9,
-    "behind": 59,
+    "behind": 114,
     "files": 86,
     "real_files": 84,
     "dirs": [
@@ -12541,7 +12541,7 @@
    {
     "branch": "codex/upstream-merge-20261111",
     "ahead": 7,
-    "behind": 59,
+    "behind": 114,
     "files": 84,
     "real_files": 84,
     "dirs": [
@@ -12565,9 +12565,38 @@
     ]
    },
    {
+    "branch": "fix/android-front-options",
+    "ahead": 30,
+    "behind": 55,
+    "files": 184,
+    "real_files": 177,
+    "dirs": [
+     "dm/android",
+     "dm/gfx",
+     "dm/growth",
+     "dm/host",
+     "dm/i18n",
+     "dm/ios",
+     "dm/sync",
+     "dm/tools",
+     "services/save-sync"
+    ],
+    "last_commit": "2026-12-19T12:04:40Z",
+    "subjects": [
+     "Dispatch Android front-end Options releases through the game-thread tab handler",
+     "Merge pull request #4 from icechriszen/release/xreal-beta.1",
+     "Document Dual Display setup, options and beta coverage in English and Chinese",
+     "Add external gameplay display, touch controls and display preferences for iOS and Android",
+     "Merge pull request #3 from icechriszen/integration/upstream-20261130",
+     "Merge upstream v2.3.5 with R2 saves, leveling guides and Android device support",
+     "Preserve runeword base validation and crafting regressions",
+     "Enable rendering for the four non-overlapping stat border edges"
+    ]
+   },
+   {
     "branch": "integration/upstream-20261130",
     "ahead": 25,
-    "behind": 0,
+    "behind": 55,
     "files": 137,
     "real_files": 132,
     "dirs": [
@@ -12595,10 +12624,10 @@
    },
    {
     "branch": "main",
-    "ahead": 26,
-    "behind": 0,
-    "files": 137,
-    "real_files": 132,
+    "ahead": 31,
+    "behind": 55,
+    "files": 184,
+    "real_files": 177,
     "dirs": [
      "dm/android",
      "dm/gfx",
@@ -12610,16 +12639,45 @@
      "dm/tools",
      "services/save-sync"
     ],
-    "last_commit": "2026-11-29T21:42:41Z",
+    "last_commit": "2026-12-19T12:16:07Z",
     "subjects": [
+     "Merge pull request #5 from icechriszen/fix/android-front-options",
+     "Dispatch Android front-end Options releases through the game-thread tab handler",
+     "Merge pull request #4 from icechriszen/release/xreal-beta.1",
+     "Document Dual Display setup, options and beta coverage in English and Chinese",
+     "Add external gameplay display, touch controls and display preferences for iOS and Android",
+     "Merge pull request #3 from icechriszen/integration/upstream-20261130",
+     "Merge upstream v2.3.5 with R2 saves, leveling guides and Android device support",
+     "Preserve runeword base validation and crafting regressions"
+    ]
+   },
+   {
+    "branch": "release/xreal-beta.1",
+    "ahead": 28,
+    "behind": 55,
+    "files": 184,
+    "real_files": 177,
+    "dirs": [
+     "dm/android",
+     "dm/gfx",
+     "dm/growth",
+     "dm/host",
+     "dm/i18n",
+     "dm/ios",
+     "dm/sync",
+     "dm/tools",
+     "services/save-sync"
+    ],
+    "last_commit": "2026-12-19T10:33:23Z",
+    "subjects": [
+     "Document Dual Display setup, options and beta coverage in English and Chinese",
+     "Add external gameplay display, touch controls and display preferences for iOS and Android",
      "Merge pull request #3 from icechriszen/integration/upstream-20261130",
      "Merge upstream v2.3.5 with R2 saves, leveling guides and Android device support",
      "Preserve runeword base validation and crafting regressions",
      "Enable rendering for the four non-overlapping stat border edges",
      "Render the recommendation above the native stat sheet",
-     "Keep the recommended attribute marked independently of input focus",
-     "Show the native attribute highlight on pointer locate",
-     "Show the default confirmation action on handheld touch screens"
+     "Keep the recommended attribute marked independently of input focus"
     ]
    }
   ]
@@ -13722,21 +13780,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-12-18T10:04:06Z",
+  "pushed_at": "2026-12-19T09:41:09Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T10:04:04Z",
+    "last_commit": "2026-12-19T09:41:08Z",
     "subjects": [
+     "chore: daily refresh 2026-12-19",
      "chore: daily refresh 2026-12-18",
      "chore: daily refresh 2026-12-17",
      "chore: daily refresh 2026-12-16",
      "chore: daily refresh 2026-12-15",
      "chore: daily refresh 2026-12-14",
      "chore: daily refresh 2026-12-13",
-     "chore: daily refresh 2026-12-12",
-     "chore: daily refresh 2026-12-11"
+     "chore: daily refresh 2026-12-12"
     ]
    }
   ]
