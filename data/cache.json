@@ -1964,12 +1964,12 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-19T17:01:32Z",
+  "pushed_at": "2026-12-19T21:15:35Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-19T17:01:31Z",
+    "last_commit": "2026-12-19T21:15:34Z",
     "subjects": [
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
@@ -1977,7 +1977,7 @@
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
-     "chore: 自动同步 Star 地图（225 个项目）",
+     "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（225 个项目）"
     ]
    }
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-19T12:26:12Z",
+  "pushed_at": "2026-12-19T19:09:15Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-19T12:26:11Z",
+    "last_commit": "2026-12-19T19:09:14Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -10071,21 +10071,21 @@
   ]
  },
  "PowerBeef/d2r-metal": {
-  "pushed_at": "2026-12-19T17:24:37Z",
+  "pushed_at": "2026-12-19T23:20:33Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-19T17:22:58Z",
+    "last_commit": "2026-12-19T23:01:43Z",
     "subjects": [
+     "Fix the Mac fullscreen first-launch black screen and test launcher startup on a fresh save",
      "Showcase all five acts on the M6 Mac mini with Recommended ray tracing",
      "Test MetalFX rebuilds at the recommended M6 scale and credit the PC repair contributors",
      "Tune MetalFX and ray tracing for display size and add sustained graphics checks for Mac 2.2.0",
      "Reserve the verified iOS-on-Mac wrapper for the scenario suite",
      "Isolate signed iOS-on-Mac test launches from stale smoke mounts",
      "Target game update 1.0.35.0 on the r55 port and require a compatible Mac launcher",
-     "Record successful Mac rollback retries and pause Phase 8",
-     "Harden Mac upgrade and startup checks, manage QA storage and retire Neon delegation"
+     "Record successful Mac rollback retries and pause Phase 8"
     ]
    }
   ]
@@ -10317,21 +10317,21 @@
   "branches": []
  },
  "Xc1Ym/LumaNX": {
-  "pushed_at": "2026-12-18T22:58:06Z",
+  "pushed_at": "2026-12-19T22:11:29Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T22:58:02Z",
+    "last_commit": "2026-12-19T22:11:19Z",
     "subjects": [
+     "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
      "Merge pull request #86 from Xc1Ym/codex/fix-nxnative-fs-sync",
      "fix: decouple nxnative compression patch from file handle initialization",
      "chore: prepare LumaNX 0.5.2 release",
      "Merge pull request #85 from aniceberg/fix/pause-after-launcher-exec",
-     "Merge pull request #84 from aniceberg/feat/change-cover",
-     "Report undelivered cancellation and pin refreshed tokens to the original child"
+     "Merge pull request #84 from aniceberg/feat/change-cover"
     ]
    }
   ]
@@ -11713,21 +11713,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-18T23:10:26Z",
+  "pushed_at": "2026-12-19T20:22:12Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T23:10:26Z",
+    "last_commit": "2026-12-19T20:22:12Z",
     "subjects": [
+     "Merge pull request #423 from AksharDP/t3/battle-effects-slow-motion",
+     "Pace battle effects at the console's speed above 30 fps.",
      "Merge pull request #418 from AksharDP/fix/romfs-reserve-without-zero-fill",
      "Reserve the RomFS image's space without a zero fill on Windows.",
      "Merge pull request #397 from ShannoonRuaaa/codex/xc2-gyro-drift",
      "Merge pull request #414 from ShannoonRuaaa/codex/isolate-shader-stages",
      "Merge pull request #412 from ShannoonRuaaa/codex/skip-clean-texture-regions",
-     "Merge pull request #416 from ShannoonRuaaa/codex/full-shot-buffer",
-     "Merge pull request #417 from ShannoonRuaaa/codex/shot-clock-step",
-     "Merge pull request #415 from ShannoonRuaaa/codex/count-pending-draws"
+     "Merge pull request #416 from ShannoonRuaaa/codex/full-shot-buffer"
     ]
    }
   ]
@@ -12280,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-19T18:55:07Z",
+  "pushed_at": "2026-12-19T22:41:42Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-19T18:54:26Z",
+    "last_commit": "2026-12-19T22:32:52Z",
     "subjects": [
-     "Merge fix/android-test-async-waits into main（gate2）",
-     "Merge revert/alias-extra-1219 into main（gate2）",
-     "Merge perf/android-slowframe-delta-plc into main（gate2）",
-     "撤回 NPDM 别名区加长两笔（#3099 根因证伪）：df9e367e8 安卓 / 鸿蒙布局、5bfe35815 运行时",
-     "安卓单测：等后台事件的时限改按截止时刻（buf_pre 单次 10 秒、导入探针外层只防挂死 600 秒）",
-     "Merge fix/android-device-lost-recent-segments into main（gate2）",
-     "Merge fix/android-alias-extra into main（gate2）",
-     "Merge fix/android-device-lost-live-candidates into main（gate2）"
+     "Merge fix/camera-noalloc into main（gate2）",
+     "Merge fix/nup-reuse-repoint into main（gate2）",
+     "NUP 展开复用时把镜像清单指回这次的容器，不留旧单的绝对路径",
+     "Merge fix/stex-keep-on46 into main（gate2）",
+     "Merge apl/wg-auto into main（gate2）",
+     "帧间隔工作组：energy 单测补 s2a_wg_window 空桩，隔离单测链接通过",
+     "根修：摄像头会话改走复用请求 / 应答的零分配路径（命令 29 每次 784 B → 0）",
+     "Merge fix/negctl-code-only into main（gate2）"
     ]
    }
   ]
