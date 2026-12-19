@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-19T12:17:22Z",
+  "pushed_at": "2026-12-19T18:22:23Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-19T12:12:38Z",
+    "last_commit": "2026-12-19T18:12:25Z",
     "subjects": [
-     "tools/prewarm: import inbox seed lists",
-     "gfx/vk: use precise::normalize and relaxed math on Mac",
-     "nvn/pools: defer ordinary pool buffers and skip small-device heap slack",
-     "gfx/vk: lower Vulkan geometry shaders to Metal mesh pipelines",
-     "gfx/nvn: add pre-Apple10 single-pass mesh fallback for LDTRAM per-vertex attributes",
-     "tools/rewriter: defer HAL Basil BaseSystem UiSys OnSetup until Info finishes",
-     "host/hid: fix Joy-Con assignment and SwapNpadAssignment (PR #4210)",
-     "games: add Super Mario Galaxy 2 – Nintendo Switch 2 Edition (0400FD8022DAA000)"
+     "gfx/shaders: defer post-discard output writes to one end-of-main0 discard",
+     "gfx/nvn: keep draw-pass barrier state across clear-only passes",
+     "gfx/nvn: deduplicate gml_take hazards/arming and reclaim idle sparse shadow snapshots",
+     "gfx/mesh: compose passthrough geometry kernels reading clip z",
+     "games/totk: hold model finalization 2 frames for screen picker",
+     "games: enable 60 fps display pacing for Cricket 24",
+     "host/input: read Sony's DualShock 3 (054c:0268) over USB on the Mac (PR #4233)",
+     "host/hid: always write Joy-Con icon colours, reading a Joy-Con 2's own"
     ]
    }
   ]
@@ -1924,21 +1924,21 @@
   ]
  },
  "HachiMiku39/pjdv_mega39s_ios": {
-  "pushed_at": "2026-12-15T13:59:36Z",
+  "pushed_at": "2026-12-19T15:37:42Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-15T13:59:35Z",
+    "last_commit": "2026-12-19T15:37:30Z",
     "subjects": [
+     "Enable verified Mac 0.3.0b7 updates and the build 6 delta",
+     "Release 0.3.0b7 with Mac 4K output, adaptive note timing and renderer regression tests",
      "Enable verified Mac 0.3.0b6 updates and the build 5 delta",
      "Release 0.3.0b6 with iOS rendering optimizations, concurrency fixes and regression tests",
      "Enable verified Mac 0.3.0b5 updates and the build 4 delta",
      "Release 0.3.0b5 with Mac MetalFX, pipeline warm-up and character lighting",
      "docs: add standalone IPA troubleshooting to the English iOS guide",
-     "docs: 说明 LiveContainer 下选取 XCI 后无法读取时的安装步骤",
-     "Enable verified 0.3.0b4 Mac update feed",
-     "Release 0.3.0b4 with folder-based XCI and key import"
+     "docs: 说明 LiveContainer 下选取 XCI 后无法读取时的安装步骤"
     ]
    }
   ]
@@ -1964,21 +1964,21 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-19T12:01:12Z",
+  "pushed_at": "2026-12-19T17:01:32Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-19T12:01:11Z",
+    "last_commit": "2026-12-19T17:01:31Z",
     "subjects": [
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
+     "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（225 个项目）",
-     "chore: 自动同步 Star 地图（225 个项目）",
-     "chore: 自动同步 Star 地图（224 个项目）"
+     "chore: 自动同步 Star 地图（225 个项目）"
     ]
    }
   ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-19T05:24:19Z",
+  "pushed_at": "2026-12-19T12:26:12Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-19T05:24:18Z",
+    "last_commit": "2026-12-19T12:26:11Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4196,21 +4196,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-19T06:58:55Z",
+  "pushed_at": "2026-12-19T12:28:36Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T20:32:55Z",
+    "last_commit": "2026-12-19T12:21:21Z",
     "subjects": [
+     "Merge pull request #2594: the Mac Launcher's library scrolls apart from selection, selects on mouse-up and keeps its place after Add this game",
+     "Merge pull request #2569: Fire Emblem's battle menus line up and the dialogue portraits keep their proportions at 16:10",
      "chore: shader lists, rows that came in during the 2026-12-18 evening round (totk +34, fefw +89, botw +4)",
      "docs(launcher): 1.2.9 update notes",
      "chore: shader lists from the players' inbox, 2026-12-18 evening (totk +79 variants / +514 pipelines, botw2 +31 / +298, odyssey +280 pipelines, dkb +221, totk2 +104)",
      "feat(crash): a crash file says which memory pool its addresses lie in, live or finalised, with the fences of the pool's end",
      "fix(odyssey): step 1 says the update is missing, instead of step 2's \"Expected exactly one Odyssey update Program NCA\" (reports 757-765)",
-     "perf(gfx): Tears of the Kingdom NS2 shares one heap among the sizes of a texture at one address (reports 617-623)",
-     "fix(build): three build stops from the website reports say why or go on (#650, #663, #737)",
-     "chore: one more row of Tears of the Kingdom NS2 from the inbox"
+     "perf(gfx): Tears of the Kingdom NS2 shares one heap among the sizes of a texture at one address (reports 617-623)"
     ]
    }
   ]
@@ -10071,21 +10071,21 @@
   ]
  },
  "PowerBeef/d2r-metal": {
-  "pushed_at": "2026-12-19T05:44:13Z",
+  "pushed_at": "2026-12-19T17:24:37Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T01:06:57Z",
+    "last_commit": "2026-12-19T17:22:58Z",
     "subjects": [
-     "Checkpoint Mac development, PC repairs, audio QC and benchmarks",
-     "Migrate development and verification workflows to Codex",
-     "Warm-up: a second recording of every class's skills adds 15 rows",
-     "Seed test: no game files needed for the classes' routes",
-     "Engine changes: the four small GPU-side ideas measured again at Recommended",
-     "Switch table: DM_NVN_FSROLE is documented",
-     "Host at -O2; pass descriptors fetched once; shader roles",
-     "Warm-up: the seven other classes' skills in the seed"
+     "Showcase all five acts on the M6 Mac mini with Recommended ray tracing",
+     "Test MetalFX rebuilds at the recommended M6 scale and credit the PC repair contributors",
+     "Tune MetalFX and ray tracing for display size and add sustained graphics checks for Mac 2.2.0",
+     "Reserve the verified iOS-on-Mac wrapper for the scenario suite",
+     "Isolate signed iOS-on-Mac test launches from stale smoke mounts",
+     "Target game update 1.0.35.0 on the r55 port and require a compatible Mac launcher",
+     "Record successful Mac rollback retries and pause Phase 8",
+     "Harden Mac upgrade and startup checks, manage QA storage and retire Neon delegation"
     ]
    }
   ]
@@ -11352,21 +11352,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-19T08:33:27Z",
+  "pushed_at": "2026-12-19T19:05:15Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-19T08:33:27Z",
+    "last_commit": "2026-12-19T19:05:15Z",
     "subjects": [
-     "Merge pull request #642 from TechnoOerba/pr/coop-test-loopback",
-     "Merge pull request #637 from TechnoOerba/pr/upscaler-rcas",
-     "Merge pull request #638 from TechnoOerba/pr/mod-rules",
-     "Merge pull request #630 from TechnoOerba/pr/mod-events",
-     "Merge pr/mod-events (master with #629) into pr/mod-rules",
-     "Merge master (with #629) into pr/mod-events",
-     "Merge pull request #629 from TechnoOerba/pr/deck-desktop-keys",
-     "Merge pr/mod-events (master merged) into pr/mod-rules"
+     "Merge pull request #643 from m90403/coop/9a-enemies",
+     "Merge pull request #636 from m90403/coop/8c-lifts",
+     "Merge pull request #635 from m90403/coop/8b-travel",
+     "Merge pull request #634 from m90403/coop/8a-world",
+     "Merge pull request #632 from m90403/coop/7b-companions",
+     "Merge pull request #661 from HK47196/pr/high-fps-character-dynamics",
+     "Merge pull request #655 from TechnoOerba/pr/lua-mod-ceiling",
+     "Merge master into pr/lua-mod-ceiling"
     ]
    }
   ]
@@ -12280,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-19T12:19:24Z",
+  "pushed_at": "2026-12-19T18:55:07Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-19T12:10:08Z",
+    "last_commit": "2026-12-19T18:54:26Z",
     "subjects": [
-     "Merge contrib/pr3331 into main（gate2）",
-     "Merge fix/android-vk-direct-surface-detach into main（gate2）",
-     "Merge fix/gpw-land-before-write into main（gate2）",
-     "Merge take/pr3300 into main（gate2）",
-     "Merge take/pr3295 into main（gate2）",
-     "run_wsi_detach.py 接进安卓门禁（Linux 跑、其余登记未测），负对照输出包进标记",
-     "Merge fix/gate-step-par-heavy-cores into main（gate2）",
-     "test(replay): 将顶点属性和页界回归接入原生测试"
+     "Merge fix/android-test-async-waits into main（gate2）",
+     "Merge revert/alias-extra-1219 into main（gate2）",
+     "Merge perf/android-slowframe-delta-plc into main（gate2）",
+     "撤回 NPDM 别名区加长两笔（#3099 根因证伪）：df9e367e8 安卓 / 鸿蒙布局、5bfe35815 运行时",
+     "安卓单测：等后台事件的时限改按截止时刻（buf_pre 单次 10 秒、导入探针外层只防挂死 600 秒）",
+     "Merge fix/android-device-lost-recent-segments into main（gate2）",
+     "Merge fix/android-alias-extra into main（gate2）",
+     "Merge fix/android-device-lost-live-candidates into main（gate2）"
     ]
    }
   ]
@@ -14265,6 +14265,33 @@
      "Update Android setup guide for v0.3.1",
      "Update Android setup guides for 0.3.0",
      "Release Android 0.3.0"
+    ]
+   }
+  ]
+ },
+ "ebokleo/d2r-mobile": {
+  "pushed_at": "2026-10-27T10:14:45Z",
+  "branches": [
+   {
+    "branch": "acnh",
+    "ahead": 4,
+    "behind": 198,
+    "files": 84,
+    "real_files": 83,
+    "dirs": [
+     "ARCHITECTURE.md",
+     "PROGRESS.md",
+     "dm/gfx",
+     "dm/host",
+     "dm/ios",
+     "dm/tools"
+    ],
+    "last_commit": "2026-10-27T09:48:52Z",
+    "subjects": [
+     "ACNH: add game profile and iOS host support",
+     "Fix empty skill slots emptied inside the game not opening binding",
+     "Fix repeated empty-slot skill binding",
+     "Fix touch empty-slot skill binding"
     ]
    }
   ]
