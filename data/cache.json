@@ -1784,21 +1784,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-18T04:56:58Z",
+  "pushed_at": "2026-12-19T04:48:41Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T04:56:57Z",
+    "last_commit": "2026-12-19T04:48:40Z",
     "subjects": [
+     "radar 2026-12-19",
      "radar 2026-12-18",
      "radar 2026-12-17",
      "radar 2026-12-16",
      "radar 2026-12-15",
      "radar 2026-12-14",
      "radar 2026-12-13",
-     "radar 2026-12-12",
-     "radar 2026-12-11"
+     "radar 2026-12-12"
     ]
    }
   ]
@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-18T19:30:13Z",
+  "pushed_at": "2026-12-19T05:16:00Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T19:18:36Z",
+    "last_commit": "2026-12-19T05:10:58Z",
     "subjects": [
-     "host/rewriter: adapt Switch 2 RE Engine VA and GPU pool to alias_room()",
-     "game: add Atelier Lydie & Suelle DX 1.0.3 profile and boot race cut",
-     "gfx/nvn: tag host MSL libraries and keep lookupArchives archives under 4 GiB (#4007)",
-     "packing/shader_split: name the files a dead split worker held",
-     "mac/packer: fix save backups, NVN reuse, mic/HDR prefs, and notes",
-     "gfx/shaders: implement Ampere TTU inline RayQuery",
-     "game: register Tetris Effect: Connected 2.0.2.2 and retire EOS stub",
-     "host/input: fall back to report 0x30 for silent Switch Pro Controllers (#4203)"
+     "nvn/mtl: check sb_checked directly on g_sb_flip refetch",
+     "vulkan/surface: match Switch 2 VI resolution (PR #4226)",
+     "host/hid: add multi-player support to DM_REC and DM_KEYS",
+     "gfx/nvn: rotate archive-backed Metal 4 pipeline caches across two generations",
+     "gui/mac: stop labelling NxNative.app as a game so Game Mode stays off",
+     "nvn/textures: upload IMAGE textures filled by CPU before first use (PR #4221)",
+     "tools/regress: flag unexercised chain runs and map shared IR passes",
+     "gfx/xlate: enforce phi-merge dominance and reachability in guard matching (#4213)"
     ]
    }
   ]
@@ -1964,19 +1964,19 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-18T21:57:33Z",
+  "pushed_at": "2026-12-19T05:08:32Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T21:57:32Z",
+    "last_commit": "2026-12-19T05:08:31Z",
     "subjects": [
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
+     "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（225 个项目）",
      "chore: 自动同步 Star 地图（225 个项目）",
-     "chore: 自动同步 Star 地图（224 个项目）",
      "chore: 自动同步 Star 地图（224 个项目）",
      "chore: 自动同步 Star 地图（224 个项目）"
     ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-18T17:45:29Z",
+  "pushed_at": "2026-12-18T22:08:11Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T17:45:27Z",
+    "last_commit": "2026-12-18T22:08:09Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -10071,7 +10071,7 @@
   ]
  },
  "PowerBeef/d2r-metal": {
-  "pushed_at": "2026-12-18T07:58:03Z",
+  "pushed_at": "2026-12-19T03:48:15Z",
   "branches": [
    {
     "branch": "main",
@@ -10317,21 +10317,21 @@
   "branches": []
  },
  "Xc1Ym/LumaNX": {
-  "pushed_at": "2026-12-18T13:22:17Z",
+  "pushed_at": "2026-12-18T22:58:06Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T13:22:06Z",
+    "last_commit": "2026-12-18T22:58:02Z",
     "subjects": [
+     "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
      "Merge pull request #86 from Xc1Ym/codex/fix-nxnative-fs-sync",
      "fix: decouple nxnative compression patch from file handle initialization",
      "chore: prepare LumaNX 0.5.2 release",
      "Merge pull request #85 from aniceberg/fix/pause-after-launcher-exec",
      "Merge pull request #84 from aniceberg/feat/change-cover",
-     "Report undelivered cancellation and pin refreshed tokens to the original child",
-     "Keep custom covers in the checked library and across re-imports"
+     "Report undelivered cancellation and pin refreshed tokens to the original child"
     ]
    }
   ]
@@ -10599,21 +10599,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-18T16:09:09Z",
+  "pushed_at": "2026-12-18T23:01:35Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T16:09:09Z",
+    "last_commit": "2026-12-18T23:01:35Z",
     "subjects": [
+     "Merge pull request #808 from mamcjr/fix/coop-key-echo",
+     "Co-op: a partner's small key is not sent back while a chest of ours is open",
      "Merge pull request #807 from mamcjr/feat/coop-128",
      "Co-op: a chest locked for a partner this frame is not freed at once (its age wrapped)",
      "Co-op PC mode: Savage Wind Co-op 0.6.9.1 (protocols 127 and 128); a chest's rupees and small keys are shared",
      "Merge pull request #804 from mamcjr/fix/gres-merge",
      "Mali: nearby learned global-memory windows join into one slot, one table entry (#607)",
-     "Merge pull request #803 from mamcjr/fix/cheat-glyphs",
-     "Menus: a cheat file's names in Chinese, Japanese, Korean or Russian show their letters (#791)",
-     "Merge pull request #799 from mamcjr/fix/mali-white-water"
+     "Merge pull request #803 from mamcjr/fix/cheat-glyphs"
     ]
    }
   ]
@@ -11352,21 +11352,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-18T20:17:59Z",
+  "pushed_at": "2026-12-19T03:24:27Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-18T20:17:58Z",
+    "last_commit": "2026-12-19T03:24:27Z",
     "subjects": [
-     "Merge pull request #633 from TechnoOerba/pr/updater",
-     "Merge pull request #648 from HK47196/pr/nvn-program-pin",
-     "Pin programs eagerly in SetShaders and log pin counts on exit",
-     "Merge pull request #649 from HK47196/pr/fsr4-fused-depth-mv",
-     "Merge pull request #626 from TechnoOerba/pr/shake-fps",
-     "Merge master into pr/updater",
-     "Merge pull request #496 from ShannoonRuaaa/codex/menu-de-nl-pt",
-     "Merge master and keep all twelve menu languages and their credits"
+     "Merge pull request #638 from TechnoOerba/pr/mod-rules",
+     "Merge pull request #630 from TechnoOerba/pr/mod-events",
+     "Merge pr/mod-events (master with #629) into pr/mod-rules",
+     "Merge master (with #629) into pr/mod-events",
+     "Merge pull request #629 from TechnoOerba/pr/deck-desktop-keys",
+     "Merge pr/mod-events (master merged) into pr/mod-rules",
+     "Merge master into pr/mod-events",
+     "Merge master into pr/deck-desktop-keys"
     ]
    }
   ]
@@ -11713,21 +11713,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-18T22:05:00Z",
+  "pushed_at": "2026-12-18T23:10:26Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T22:04:59Z",
+    "last_commit": "2026-12-18T23:10:26Z",
     "subjects": [
+     "Merge pull request #418 from AksharDP/fix/romfs-reserve-without-zero-fill",
+     "Reserve the RomFS image's space without a zero fill on Windows.",
+     "Merge pull request #397 from ShannoonRuaaa/codex/xc2-gyro-drift",
      "Merge pull request #414 from ShannoonRuaaa/codex/isolate-shader-stages",
      "Merge pull request #412 from ShannoonRuaaa/codex/skip-clean-texture-regions",
      "Merge pull request #416 from ShannoonRuaaa/codex/full-shot-buffer",
      "Merge pull request #417 from ShannoonRuaaa/codex/shot-clock-step",
-     "Merge pull request #415 from ShannoonRuaaa/codex/count-pending-draws",
-     "Merge pull request #413 from ShannoonRuaaa/codex/replay-split-comparison",
-     "Merge remote-tracking branch 'origin/main' into pr-413",
-     "Merge pull request #411 from ShannoonRuaaa/codex/radeon-igpu-profile"
+     "Merge pull request #415 from ShannoonRuaaa/codex/count-pending-draws"
     ]
    }
   ]
@@ -12280,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-18T22:05:51Z",
+  "pushed_at": "2026-12-19T05:20:51Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T22:00:00Z",
+    "last_commit": "2026-12-19T05:19:33Z",
     "subjects": [
-     "Merge fix/rwc-tmp into main（gate2）",
-     "改写器语料执行器的临时目录随进程走：正常结束、异常、SIGTERM、SIGINT 后都删",
-     "Merge fix/memsplit-own-storage into main（gate2）",
-     "fix(nvn/mtl): 显存拆账与按行驻留账只记自己有存储的字节（D-MN9Q）",
-     "Merge fix/img-fit-buffer-tex into main（gate2）",
-     "fix(nvn/mtl): 挂缓冲的贴图换格式读写时在同一缓冲上另建一张，不再等「格式视图」升级（D-HG3B）",
-     "Merge fix/pool-obj-key2 into main（gate2）",
-     "回放池查找：删掉全局单格无锁快路，只留线程内备忘 + 锁内二分"
+     "Merge fix/pack-stages-cache-isolate into main（gate2）",
+     "pack_stages 单测：不继承本机导出的解包缓存，夹具不写进全机真缓存",
+     "Merge fix/csrc-wired into main（gate2）",
+     "单测接线扫描：tests 目录下的 C / ObjC 单测源也要有门禁走得到的构建编它；首扫出的 20 支没人编的全部处理完",
+     "Merge fix/aoc-test-fixture into main（gate2）",
+     "服务层单测 DLC 登记夹具跟上「原件里没有数据的不列」：仅授权那份改 files = -2，另加一份 -1 验不列",
+     "Merge fix/session-stamp into main（gate2）",
+     "启动器每局日志首行写开始时刻、版本、程序号（诊断分诊按它判旧局）"
     ]
    }
   ]
