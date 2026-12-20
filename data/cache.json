@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-20T05:11:37Z",
+  "pushed_at": "2026-12-20T11:57:39Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-20T05:08:40Z",
+    "last_commit": "2026-12-20T11:41:48Z",
     "subjects": [
+     "games/04005550254B8000,gfx/nvn: port FATAL FRAME II: Crimson Butterfly REMAKE and add NVN2 DLSS builder getters",
+     "games/0100C4C00E73E000: port Moving Out 1.0.6 at 60 fps",
+     "gfx/nvn,tools/fps: radix gmem_map, structural Anvil 60 fps, and submission-scoped pool floor",
+     "games/01001C700873E000: port GOD EATER 3 2.5.1 at 60 fps",
      "chain/xlate: size NVN2 CS and TS/MS local memory from ctl/SPH (PR #4255)",
      "packing/nsp: preserve colon-containing profile paths in DM_GAMES_DIR",
      "game: Life is Strange Remastered 1.0.1 profile at 60 fps",
-     "packing/shader_split: read NVN stages with their lengths before the code",
-     "packing/shader_split: name an Unreal pak whose footer is not read (PR #4253)",
-     "nvn/pools: keep BIG_MIN pools chunked on DrawElementsIndirect (#4250)",
-     "gfx/nvn: resolve indirect index buffers across sparse spans and big pools in pv_mesh",
-     "games: add THE LAST REMNANT Remastered 1.0.1 profile"
+     "packing/shader_split: read NVN stages with their lengths before the code"
     ]
    }
   ]
@@ -1964,12 +1964,12 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-20T04:57:04Z",
+  "pushed_at": "2026-12-20T12:11:53Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-20T04:57:03Z",
+    "last_commit": "2026-12-20T12:11:52Z",
     "subjects": [
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-19T23:55:31Z",
+  "pushed_at": "2026-12-20T05:14:03Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-19T23:55:30Z",
+    "last_commit": "2026-12-20T05:14:02Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -9552,21 +9552,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-16T21:33:53Z",
+  "pushed_at": "2026-12-20T11:48:20Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T21:33:45Z",
+    "last_commit": "2026-12-20T11:03:16Z",
     "subjects": [
+     "docs: update v1.5.5 release notes and changelogs for rc6 (#1968)",
+     "fix(launcher): prefer RomFS.defaults.img when packing and cleaning shared-app archives (#1967)",
+     "fix(mac): avoid unnecessary shader cache scans when opening the Manage menu (#1935)",
+     "Handle fragment-first GameMaker shader tables on Windows (#1951)",
+     "fix(ios): opt into MTL_HUD_ENABLED in shared shell only when Performance HUD is enabled (#1965)",
      "docs(release): update v1.5.5 release notes and changelogs for rc5 (#1956)",
      "fix(ios): unblock GL shell teardown deadlock and preserve active player across launches (#1955)",
-     "fix(ios): use single-icon native toolbar button for landscape view toggle (#1954)",
-     "fix(qt): make top-bar LauncherSegmented switch on press with hover and expanded hit area (#1953)",
-     "Merge pull request #1952 from LNPANDY/fix/qt-build-cheats-amiibo",
-     "fix(qt): fix build-page Cheats/Amiibo buttons, Amiibo folder reveal, and zh Mac wording",
-     "chore(l10n,docs): clean up iOS wording and update v1.5.5 release notes (#1949)",
-     "fix(desktop): resolve v1.5.5 Mac and Qt P0/P1 build, queue and l10n issues (#1947)"
+     "fix(ios): use single-icon native toolbar button for landscape view toggle (#1954)"
     ]
    }
   ]
@@ -10815,7 +10815,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-19T10:01:08Z",
+  "pushed_at": "2026-12-20T08:34:29Z",
   "branches": [
    {
     "branch": "main",
@@ -12280,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-20T04:55:57Z",
+  "pushed_at": "2026-12-20T12:00:56Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-20T04:50:19Z",
+    "last_commit": "2026-12-20T11:26:03Z",
     "subjects": [
-     "Merge fix/ns2-folder-title into main（gate2）",
-     "Merge fix/split-at-positions into main（gate2）",
-     "fix(pack): 导出没带控制分区时，标题与显示版本从目录名的标签里取",
-     "Merge contrib/pr3336-take into main（gate2）",
-     "Merge fix/replay-sync-progress into main（gate2）",
-     "Merge fix/test-bufpre-env into main（gate2）",
-     "Merge fix/colima-up-detach into main（gate2）",
-     "tools/onepass.py 注释去掉游戏名（公开仓不写游戏名）"
+     "Merge take/pr3329 into main（gate2）",
+     "Merge take/pr3337 into main（gate2）",
+     "Merge perf/csproj-manual-shared-artifacts into main（gate2）",
+     "perf(android): 按访问阶段收窄 Vulkan 屏障并在串行段间交接依赖（含 #3337）",
+     "fix(android/vk): 支持宿主存储尺寸 host_w/h，解锁内部分辨率换存储；深度缩放拷贝支持只有深度的 D32F / D16（含 #3329）",
+     "Merge fix/test-pre-fence-ns into main（gate2）",
+     "csproj_manual_build_test：18 个手动工程共用一个产物目录（门禁长步提速）",
+     "Merge fix/rw-stale-fault-gen into main（gate2）"
     ]
    }
   ]
@@ -13780,21 +13780,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-12-19T09:41:09Z",
+  "pushed_at": "2026-12-20T09:49:32Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-19T09:41:08Z",
+    "last_commit": "2026-12-20T09:49:31Z",
     "subjects": [
+     "chore: daily refresh 2026-12-20",
      "chore: daily refresh 2026-12-19",
      "chore: daily refresh 2026-12-18",
      "chore: daily refresh 2026-12-17",
      "chore: daily refresh 2026-12-16",
      "chore: daily refresh 2026-12-15",
      "chore: daily refresh 2026-12-14",
-     "chore: daily refresh 2026-12-13",
-     "chore: daily refresh 2026-12-12"
+     "chore: daily refresh 2026-12-13"
     ]
    }
   ]
