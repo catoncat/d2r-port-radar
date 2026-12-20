@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-20T11:57:39Z",
+  "pushed_at": "2026-12-20T18:21:29Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-20T11:41:48Z",
+    "last_commit": "2026-12-20T17:57:31Z",
     "subjects": [
-     "games/04005550254B8000,gfx/nvn: port FATAL FRAME II: Crimson Butterfly REMAKE and add NVN2 DLSS builder getters",
-     "games/0100C4C00E73E000: port Moving Out 1.0.6 at 60 fps",
-     "gfx/nvn,tools/fps: radix gmem_map, structural Anvil 60 fps, and submission-scoped pool floor",
-     "games/01001C700873E000: port GOD EATER 3 2.5.1 at 60 fps",
-     "chain/xlate: size NVN2 CS and TS/MS local memory from ctl/SPH (PR #4255)",
-     "packing/nsp: preserve colon-containing profile paths in DM_GAMES_DIR",
-     "game: Life is Strange Remastered 1.0.1 profile at 60 fps",
-     "packing/shader_split: read NVN stages with their lengths before the code"
+     "game: port Tomb Raider IV-VI Remastered 1.0.4",
+     "game: Richman 4 Fun profile, Unity 2021.3 v2 Shader layout, and Mac verification",
+     "game: register Boomerang Fu 1.4.0 and depth_mode zero",
+     "gfx/tests: update t_lazy_clear_order for deferred ORDER_PRIMITIVES and legacy mode",
+     "host/tests: wait for asynchronous OutputStream release notifications",
+     "gfx/nvn: skip single-tenant alias flushes, fold bindless clears, defer gmem_map, and extend dm_sb_fits",
+     "docs/rendering: note unmirrored built-in M5 fullscreen flicker (#4262)",
+     "nvn/alias: copy into 2D array and tail levels of compressed aliases"
     ]
    }
   ]
@@ -1964,12 +1964,12 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-20T12:11:53Z",
+  "pushed_at": "2026-12-20T17:19:23Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-20T12:11:52Z",
+    "last_commit": "2026-12-20T17:19:22Z",
     "subjects": [
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-20T05:14:03Z",
+  "pushed_at": "2026-12-20T12:32:23Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-20T05:14:02Z",
+    "last_commit": "2026-12-20T12:32:22Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4196,21 +4196,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-19T12:28:36Z",
+  "pushed_at": "2026-12-20T15:46:45Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-19T12:21:21Z",
+    "last_commit": "2026-12-19T23:33:23Z",
     "subjects": [
+     "fix: Splatoon Raiders after PR #2598: our rebuild of its translator, no keys file name in its README",
+     "Merge pull request #2598: Splatoon Raiders (GAME_SPLR on the shared Switch 2 runtime)",
+     "docs: no keys file name and no way of getting keys in any document, with a test",
+     "feat: port Splatoon Raiders 1.1.0 to Apple silicon",
      "Merge pull request #2594: the Mac Launcher's library scrolls apart from selection, selects on mouse-up and keeps its place after Add this game",
      "Merge pull request #2569: Fire Emblem's battle menus line up and the dialogue portraits keep their proportions at 16:10",
      "chore: shader lists, rows that came in during the 2026-12-18 evening round (totk +34, fefw +89, botw +4)",
-     "docs(launcher): 1.2.9 update notes",
-     "chore: shader lists from the players' inbox, 2026-12-18 evening (totk +79 variants / +514 pipelines, botw2 +31 / +298, odyssey +280 pipelines, dkb +221, totk2 +104)",
-     "feat(crash): a crash file says which memory pool its addresses lie in, live or finalised, with the fences of the pool's end",
-     "fix(odyssey): step 1 says the update is missing, instead of step 2's \"Expected exactly one Odyssey update Program NCA\" (reports 757-765)",
-     "perf(gfx): Tears of the Kingdom NS2 shares one heap among the sizes of a texture at one address (reports 617-623)"
+     "docs(launcher): 1.2.9 update notes"
     ]
    }
   ]
@@ -10508,21 +10508,21 @@
   "branches": []
  },
  "Carter54git/Greates-Games-Decompilations-List": {
-  "pushed_at": "2026-12-19T11:09:32Z",
+  "pushed_at": "2026-12-20T16:34:00Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-19T11:09:30Z",
+    "last_commit": "2026-12-20T16:33:51Z",
     "subjects": [
+     "Update game catalogs for December 20",
      "Update game catalogs for December 19",
      "Add PS2 racing recompilations and verified game ports",
      "Update game catalogs for December 18",
      "Expand catalogs with verified web ports and recompilations",
      "Update game catalogs for December 16",
      "Update game catalogs for December 15",
-     "Add newly verified recompilations and web ports",
-     "Update game catalogs for December 14"
+     "Add newly verified recompilations and web ports"
     ]
    }
   ]
@@ -10815,7 +10815,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-20T08:34:29Z",
+  "pushed_at": "2026-12-20T17:52:42Z",
   "branches": [
    {
     "branch": "main",
@@ -11352,21 +11352,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-20T04:19:39Z",
+  "pushed_at": "2026-12-20T17:16:40Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-20T04:19:39Z",
+    "last_commit": "2026-12-20T17:16:39Z",
     "subjects": [
-     "Merge pull request #674 from TechnoOerba/pr/command-warning",
-     "Merge pull request #673 from TechnoOerba/pr/hide-malware-comments",
-     "Merge pull request #643 from m90403/coop/9a-enemies",
-     "Merge pull request #636 from m90403/coop/8c-lifts",
-     "Merge pull request #635 from m90403/coop/8b-travel",
-     "Merge pull request #634 from m90403/coop/8a-world",
-     "Merge pull request #632 from m90403/coop/7b-companions",
-     "Merge pull request #661 from HK47196/pr/high-fps-character-dynamics"
+     "Merge pull request #677 from m90403/coop/addon-count",
+     "Merge pull request #675 from TechnoOerba/pr/fake-pad-unfocused",
+     "Merge pull request #662 from ShannoonRuaaa/codex/recorder-store-order",
+     "Merge pull request #652 from ShannoonRuaaa/codex/linux-isolation",
+     "Merge pull request #599 from HK47196/pr/stale-texture-slot-hijack",
+     "Merge pull request #664 from m90403/coop/fix-658",
+     "Merge pull request #669 from TechnoOerba/pr/save-page-thumb",
+     "Merge pull request #674 from TechnoOerba/pr/command-warning"
     ]
    }
   ]
@@ -11881,7 +11881,7 @@
   ]
  },
  "simipoB/Galar-Native-Android": {
-  "pushed_at": "2026-12-20T04:00:05Z",
+  "pushed_at": "2026-12-20T18:33:56Z",
   "branches": [
    {
     "branch": "main",
@@ -12280,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-20T12:00:56Z",
+  "pushed_at": "2026-12-20T18:58:22Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-20T11:26:03Z",
+    "last_commit": "2026-12-20T18:42:38Z",
     "subjects": [
-     "Merge take/pr3329 into main（gate2）",
-     "Merge take/pr3337 into main（gate2）",
-     "Merge perf/csproj-manual-shared-artifacts into main（gate2）",
-     "perf(android): 按访问阶段收窄 Vulkan 屏障并在串行段间交接依赖（含 #3337）",
-     "fix(android/vk): 支持宿主存储尺寸 host_w/h，解锁内部分辨率换存储；深度缩放拷贝支持只有深度的 D32F / D16（含 #3329）",
-     "Merge fix/test-pre-fence-ns into main（gate2）",
-     "csproj_manual_build_test：18 个手动工程共用一个产物目录（门禁长步提速）",
-     "Merge fix/rw-stale-fault-gen into main（gate2）"
+     "Merge take/pr3358 into main（gate2）",
+     "Merge take/pr3362 into main（gate2）",
+     "Merge fix/android-npdm-32bit-stop into main（gate2）",
+     "Merge take/pr3360 into main（gate2）",
+     "Merge perf/gate-wait-oversub into main（gate2）",
+     "Merge fix/pack-refuse-32bit into main（gate2）",
+     "fix(android): 游戏库标题按界面语言从 control.nacp 各语言槽选择（#2834）（含 #3362）",
+     "runtime 门禁：等待型组不占核位"
     ]
    }
   ]
@@ -12703,7 +12703,7 @@
   ]
  },
  "simipoB/Arceus-Native-Android": {
-  "pushed_at": "2026-12-20T04:00:02Z",
+  "pushed_at": "2026-12-20T18:33:54Z",
   "branches": [
    {
     "branch": "main",
@@ -14139,21 +14139,21 @@
   "branches": []
  },
  "thunderfireCN/livecontainer-sources": {
-  "pushed_at": "2026-12-18T18:55:55Z",
+  "pushed_at": "2026-12-20T18:56:00Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T18:55:54Z",
+    "last_commit": "2026-12-20T18:55:59Z",
     "subjects": [
+     "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "fix: odd-day 03:00 cadence, single failure must not block rest",
      "fix: transient upstream error must not fail whole run",
-     "chore: update sources from upstream releases",
-     "Pass GITHUB_TOKEN to update script to avoid unauthenticated API rate limits"
+     "chore: update sources from upstream releases"
     ]
    }
   ]
