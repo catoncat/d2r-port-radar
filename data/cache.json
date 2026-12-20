@@ -1784,21 +1784,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-19T04:48:41Z",
+  "pushed_at": "2026-12-20T04:38:43Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-19T04:48:40Z",
+    "last_commit": "2026-12-20T04:38:42Z",
     "subjects": [
+     "radar 2026-12-20",
      "radar 2026-12-19",
      "radar 2026-12-18",
      "radar 2026-12-17",
      "radar 2026-12-16",
      "radar 2026-12-15",
      "radar 2026-12-14",
-     "radar 2026-12-13",
-     "radar 2026-12-12"
+     "radar 2026-12-13"
     ]
    }
   ]
@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-19T18:22:23Z",
+  "pushed_at": "2026-12-20T05:11:37Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-19T18:12:25Z",
+    "last_commit": "2026-12-20T05:08:40Z",
     "subjects": [
-     "gfx/shaders: defer post-discard output writes to one end-of-main0 discard",
-     "gfx/nvn: keep draw-pass barrier state across clear-only passes",
-     "gfx/nvn: deduplicate gml_take hazards/arming and reclaim idle sparse shadow snapshots",
-     "gfx/mesh: compose passthrough geometry kernels reading clip z",
-     "games/totk: hold model finalization 2 frames for screen picker",
-     "games: enable 60 fps display pacing for Cricket 24",
-     "host/input: read Sony's DualShock 3 (054c:0268) over USB on the Mac (PR #4233)",
-     "host/hid: always write Joy-Con icon colours, reading a Joy-Con 2's own"
+     "chain/xlate: size NVN2 CS and TS/MS local memory from ctl/SPH (PR #4255)",
+     "packing/nsp: preserve colon-containing profile paths in DM_GAMES_DIR",
+     "game: Life is Strange Remastered 1.0.1 profile at 60 fps",
+     "packing/shader_split: read NVN stages with their lengths before the code",
+     "packing/shader_split: name an Unreal pak whose footer is not read (PR #4253)",
+     "nvn/pools: keep BIG_MIN pools chunked on DrawElementsIndirect (#4250)",
+     "gfx/nvn: resolve indirect index buffers across sparse spans and big pools in pv_mesh",
+     "games: add THE LAST REMNANT Remastered 1.0.1 profile"
     ]
    }
   ]
@@ -1964,12 +1964,12 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-19T21:15:35Z",
+  "pushed_at": "2026-12-20T04:57:04Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-19T21:15:34Z",
+    "last_commit": "2026-12-20T04:57:03Z",
     "subjects": [
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
@@ -1978,7 +1978,7 @@
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
-     "chore: 自动同步 Star 地图（225 个项目）"
+     "chore: 自动同步 Star 地图（227 个项目）"
     ]
    }
   ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-19T19:09:15Z",
+  "pushed_at": "2026-12-19T23:55:31Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-19T19:09:14Z",
+    "last_commit": "2026-12-19T23:55:30Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -11352,21 +11352,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-19T19:05:15Z",
+  "pushed_at": "2026-12-20T04:19:39Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-19T19:05:15Z",
+    "last_commit": "2026-12-20T04:19:39Z",
     "subjects": [
+     "Merge pull request #674 from TechnoOerba/pr/command-warning",
+     "Merge pull request #673 from TechnoOerba/pr/hide-malware-comments",
      "Merge pull request #643 from m90403/coop/9a-enemies",
      "Merge pull request #636 from m90403/coop/8c-lifts",
      "Merge pull request #635 from m90403/coop/8b-travel",
      "Merge pull request #634 from m90403/coop/8a-world",
      "Merge pull request #632 from m90403/coop/7b-companions",
-     "Merge pull request #661 from HK47196/pr/high-fps-character-dynamics",
-     "Merge pull request #655 from TechnoOerba/pr/lua-mod-ceiling",
-     "Merge master into pr/lua-mod-ceiling"
+     "Merge pull request #661 from HK47196/pr/high-fps-character-dynamics"
     ]
    }
   ]
@@ -11713,21 +11713,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-19T20:22:12Z",
+  "pushed_at": "2026-12-20T01:42:11Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-19T20:22:12Z",
+    "last_commit": "2026-12-20T01:42:11Z",
     "subjects": [
+     "Merge pull request #426 from ShannoonRuaaa/codex/weighted-summary",
+     "Merge pull request #421 from ShannoonRuaaa/codex/exefs-patch-ownership",
+     "Merge pull request #420 from ShannoonRuaaa/codex/native-linux-runner",
+     "Merge pull request #419 from ShannoonRuaaa/codex/resume-verified-install",
+     "Weight performance summaries by frame count and pair peak VRAM with its budget",
      "Merge pull request #423 from AksharDP/t3/battle-effects-slow-motion",
      "Pace battle effects at the console's speed above 30 fps.",
-     "Merge pull request #418 from AksharDP/fix/romfs-reserve-without-zero-fill",
-     "Reserve the RomFS image's space without a zero fill on Windows.",
-     "Merge pull request #397 from ShannoonRuaaa/codex/xc2-gyro-drift",
-     "Merge pull request #414 from ShannoonRuaaa/codex/isolate-shader-stages",
-     "Merge pull request #412 from ShannoonRuaaa/codex/skip-clean-texture-regions",
-     "Merge pull request #416 from ShannoonRuaaa/codex/full-shot-buffer"
+     "Keep runs isolated through interruption and recover abandoned Linux profiles"
     ]
    }
   ]
@@ -11881,7 +11881,7 @@
   ]
  },
  "simipoB/Galar-Native-Android": {
-  "pushed_at": "2026-12-18T08:59:00Z",
+  "pushed_at": "2026-12-20T04:00:05Z",
   "branches": [
    {
     "branch": "main",
@@ -12280,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-19T22:41:42Z",
+  "pushed_at": "2026-12-20T04:55:57Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-19T22:32:52Z",
+    "last_commit": "2026-12-20T04:50:19Z",
     "subjects": [
-     "Merge fix/camera-noalloc into main（gate2）",
-     "Merge fix/nup-reuse-repoint into main（gate2）",
-     "NUP 展开复用时把镜像清单指回这次的容器，不留旧单的绝对路径",
-     "Merge fix/stex-keep-on46 into main（gate2）",
-     "Merge apl/wg-auto into main（gate2）",
-     "帧间隔工作组：energy 单测补 s2a_wg_window 空桩，隔离单测链接通过",
-     "根修：摄像头会话改走复用请求 / 应答的零分配路径（命令 29 每次 784 B → 0）",
-     "Merge fix/negctl-code-only into main（gate2）"
+     "Merge fix/ns2-folder-title into main（gate2）",
+     "Merge fix/split-at-positions into main（gate2）",
+     "fix(pack): 导出没带控制分区时，标题与显示版本从目录名的标签里取",
+     "Merge contrib/pr3336-take into main（gate2）",
+     "Merge fix/replay-sync-progress into main（gate2）",
+     "Merge fix/test-bufpre-env into main（gate2）",
+     "Merge fix/colima-up-detach into main（gate2）",
+     "tools/onepass.py 注释去掉游戏名（公开仓不写游戏名）"
     ]
    }
   ]
@@ -12703,7 +12703,7 @@
   ]
  },
  "simipoB/Arceus-Native-Android": {
-  "pushed_at": "2026-12-18T08:59:02Z",
+  "pushed_at": "2026-12-20T04:00:02Z",
   "branches": [
    {
     "branch": "main",
