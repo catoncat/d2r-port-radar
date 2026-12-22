@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-21T16:44:24Z",
+  "pushed_at": "2026-12-22T02:40:18Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-21T16:25:13Z",
+    "last_commit": "2026-12-22T02:39:58Z",
     "subjects": [
-     "gfx/gl: retain texture, sampler, and renderbuffer objects per context binding",
-     "tools/prewarm: import inbox seed lists",
-     "tools/bench: isolate host-owned save, temp, and PSO state under run/state",
-     "tools/rewriter: add Snowdrop luminance histogram clear barrier",
-     "tools/pack: track C++, SPIRV-Cross, and header bytes in Mac host cache",
-     "host/fpslock: add structural CryEngine 60 fps support for Kingdom Come: Deliverance",
-     "tools/usage: fix profile glob, scoped fallback suppression, and unmapped status",
-     "front/user-select: read nicknames as UTF-8 in the user picker"
+     "gfx/nvn: keep owner-held retired views out of bindless pool trans lists",
+     "ci/tools: cover gfx .inc files in lint-c and dm/mac + C++ in host scans",
+     "docs/settings: note separate users for LAN play",
+     "ci/docs: align GUI scope in CONTRIBUTING and run GUI tests on PRs",
+     "gfx/nvn: fix mdx pass splits, ghost-evict resurrection, and edge-page reuploads",
+     "tools/tree-tar: lock across pack_quiet checks and prevent archive clobbering",
+     "gui/queue: enforce running-app guard uniformly for builder and rebuild jobs",
+     "packing/progress: report render and compute pipeline batches separately (#4237)"
     ]
    }
   ]
@@ -1964,15 +1964,15 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-21T15:14:15Z",
+  "pushed_at": "2026-12-22T00:32:42Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-21T15:14:13Z",
+    "last_commit": "2026-12-22T00:32:41Z",
     "subjects": [
      "chore: 自动同步 Star 地图（228 个项目）",
-     "chore: 自动同步 Star 地图（227 个项目）",
+     "chore: 自动同步 Star 地图（228 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-21T10:48:06Z",
+  "pushed_at": "2026-12-21T21:09:23Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-21T10:48:05Z",
+    "last_commit": "2026-12-21T21:09:22Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4196,21 +4196,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-21T13:17:06Z",
+  "pushed_at": "2026-12-21T22:12:42Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-21T13:08:24Z",
+    "last_commit": "2026-12-21T22:01:44Z",
     "subjects": [
+     "feat: the phone controller is on the settings panel's Input page (after PR #2612)",
+     "test: the phone server's tests keep their own clock (after PR #2612)",
+     "fix: Mario Party Jamboree, ARK and Cyberpunk 2077 have the phone controller too (after PR #2612)",
+     "Merge #2612: a phone as the controller, by QR code",
      "test: the DualSense Bluetooth probe holds on a Mac that keeps stalling (after PR #2610)",
      "docs: 1.3.0's notes name the DualSense rumble and the display fix",
      "fix: the display link follows the window's display in Fire Emblem, ARK and Cyberpunk 2077 too (after PR #2607)",
-     "test: the DualSense Bluetooth probe counts by the clock (after PR #2610)",
-     "Merge #2610: the DualSense's HD rumble over Bluetooth",
-     "Merge #2611: Tears of the Kingdom's fighting rumble",
-     "Merge #2609: no bow-string resistance on R2 in the title menu",
-     "Merge #2607: the display link follows the window's display"
+     "test: the DualSense Bluetooth probe counts by the clock (after PR #2610)"
     ]
    }
   ]
@@ -10317,21 +10317,21 @@
   "branches": []
  },
  "Xc1Ym/LumaNX": {
-  "pushed_at": "2026-12-20T22:26:48Z",
+  "pushed_at": "2026-12-22T01:35:30Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-20T22:26:40Z",
+    "last_commit": "2026-12-22T01:35:21Z",
     "subjects": [
+     "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
      "Merge pull request #86 from Xc1Ym/codex/fix-nxnative-fs-sync",
      "fix: decouple nxnative compression patch from file handle initialization",
-     "chore: prepare LumaNX 0.5.2 release",
-     "Merge pull request #85 from aniceberg/fix/pause-after-launcher-exec"
+     "chore: prepare LumaNX 0.5.2 release"
     ]
    }
   ]
@@ -10599,21 +10599,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-18T23:01:35Z",
+  "pushed_at": "2026-12-22T02:34:28Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T23:01:35Z",
+    "last_commit": "2026-12-22T02:34:27Z",
     "subjects": [
-     "Merge pull request #808 from mamcjr/fix/coop-key-echo",
-     "Co-op: a partner's small key is not sent back while a chest of ours is open",
-     "Merge pull request #807 from mamcjr/feat/coop-128",
-     "Co-op: a chest locked for a partner this frame is not freed at once (its age wrapped)",
-     "Co-op PC mode: Savage Wind Co-op 0.6.9.1 (protocols 127 and 128); a chest's rupees and small keys are shared",
-     "Merge pull request #804 from mamcjr/fix/gres-merge",
-     "Mali: nearby learned global-memory windows join into one slot, one table entry (#607)",
-     "Merge pull request #803 from mamcjr/fix/cheat-glyphs"
+     "Merge pull request #740 from Propinbo/fix/adreno-multiwindow-gheap-272",
+     "Merge pull request #816 from mamcjr/feat/discord-requests",
+     "Merge pull request #819 from mamcjr/fix/build-wait-ceiling",
+     "Merge main into fix/build-wait-ceiling",
+     "Merge pull request #818 from mamcjr/fix/global-memory-races",
+     "Merge pull request #817 from mamcjr/fix/issues-1221",
+     "The build helper a draw waits for runs on the fast cores",
+     "Global memory arena: the write-backs no longer race the game's writes, and a full arena no longer hands out a slot twice (#731)"
     ]
    }
   ]
@@ -11352,21 +11352,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-21T20:21:25Z",
+  "pushed_at": "2026-12-22T00:57:55Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-21T20:21:25Z",
+    "last_commit": "2026-12-22T00:57:54Z",
     "subjects": [
-     "Merge pull request #703 from TechnoOerba/pr/sim-mode-cond",
-     "Merge master into pr/sim-mode-cond",
-     "Merge pull request #659 from TechnoOerba/pr/updater-whatsnew",
-     "Merge master (with Lua mod author mode) into pr/updater-whatsnew",
-     "Merge pull request #660 from ShannoonRuaaa/codex/mirror-first-write",
-     "Merge pull request #653 from ShannoonRuaaa/codex/linux-shortcuts",
-     "Merge pull request #500 from WarpedEdge/pr/hair-field-other-gender",
-     "Merge pull request #695 from JulienLEUILLIER/animated-model-motion"
+     "Merge pull request #720 from HK47196/pr/rt-pool-sizing",
+     "Merge pull request #445 from Xarishark/recomplauncher-nup",
+     "Keep requested interface fit on fallback and polish PR 720 review nits",
+     "Close the log when the setup ends before its first step",
+     "Merge master into recomplauncher-nup",
+     "Go on without the log when a full disk takes no more of it",
+     "End the setup with its events when the disk fails before the first step",
+     "Drop the .nup build ID check from recomplauncher.json, which refused .nsz and .xcz files"
     ]
    }
   ]
@@ -11713,21 +11713,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-21T17:53:20Z",
+  "pushed_at": "2026-12-22T01:30:18Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-21T16:13:41Z",
+    "last_commit": "2026-12-22T01:22:10Z",
     "subjects": [
-     "Merge pull request #442 from AksharDP/t3/investigate-fix-issue-441",
-     "Key the resolve cache on the chunk that filled each slot.",
-     "Merge pull request #435 from AksharDP/t3/bump-version-0.1.17",
-     "Version 0.1.17.",
-     "Merge pull request #434 from AksharDP/t3/fix-xc2-issue-433",
-     "Keep the extraction when an update brings a new expected file.",
-     "Merge pull request #432 from AksharDP/t3/bump-version-and-release",
-     "Version 0.1.16."
+     "Merge pull request #445 from AksharDP/t3/fix-issue-444",
+     "Merge remote-tracking branch 'origin/main' into t3/fix-issue-444",
+     "Turn the vkBasalt layer off on Linux without looking at ENABLE_VKBASALT.",
+     "Merge pull request #443 from AksharDP/t3/fix-issue-436",
+     "Turn FSR off for the run when its input images cannot be created.",
+     "Merge pull request #447 from AksharDP/t3/analyze-frame-time-bottlenecks",
+     "Run the game's batch queue on the host.",
+     "Let the sampling profiler pick the present and worker threads."
     ]
    }
   ]
@@ -12280,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-21T21:02:11Z",
+  "pushed_at": "2026-12-22T02:38:52Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-21T20:57:35Z",
+    "last_commit": "2026-12-22T02:33:34Z",
     "subjects": [
-     "Merge graphics/gles-entry into main（gate2）",
-     "Merge fix/libpack-miss-tally into main（gate2）",
-     "B′ 第 1 块：GLES 直通层装载入口 + GL 名字规则与空实现收成共用 gl_names.c",
-     "Merge fix/input-test-wait-cap into main（gate2）",
-     "Merge graphics/gl-egl-api-log into main（gate2）",
-     "test(input): 等待按条件判，不按墙钟到点判",
-     "安卓着色器：出包预编库没取到的程序逐键记全，进分时窗口汇总",
-     "Merge fix/tensor-peek-skip into main（gate2合组）"
+     "Merge fix/easu-select-ext-native into main（gate2）",
+     "Merge graphics/gl-direct-admit into main（gate2）",
+     "easu 选择测试替身补 ext_native / ni_release：模块 2 在 wsi_compose 段尾加了外部图交还，替身没跟上（shader-misc 编不过）",
+     "B′ 第 3 块：GL 款直连准入——EGL 层链着就定直连的 GL 一种，准备不成报红停、不退通用",
+     "Merge tools/verdict-nvdec-missing into main（gate2）",
+     "Merge graphics/present-ext-image into main（gate2）",
+     "快测 / 普查判定：视频解码器没登记判失败",
+     "Merge fix/cancel-unverified-no-signal into main（gate2）"
     ]
    }
   ]
@@ -14096,21 +14096,21 @@
   ]
  },
  "diablo2org/D2-MCP": {
-  "pushed_at": "2026-12-17T10:36:45Z",
+  "pushed_at": "2026-12-21T21:59:02Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-17T10:36:43Z",
+    "last_commit": "2026-12-21T21:59:00Z",
     "subjects": [
+     "Startup fetches version branches the clone doesn't have yet, so a newly added one (1.08) works straight after a deploy instead of waiting for the daily refresh (asked by Meanski)",
+     "d2hausos: add seperaGG's new v1.08 branch, the first Lord of Destruction patch, to search_code, read_code and compare_versions; d2history now has notes for 1.08 too (asked by Meanski)",
      "d2history: seperaGG's unofficial patch notes for 1.01 to 1.07 as a code source, pointed to from search_code and compare_versions (asked by Kieran in the Phrozen Keep)",
      "d2hausos: index its new branches v1.04b to v1.07; search_code and read_code take a version to read one, and compare_versions diffs them (asked by Mir Drualga, approved by Meanski in SlashDiablo)",
      "HTTP mode: the first health check starts the background loading, so the first user after a restart isn't told a source isn't loaded",
      "Fly: suspend when idle again; the always-on workaround isn't needed now the sources load once",
      "Code sources: a clone cut off before its checkout (only .git) is cloned again at startup, instead of loading 0 files until the next daily refresh",
-     "HTTP mode: start the background jobs once. Stateless HTTP enters the server lifespan for every request, so every request reloaded all code sources and cancelled their first downloads when it ended; the hosted server never finished starting",
-     "Fly: always on (one machine, no suspend). Suspending froze the first clones and loads part-way, so the server never finished starting; always on costs the same ceiling",
-     "Fly: back to 1 GB; with every code source loaded the server holds about 470 MB plus the new sources, which 512 MB couldn't fit"
+     "HTTP mode: start the background jobs once. Stateless HTTP enters the server lifespan for every request, so every request reloaded all code sources and cancelled their first downloads when it ended; the hosted server never finished starting"
     ]
    }
   ]
