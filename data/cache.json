@@ -1784,21 +1784,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-21T05:04:36Z",
+  "pushed_at": "2026-12-22T06:22:58Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-21T05:04:35Z",
+    "last_commit": "2026-12-22T06:22:57Z",
     "subjects": [
+     "radar 2026-12-22",
      "radar 2026-12-21",
      "radar 2026-12-20",
      "radar 2026-12-19",
      "radar 2026-12-18",
      "radar 2026-12-17",
      "radar 2026-12-16",
-     "radar 2026-12-15",
-     "radar 2026-12-14"
+     "radar 2026-12-15"
     ]
    }
   ]
@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-22T02:40:18Z",
+  "pushed_at": "2026-12-22T10:22:01Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T02:39:58Z",
+    "last_commit": "2026-12-22T09:59:19Z",
     "subjects": [
-     "gfx/nvn: keep owner-held retired views out of bindless pool trans lists",
-     "ci/tools: cover gfx .inc files in lint-c and dm/mac + C++ in host scans",
-     "docs/settings: note separate users for LAN play",
-     "ci/docs: align GUI scope in CONTRIBUTING and run GUI tests on PRs",
-     "gfx/nvn: fix mdx pass splits, ghost-evict resurrection, and edge-page reuploads",
-     "tools/tree-tar: lock across pack_quiet checks and prevent archive clobbering",
-     "gui/queue: enforce running-app guard uniformly for builder and rebuild jobs",
-     "packing/progress: report render and compute pipeline batches separately (#4237)"
+     "nvn/pass: narrow bindless-buffer splits in draw_samples_rt (PR #4318)",
+     "gl/games: port Space Marshals 2 (0100BDA014578000)",
+     "gfx/tests: clear has_layout on unwritten COMPRESSIBLE target in t_pool_chunks",
+     "gfx/nvn: eagerly upload mapped single-level sparse bindless textures",
+     "nvn/pass: hoist compute across shader-cache barriers (PR #4311)",
+     "nvn/args: patch bindless-UBO shaders and cache ubo_read bases (PR #4297)",
+     "games/0100E1400BA96000: port Darksiders Warmastered Edition",
+     "vk/games: port Space Marshals 3 (0100FC10159EC000)"
     ]
    }
   ]
@@ -1964,17 +1964,17 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-22T00:32:42Z",
+  "pushed_at": "2026-12-22T05:44:54Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T00:32:41Z",
+    "last_commit": "2026-12-22T05:44:50Z",
     "subjects": [
+     "docs: README 标题下增加在线浏览入口（GitHub Pages 可视化页面）",
+     "feat: 新增 docs 展示页，通过 GitHub Pages 公开发布星标项目可视化页面",
      "chore: 自动同步 Star 地图（228 个项目）",
      "chore: 自动同步 Star 地图（228 个项目）",
-     "chore: 自动同步 Star 地图（227 个项目）",
-     "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-21T21:09:23Z",
+  "pushed_at": "2026-12-22T02:43:32Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-21T21:09:22Z",
+    "last_commit": "2026-12-22T02:43:31Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -9552,7 +9552,7 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-21T08:41:01Z",
+  "pushed_at": "2026-12-22T02:54:42Z",
   "branches": [
    {
     "branch": "main",
@@ -10599,21 +10599,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-22T02:34:28Z",
+  "pushed_at": "2026-12-22T10:23:00Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T02:34:27Z",
+    "last_commit": "2026-12-22T10:23:00Z",
     "subjects": [
+     "Merge pull request #821 from mamcjr/rel/0.9.0",
+     "The NPU runs at nom by default, not burst",
+     "0.9.0-beta: S2NSR (NPU upscaler) and S2NFG (frame generation), the version and the READMEs",
      "Merge pull request #740 from Propinbo/fix/adreno-multiwindow-gheap-272",
      "Merge pull request #816 from mamcjr/feat/discord-requests",
      "Merge pull request #819 from mamcjr/fix/build-wait-ceiling",
      "Merge main into fix/build-wait-ceiling",
-     "Merge pull request #818 from mamcjr/fix/global-memory-races",
-     "Merge pull request #817 from mamcjr/fix/issues-1221",
-     "The build helper a draw waits for runs on the fast cores",
-     "Global memory arena: the write-backs no longer race the game's writes, and a full arena no longer hands out a slot twice (#731)"
+     "Merge pull request #818 from mamcjr/fix/global-memory-races"
     ]
    }
   ]
@@ -11352,7 +11352,7 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-22T00:57:55Z",
+  "pushed_at": "2026-12-22T05:13:53Z",
   "branches": [
    {
     "branch": "master",
@@ -11713,7 +11713,7 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-22T01:30:18Z",
+  "pushed_at": "2026-12-22T02:58:20Z",
   "branches": [
    {
     "branch": "main",
@@ -12247,21 +12247,21 @@
   ]
  },
  "Poshandka/AnimalDuo": {
-  "pushed_at": "2026-12-21T07:36:07Z",
+  "pushed_at": "2026-12-22T03:11:59Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-21T07:19:46Z",
+    "last_commit": "2026-12-22T03:03:07Z",
     "subjects": [
+     "Release AnimalDuo 1.4.1 with native Mac app output",
      "Document remote companion host switches and the legacy test fixture",
      "Wait for the current companion page and completed sort before stale inventory checks",
      "Unify AnimalDuo and both desktop builders in release 1.4",
      "Publish AnimalDuo Builder 1.2.1 for Windows x64 and Apple Silicon",
      "Merge pull request #3 from lucaszhongsj/fix/phone-shoulder-layout",
      "fix(ios): mirror the left shoulders on regular phones",
-     "release: publish AnimalDuo 1.3 source (build 3.0.76)",
-     "release: publish AnimalDuo 1.2 source (build 3.0.68)"
+     "release: publish AnimalDuo 1.3 source (build 3.0.76)"
     ]
    }
   ]
@@ -12280,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-22T02:38:52Z",
+  "pushed_at": "2026-12-22T07:36:01Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T02:33:34Z",
+    "last_commit": "2026-12-22T07:09:56Z",
     "subjects": [
-     "Merge fix/easu-select-ext-native into main（gate2）",
-     "Merge graphics/gl-direct-admit into main（gate2）",
-     "easu 选择测试替身补 ext_native / ni_release：模块 2 在 wsi_compose 段尾加了外部图交还，替身没跟上（shader-misc 编不过）",
-     "B′ 第 3 块：GL 款直连准入——EGL 层链着就定直连的 GL 一种，准备不成报红停、不退通用",
-     "Merge tools/verdict-nvdec-missing into main（gate2）",
-     "Merge graphics/present-ext-image into main（gate2）",
-     "快测 / 普查判定：视频解码器没登记判失败",
-     "Merge fix/cancel-unverified-no-signal into main（gate2）"
+     "Merge fix/win-unbounded-heap into main（gate2）",
+     "Merge fix/init-order-3410 into main（gate2）",
+     "安卓 / 鸿蒙：地址窗口 72 → 75 GiB，别名区上限不定的 Switch 2 款放得下完整普通堆（起局不再报布局失败）",
+     "Merge fix/gle-pool-uaf into main（gate2）",
+     "诊断：drop_pool 屏障走到计数 + gpu_land_eager 因池已 drop 跳过计数（DM_NVN_LAND_BARRIER_STATS 开关打印）",
+     "#3410 修补表：单测接外壳（取 C 改写器），NOTICE 补 nxnative 出处",
+     "fix(rewriter): 0100A8E016236000 初始化顺序修补（BaseSystem 入队后 ExecuteAndWait，#3410）",
+     "Merge feat/frostbite-cas into main（gate2）"
     ]
    }
   ]
@@ -13446,21 +13446,21 @@
   ]
  },
  "CyriacFR/Kalamar": {
-  "pushed_at": "2026-12-01T14:20:20Z",
+  "pushed_at": "2026-12-22T09:26:37Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-29T22:04:03Z",
+    "last_commit": "2026-12-22T09:22:18Z",
     "subjects": [
-     "Move to Splatoon 3 12.0.1 and set version 0.4.0",
-     "Merge pull request #31: Enable address-binding debug messages after device creation",
-     "Merge pull request #30: Use the system archiver when Linux lacks an LLVM alias",
-     "Enable address-binding debug messages after device creation",
-     "Fall back to the system archiver for Linux runtime builds (#8)",
-     "Set version 0.3.11",
-     "Offer Chinese and Korean without the console's fonts, correct the Linux guide and bundle the engine (#21)",
-     "Merge pull request #28: document manual Linux builds and current support limits"
+     "Read the gamepad on a thread of its own",
+     "Run the tests of the merged pull requests in CI",
+     "Merge pull request #47: Offer an experimental Vulkan 1.2 extension path for Linux builds",
+     "Merge pull request #60: Signal the Vulkan timeline with eligible present blits",
+     "Merge pull request #59: Count only presents toward the asynchronous replay frame bound",
+     "Merge pull request #58: Release the virtual core during late-input sleeps",
+     "Merge pull request #54: Check launcher language choices against the guest language code",
+     "Merge pull request #52: Keep fresh scripted gyro motion through idle sensor polls"
     ]
    }
   ]
@@ -14096,21 +14096,21 @@
   ]
  },
  "diablo2org/D2-MCP": {
-  "pushed_at": "2026-12-21T21:59:02Z",
+  "pushed_at": "2026-12-22T07:17:01Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-21T21:59:00Z",
+    "last_commit": "2026-12-22T07:17:00Z",
     "subjects": [
+     "d2hausos: add seperaGG's new v1.09, v1.09b and v1.09d branches to search_code, read_code and compare_versions; d2history now has notes for them too (asked by Mir Drualga, approved by Kieran in the Phrozen Keep)",
      "Startup fetches version branches the clone doesn't have yet, so a newly added one (1.08) works straight after a deploy instead of waiting for the daily refresh (asked by Meanski)",
      "d2hausos: add seperaGG's new v1.08 branch, the first Lord of Destruction patch, to search_code, read_code and compare_versions; d2history now has notes for 1.08 too (asked by Meanski)",
      "d2history: seperaGG's unofficial patch notes for 1.01 to 1.07 as a code source, pointed to from search_code and compare_versions (asked by Kieran in the Phrozen Keep)",
      "d2hausos: index its new branches v1.04b to v1.07; search_code and read_code take a version to read one, and compare_versions diffs them (asked by Mir Drualga, approved by Meanski in SlashDiablo)",
      "HTTP mode: the first health check starts the background loading, so the first user after a restart isn't told a source isn't loaded",
      "Fly: suspend when idle again; the always-on workaround isn't needed now the sources load once",
-     "Code sources: a clone cut off before its checkout (only .git) is cloned again at startup, instead of loading 0 files until the next daily refresh",
-     "HTTP mode: start the background jobs once. Stateless HTTP enters the server lifespan for every request, so every request reloaded all code sources and cancelled their first downloads when it ended; the hosted server never finished starting"
+     "Code sources: a clone cut off before its checkout (only .git) is cloned again at startup, instead of loading 0 files until the next daily refresh"
     ]
    }
   ]
