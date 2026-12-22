@@ -1451,7 +1451,7 @@
   "branches": []
  },
  "zjwww/d2r-mobile": {
-  "pushed_at": "2026-11-29T15:14:19Z",
+  "pushed_at": "2026-12-22T15:15:23Z",
   "branches": []
  },
  "zzren2020/d2r-mobile": {
@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-22T10:22:01Z",
+  "pushed_at": "2026-12-22T16:54:33Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T09:59:19Z",
+    "last_commit": "2026-12-22T16:43:04Z",
     "subjects": [
-     "nvn/pass: narrow bindless-buffer splits in draw_samples_rt (PR #4318)",
-     "gl/games: port Space Marshals 2 (0100BDA014578000)",
-     "gfx/tests: clear has_layout on unwritten COMPRESSIBLE target in t_pool_chunks",
-     "gfx/nvn: eagerly upload mapped single-level sparse bindless textures",
-     "nvn/pass: hoist compute across shader-cache barriers (PR #4311)",
-     "nvn/args: patch bindless-UBO shaders and cache ubo_read bases (PR #4297)",
-     "games/0100E1400BA96000: port Darksiders Warmastered Edition",
-     "vk/games: port Space Marshals 3 (0100FC10159EC000)"
+     "game: add The Binding of Isaac: Afterbirth+ (010021C000B6A000) 1.7.17 profile",
+     "tools/prewarm: import inbox seed lists",
+     "tools/prewarm: delta-compress multi-manifest pushes",
+     "tools/prewarm: import inbox seed lists",
+     "docs/frame-rate: note Utility QoS clamp in background Mac runs (#3351)",
+     "game: Inscryption (010027F017B12000) 1.34.0 profile at 60 fps",
+     "game: add Kentucky Route Zero: TV Edition profile",
+     "packing/shader_split: scan large files in one chunked pass via mmap"
     ]
    }
   ]
@@ -1924,21 +1924,21 @@
   ]
  },
  "HachiMiku39/pjdv_mega39s_ios": {
-  "pushed_at": "2026-12-19T15:37:42Z",
+  "pushed_at": "2026-12-22T12:11:16Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-19T15:37:30Z",
+    "last_commit": "2026-12-22T12:11:14Z",
     "subjects": [
+     "Enable verified Mac 0.3.0b8 updates and the build 7 delta",
+     "Release 0.3.0b8 with direct GameBanana mod listing for iOS and Mac",
      "Enable verified Mac 0.3.0b7 updates and the build 6 delta",
      "Release 0.3.0b7 with Mac 4K output, adaptive note timing and renderer regression tests",
      "Enable verified Mac 0.3.0b6 updates and the build 5 delta",
      "Release 0.3.0b6 with iOS rendering optimizations, concurrency fixes and regression tests",
      "Enable verified Mac 0.3.0b5 updates and the build 4 delta",
-     "Release 0.3.0b5 with Mac MetalFX, pipeline warm-up and character lighting",
-     "docs: add standalone IPA troubleshooting to the English iOS guide",
-     "docs: 说明 LiveContainer 下选取 XCI 后无法读取时的安装步骤"
+     "Release 0.3.0b5 with Mac MetalFX, pipeline warm-up and character lighting"
     ]
    }
   ]
@@ -1964,18 +1964,18 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-22T05:44:54Z",
+  "pushed_at": "2026-12-22T13:57:52Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T05:44:50Z",
+    "last_commit": "2026-12-22T13:57:50Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（231 个项目）",
      "docs: README 标题下增加在线浏览入口（GitHub Pages 可视化页面）",
      "feat: 新增 docs 展示页，通过 GitHub Pages 公开发布星标项目可视化页面",
      "chore: 自动同步 Star 地图（228 个项目）",
      "chore: 自动同步 Star 地图（228 个项目）",
-     "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）"
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-22T02:43:32Z",
+  "pushed_at": "2026-12-22T10:25:23Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T02:43:31Z",
+    "last_commit": "2026-12-22T10:25:22Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4196,21 +4196,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-21T22:12:42Z",
+  "pushed_at": "2026-12-22T19:24:53Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-21T22:01:44Z",
+    "last_commit": "2026-12-22T19:11:30Z",
     "subjects": [
-     "feat: the phone controller is on the settings panel's Input page (after PR #2612)",
-     "test: the phone server's tests keep their own clock (after PR #2612)",
-     "fix: Mario Party Jamboree, ARK and Cyberpunk 2077 have the phone controller too (after PR #2612)",
-     "Merge #2612: a phone as the controller, by QR code",
-     "test: the DualSense Bluetooth probe holds on a Mac that keeps stalling (after PR #2610)",
-     "docs: 1.3.0's notes name the DualSense rumble and the display fix",
-     "fix: the display link follows the window's display in Fire Emblem, ARK and Cyberpunk 2077 too (after PR #2607)",
-     "test: the DualSense Bluetooth probe counts by the clock (after PR #2610)"
+     "fix: the Launcher's Python never writes into the signed app, however it is started",
+     "fix: a build or update typed by hand no longer breaks the installed Launcher's signature",
+     "test: Odyssey's preemption test runs the scheduler the game runs on",
+     "fix: a write to a memory pool that another thread has just ended no longer ends the game",
+     "fix: Tears of the Kingdom opens with a texture pack and mods together, which ended it after six seconds",
+     "fix: fourteen ports follow the Switch's kernel in three things Tears of the Kingdom had right since October",
+     "fix: the ports no longer stop themselves over a memory limit of their own, and end like Zelda when the GPU gives up",
+     "test: a busy Mac no longer fails the test of a window closed by nobody"
     ]
    }
   ]
@@ -10599,7 +10599,7 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-22T10:23:00Z",
+  "pushed_at": "2026-12-22T12:18:34Z",
   "branches": [
    {
     "branch": "main",
@@ -10815,7 +10815,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-21T18:02:56Z",
+  "pushed_at": "2026-12-22T18:55:55Z",
   "branches": [
    {
     "branch": "main",
@@ -11352,21 +11352,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-22T05:13:53Z",
+  "pushed_at": "2026-12-22T18:32:38Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-22T00:57:54Z",
+    "last_commit": "2026-12-22T18:32:38Z",
     "subjects": [
-     "Merge pull request #720 from HK47196/pr/rt-pool-sizing",
-     "Merge pull request #445 from Xarishark/recomplauncher-nup",
-     "Keep requested interface fit on fallback and polish PR 720 review nits",
-     "Close the log when the setup ends before its first step",
-     "Merge master into recomplauncher-nup",
-     "Go on without the log when a full disk takes no more of it",
-     "End the setup with its events when the disk fails before the first step",
-     "Drop the .nup build ID check from recomplauncher.json, which refused .nsz and .xcz files"
+     "Merge pull request #705 from m90403/coop/10b-followers",
+     "Merge pull request #714 from m90403/coop/10d-quests",
+     "Merge pull request #713 from m90403/coop/10c-engagement",
+     "Merge pull request #712 from HK47196/pr/ini-metadata-ui",
+     "Merge pull request #711 from HK47196/pr/fps-unlock",
+     "Merge pull request #710 from HK47196/pr/xcx-ini-cleanup",
+     "Merge pull request #719 from ShannoonRuaaa/codex/windows-paired-shader-reads",
+     "Merge pull request #718 from ShannoonRuaaa/codex/melville-upload-staging"
     ]
    }
   ]
@@ -11713,21 +11713,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-22T02:58:20Z",
+  "pushed_at": "2026-12-22T17:33:47Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T01:22:10Z",
+    "last_commit": "2026-12-22T17:33:47Z",
     "subjects": [
+     "Merge pull request #451 from AksharDP/t3/torigoth-stalls",
+     "Skip scenery whose shaders are not ready instead of stopping the picture in new areas.",
+     "Merge pull request #449 from AksharDP/t3/sparse-mirrors",
+     "Merge pull request #448 from AksharDP/t3/fix-issue-431",
+     "Give VRAM mirrors memory only where the GPU reads them, and use smaller memory blocks on integrated GPUs.",
+     "Import game memory on AMD integrated GPUs that leave less than about 14 GB of system memory.",
      "Merge pull request #445 from AksharDP/t3/fix-issue-444",
-     "Merge remote-tracking branch 'origin/main' into t3/fix-issue-444",
-     "Turn the vkBasalt layer off on Linux without looking at ENABLE_VKBASALT.",
-     "Merge pull request #443 from AksharDP/t3/fix-issue-436",
-     "Turn FSR off for the run when its input images cannot be created.",
-     "Merge pull request #447 from AksharDP/t3/analyze-frame-time-bottlenecks",
-     "Run the game's batch queue on the host.",
-     "Let the sampling profiler pick the present and worker threads."
+     "Merge remote-tracking branch 'origin/main' into t3/fix-issue-444"
     ]
    }
   ]
@@ -12247,21 +12247,21 @@
   ]
  },
  "Poshandka/AnimalDuo": {
-  "pushed_at": "2026-12-22T03:11:59Z",
+  "pushed_at": "2026-12-22T14:38:12Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T03:03:07Z",
+    "last_commit": "2026-12-22T13:30:31Z",
     "subjects": [
+     "Read Windows smoke test expectations from the release version",
+     "Release AnimalDuo 1.4.2 with room loading and memory fixes",
      "Release AnimalDuo 1.4.1 with native Mac app output",
      "Document remote companion host switches and the legacy test fixture",
      "Wait for the current companion page and completed sort before stale inventory checks",
      "Unify AnimalDuo and both desktop builders in release 1.4",
      "Publish AnimalDuo Builder 1.2.1 for Windows x64 and Apple Silicon",
-     "Merge pull request #3 from lucaszhongsj/fix/phone-shoulder-layout",
-     "fix(ios): mirror the left shoulders on regular phones",
-     "release: publish AnimalDuo 1.3 source (build 3.0.76)"
+     "Merge pull request #3 from lucaszhongsj/fix/phone-shoulder-layout"
     ]
    }
   ]
@@ -12280,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-22T07:36:01Z",
+  "pushed_at": "2026-12-22T18:56:00Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T07:09:56Z",
+    "last_commit": "2026-12-22T18:39:31Z",
     "subjects": [
-     "Merge fix/win-unbounded-heap into main（gate2）",
-     "Merge fix/init-order-3410 into main（gate2）",
-     "安卓 / 鸿蒙：地址窗口 72 → 75 GiB，别名区上限不定的 Switch 2 款放得下完整普通堆（起局不再报布局失败）",
-     "Merge fix/gle-pool-uaf into main（gate2）",
-     "诊断：drop_pool 屏障走到计数 + gpu_land_eager 因池已 drop 跳过计数（DM_NVN_LAND_BARRIER_STATS 开关打印）",
-     "#3410 修补表：单测接外壳（取 C 改写器），NOTICE 补 nxnative 出处",
-     "fix(rewriter): 0100A8E016236000 初始化顺序修补（BaseSystem 入队后 ExecuteAndWait，#3410）",
-     "Merge feat/frostbite-cas into main（gate2）"
+     "Merge fix/pad-applet-wait-3180 into main（gate2）",
+     "#3180 多人局断开一只手柄：手柄设置小程序照真机等接回，玩家可点「取消」退回上一步",
+     "Merge fix/cloud-seed-retry-hold into main（gate2）",
+     "云端管线种子单测⑫时红时绿：用扣住重试钉住「首次失败后、重试前」",
+     "Merge diag/cs-source-reject-8msp into main（gate2）",
+     "Merge fix/replay-lfs-gate-tex-heap into main（gate2）",
+     "Merge fix/easu-select-negctl-marks into main（gate2）",
+     "Merge fix/gva-gap-by-pool into main（gate2）"
     ]
    }
   ]
@@ -12355,21 +12355,21 @@
   ]
  },
  "jmars125/xc3-recomp": {
-  "pushed_at": "2026-12-01T14:35:54Z",
+  "pushed_at": "2026-12-22T18:45:35Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-01T14:35:53Z",
+    "last_commit": "2026-12-22T18:35:39Z",
     "subjects": [
+     "Merge pull request #159 from jmars125/task/tcl-pin",
+     "Update the pinned checksum of the Tcl 9.0.4 source archive, which GitHub now serves with different bytes.",
+     "Merge pull request #139 from jmars125/task/uw-colony",
+     "Merge pull request #138 from jmars125/task/pipe-save",
+     "Merge pull request #118 from jmars125/task/title-uw",
      "Merge pull request #141 from jmars125/task/run-game-deadline",
      "Merge pull request #131 from oakosb/fix/async-fence-and-usnap",
-     "Merge pull request #128 from oakosb/fix/gs-pipeline-cache",
-     "Merge pull request #125 from oakosb/fix/xlate-no-propagate-mutable-loads",
-     "Merge pull request #122 from oakosb/fix/tup-prep-motion-sign-alpha",
-     "Merge pull request #121 from oakosb/fix/render-scale-align-4",
-     "Merge pull request #120 from oakosb/fix/tup-fixup-resolve-rt",
-     "run_game.py kills the game after a wall-clock deadline and runs one game at a time by default."
+     "Merge pull request #128 from oakosb/fix/gs-pipeline-cache"
     ]
    }
   ]
@@ -13446,21 +13446,21 @@
   ]
  },
  "CyriacFR/Kalamar": {
-  "pushed_at": "2026-12-22T09:26:37Z",
+  "pushed_at": "2026-12-22T14:59:19Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T09:22:18Z",
+    "last_commit": "2026-12-22T14:23:21Z",
     "subjects": [
-     "Read the gamepad on a thread of its own",
-     "Run the tests of the merged pull requests in CI",
-     "Merge pull request #47: Offer an experimental Vulkan 1.2 extension path for Linux builds",
-     "Merge pull request #60: Signal the Vulkan timeline with eligible present blits",
-     "Merge pull request #59: Count only presents toward the asynchronous replay frame bound",
-     "Merge pull request #58: Release the virtual core during late-input sleeps",
-     "Merge pull request #54: Check launcher language choices against the guest language code",
-     "Merge pull request #52: Keep fresh scripted gyro motion through idle sensor polls"
+     "Bundle the engine with the Linux heap fix",
+     "Set a replaced save aside, and end a preparation with its process group on Linux",
+     "Merge pull request #66",
+     "Merge pull request #64",
+     "Merge pull request #63: Integrate the system toolchain and game process controls",
+     "Merge pull request #62",
+     "Prepare the game's shaders before the first match, and set version 0.6.0",
+     "Handle first reads of lazy guest heap pages on Linux"
     ]
    }
   ]
@@ -13781,21 +13781,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-12-21T11:02:44Z",
+  "pushed_at": "2026-12-22T10:47:45Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-21T11:02:43Z",
+    "last_commit": "2026-12-22T10:47:43Z",
     "subjects": [
+     "chore: daily refresh 2026-12-22",
      "chore: daily refresh 2026-12-21",
      "chore: daily refresh 2026-12-20",
      "chore: daily refresh 2026-12-19",
      "chore: daily refresh 2026-12-18",
      "chore: daily refresh 2026-12-17",
      "chore: daily refresh 2026-12-16",
-     "chore: daily refresh 2026-12-15",
-     "chore: daily refresh 2026-12-14"
+     "chore: daily refresh 2026-12-15"
     ]
    }
   ]
@@ -14140,21 +14140,21 @@
   "branches": []
  },
  "thunderfireCN/livecontainer-sources": {
-  "pushed_at": "2026-12-20T18:56:00Z",
+  "pushed_at": "2026-12-22T18:56:01Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-20T18:55:59Z",
+    "last_commit": "2026-12-22T18:56:00Z",
     "subjects": [
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
+     "chore: update sources from upstream releases",
      "fix: odd-day 03:00 cadence, single failure must not block rest",
-     "fix: transient upstream error must not fail whole run",
-     "chore: update sources from upstream releases"
+     "fix: transient upstream error must not fail whole run"
     ]
    }
   ]
@@ -14211,21 +14211,21 @@
   "branches": []
  },
  "Link-248/asterwake": {
-  "pushed_at": "2026-12-16T21:01:59Z",
+  "pushed_at": "2026-12-22T14:58:37Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-16T21:01:58Z",
+    "last_commit": "2026-12-22T14:58:37Z",
     "subjects": [
+     "Merge pull request #76 from ranger-blue/pocket-ds-lower-screen",
+     "Add Ayaneo Pocket DS lower-screen support",
      "docs: update Android download links for 1.3.4",
      "fix: keep shader layer cleanup off the UI thread during game launch",
      "Merge pull request #56 from Link-248/fix/ram-saver-transitions",
      "test: reconcile texture replay and buffer tests with main",
      "Merge pull request #53 from Link-248/bugfix/shaders-v133",
-     "test: cover opt-in GPU diagnostics and document how to share logs",
-     "feat: add optional per-game GPU diagnostics for hangs and visual glitches",
-     "fix: preserve painted mip chains across older readers and CPU reuse"
+     "test: cover opt-in GPU diagnostics and document how to share logs"
     ]
    }
   ]
