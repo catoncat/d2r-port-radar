@@ -1784,21 +1784,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-22T06:22:58Z",
+  "pushed_at": "2026-12-23T05:42:48Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T06:22:57Z",
+    "last_commit": "2026-12-23T05:42:47Z",
     "subjects": [
+     "radar 2026-12-23",
      "radar 2026-12-22",
      "radar 2026-12-21",
      "radar 2026-12-20",
      "radar 2026-12-19",
      "radar 2026-12-18",
      "radar 2026-12-17",
-     "radar 2026-12-16",
-     "radar 2026-12-15"
+     "radar 2026-12-16"
     ]
    }
   ]
@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-23T01:17:43Z",
+  "pushed_at": "2026-12-23T10:16:42Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-23T01:11:57Z",
+    "last_commit": "2026-12-23T09:59:56Z",
     "subjects": [
-     "games/zenonia-1: add profile for 01006BE029808000 (1.1.1, 60 fps)",
-     "games/cities-skylines: add profile for 0100D8800B87C000 (1.0.3.37670, 60 fps)",
-     "tools/prewarm: import inbox seed lists",
-     "gfx/nvn: per-texture ReadTexels write fences and tessellation run hoisting",
-     "games/katamari-damacy-reroll: add profile for 0100D7000C2C6000 (1.2, 60 fps)",
-     "game: add The Binding of Isaac: Afterbirth+ (010021C000B6A000) 1.7.17 profile",
-     "tools/prewarm: import inbox seed lists",
-     "tools/prewarm: delta-compress multi-manifest pushes"
+     "games/tinykin: add profile for 0100A73016576000 (1.1.1, 60 fps)",
+     "game: There Is No Game: Wrong Dimension 1.0.4",
+     "games/010013401ABDC000: register The Cosmic Wheel Sisterhood 1.1.1",
+     "games/0100BC2004FF4000: register Owlboy 1.0.5 and read XNZ effects",
+     "game: Enter the Gungeon 2.1.92 for Switch",
+     "game: Exit the Gungeon 2.1.3",
+     "games/0100DC300AC78000: register The Messenger 2.0.3",
+     "nvn/tests: bind depth targets in feedback tests (PR #4344)"
     ]
    }
   ]
@@ -1964,20 +1964,20 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-22T23:04:16Z",
+  "pushed_at": "2026-12-23T05:58:19Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T23:04:15Z",
+    "last_commit": "2026-12-23T05:58:18Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
      "docs: README 标题下增加在线浏览入口（GitHub Pages 可视化页面）",
      "feat: 新增 docs 展示页，通过 GitHub Pages 公开发布星标项目可视化页面",
      "chore: 自动同步 Star 地图（228 个项目）",
      "chore: 自动同步 Star 地图（228 个项目）",
-     "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）"
     ]
    }
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-22T19:27:15Z",
+  "pushed_at": "2026-12-23T01:28:11Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T19:27:14Z",
+    "last_commit": "2026-12-23T01:28:10Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4196,21 +4196,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-22T19:24:53Z",
+  "pushed_at": "2026-12-23T03:46:29Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T19:11:30Z",
+    "last_commit": "2026-12-23T03:46:15Z",
     "subjects": [
-     "fix: the Launcher's Python never writes into the signed app, however it is started",
-     "fix: a build or update typed by hand no longer breaks the installed Launcher's signature",
-     "test: Odyssey's preemption test runs the scheduler the game runs on",
-     "fix: a write to a memory pool that another thread has just ended no longer ends the game",
-     "fix: Tears of the Kingdom opens with a texture pack and mods together, which ended it after six seconds",
-     "fix: fourteen ports follow the Switch's kernel in three things Tears of the Kingdom had right since October",
-     "fix: the ports no longer stop themselves over a memory limit of their own, and end like Zelda when the GPU gives up",
-     "test: a busy Mac no longer fails the test of a window closed by nobody"
+     "fix: an update compiles a port's whole program from the new code",
+     "fix: a clone without the whole history gives its code no number",
+     "fix: before the first code update is out nothing says that one failed",
+     "chore: Launcher 1.3.1 release notes (for the user to approve)",
+     "fix: a code update whose download fails at GitHub goes on at the website",
+     "fix: a server that sends all of a file gives a code update too",
+     "docs: how new code reaches a player without a new Launcher",
+     "fix: why the newest code could not be fetched names curl's number once"
     ]
    }
   ]
@@ -10709,11 +10709,11 @@
   ]
  },
  "tib-kpl/d2r-mobile": {
-  "pushed_at": "2026-12-09T08:38:16Z",
+  "pushed_at": "2026-12-23T09:08:57Z",
   "branches": [
    {
     "branch": "main",
-    "ahead": 35,
+    "ahead": 36,
     "behind": 0,
     "files": 69,
     "real_files": 62,
@@ -10728,16 +10728,16 @@
      "dm/ios",
      "dm/tools"
     ],
-    "last_commit": "2026-12-09T08:32:44Z",
+    "last_commit": "2026-12-23T09:02:21Z",
     "subjects": [
+     "android: add an app-folder choice (internal storage or SD card) beside the folder picker",
      "Merge branch 'jhaizhou-ops:main' into main",
      "Merge remote-tracking branch 'origin/main'",
      "Merge remote-tracking branch 'upstream/main'",
      "Merge branch 'jhaizhou-ops:main' into main",
      "CI: link dm_port.c into the i18n test",
      "CI: link dm_port.c into the no-xattr test (dm_ga after merge)",
-     "Merge upstream/main (keep 1.0.33 profile alongside 1.0.34/1.0.35)",
-     "Merge remote-tracking branch 'upstream/main'"
+     "Merge upstream/main (keep 1.0.33 profile alongside 1.0.34/1.0.35)"
     ]
    }
   ]
@@ -11352,21 +11352,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-22T23:54:35Z",
+  "pushed_at": "2026-12-23T07:40:53Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-22T22:03:54Z",
+    "last_commit": "2026-12-23T07:40:53Z",
     "subjects": [
-     "Merge pull request #740 from TechnoOerba/pr/discord-feed",
-     "Changelog entry for the Discord posts",
-     "Merge pull request #663 from HK47196/pr/high-fps-rendering-lod-lighting",
-     "Post new issues, releases and a daily list of merges to Discord",
-     "Include PR number in changelog/663.md",
-     "Merge pull request #721 from HK47196/pr/tex-pool-bounds",
-     "Merge master (#685, #709) and migrate #663 timers to host 30 Hz clocks",
-     "Merge pull request #705 from m90403/coop/10b-followers"
+     "Merge pull request #752 from TechnoOerba/pr/credit-hk47196",
+     "Merge pull request #751 from TechnoOerba/pr/merge-back-0.2.1",
+     "Add the changelog entry for #752",
+     "Add the changelog entry for #751",
+     "Name HK47196's render target and squad room work on the Credits tab",
+     "Merge release-0.2 (v0.2.1) into master",
+     "Merge pull request #730 from TechnoOerba/pr/spoils-held-count",
+     "Merge pull request #728 from TechnoOerba/pr/setup-dlc-aside"
     ]
    }
   ]
@@ -12280,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-23T01:23:39Z",
+  "pushed_at": "2026-12-23T10:04:14Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-23T01:23:29Z",
+    "last_commit": "2026-12-23T09:58:33Z",
     "subjects": [
-     "Merge fix/red-excerpt-check-line into main（gate2）",
-     "runtime/gate.sh 红组摘录：CHECK 宏失败行与 make Error 行算判据行、排最前",
-     "Merge fix/nvn-tm-linux into main（gate2）",
-     "原生层 nvn_tm 组挪到 Linux 段：假时钟判据只在 Linux 生效",
-     "Merge fix/weak-from-source into main（gate2）",
-     "弱引用放行集改由源码弱声明推出：安卓 / 回放场合删登记，test_audit 期望集不再手抄",
-     "Merge fix/ssbo-window-neg-parallel into main（gate2）",
-     "android-vk libpack-ssbo-window：16 个负对照按本步核数同时跑"
+     "Merge fix/narrow-warp-ampere into main（gate2）",
+     "Merge perf/dispatch-gmem-read-range into main（gate2）",
+     "安卓 Mali：Switch 2 张量指令在 16 道显卡上按 32 道模拟，不再整层拒译（#2918）",
+     "计算派发：只读的原始内存池表按读全部内存记，派发之间不再每次整条屏障",
+     "Merge fix/dirty-grid-valve into main（gate2）",
+     "Merge fix/android-stall-test-install-limit into main（gate2）",
+     "安卓装机卡住单测：install 时限只在测 install 卡住时收紧，其余用例放宽到 30 秒",
+     "Merge fix/nvn-async-replay into main（gate2）"
     ]
    }
   ]
