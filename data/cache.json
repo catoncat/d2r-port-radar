@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-22T16:54:33Z",
+  "pushed_at": "2026-12-23T01:17:43Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T16:43:04Z",
+    "last_commit": "2026-12-23T01:11:57Z",
     "subjects": [
+     "games/zenonia-1: add profile for 01006BE029808000 (1.1.1, 60 fps)",
+     "games/cities-skylines: add profile for 0100D8800B87C000 (1.0.3.37670, 60 fps)",
+     "tools/prewarm: import inbox seed lists",
+     "gfx/nvn: per-texture ReadTexels write fences and tessellation run hoisting",
+     "games/katamari-damacy-reroll: add profile for 0100D7000C2C6000 (1.2, 60 fps)",
      "game: add The Binding of Isaac: Afterbirth+ (010021C000B6A000) 1.7.17 profile",
      "tools/prewarm: import inbox seed lists",
-     "tools/prewarm: delta-compress multi-manifest pushes",
-     "tools/prewarm: import inbox seed lists",
-     "docs/frame-rate: note Utility QoS clamp in background Mac runs (#3351)",
-     "game: Inscryption (010027F017B12000) 1.34.0 profile at 60 fps",
-     "game: add Kentucky Route Zero: TV Edition profile",
-     "packing/shader_split: scan large files in one chunked pass via mmap"
+     "tools/prewarm: delta-compress multi-manifest pushes"
     ]
    }
   ]
@@ -1964,19 +1964,19 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-22T13:57:52Z",
+  "pushed_at": "2026-12-22T23:04:16Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T13:57:50Z",
+    "last_commit": "2026-12-22T23:04:15Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
      "docs: README 标题下增加在线浏览入口（GitHub Pages 可视化页面）",
      "feat: 新增 docs 展示页，通过 GitHub Pages 公开发布星标项目可视化页面",
      "chore: 自动同步 Star 地图（228 个项目）",
      "chore: 自动同步 Star 地图（228 个项目）",
-     "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）",
      "chore: 自动同步 Star 地图（227 个项目）"
     ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-22T10:25:23Z",
+  "pushed_at": "2026-12-22T19:27:15Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T10:25:22Z",
+    "last_commit": "2026-12-22T19:27:14Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -10317,21 +10317,21 @@
   "branches": []
  },
  "Xc1Ym/LumaNX": {
-  "pushed_at": "2026-12-22T01:35:30Z",
+  "pushed_at": "2026-12-23T00:04:10Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T01:35:21Z",
+    "last_commit": "2026-12-23T00:03:59Z",
     "subjects": [
      "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
+     "chore: sync tested nxnative snapshot",
      "Merge pull request #86 from Xc1Ym/codex/fix-nxnative-fs-sync",
-     "fix: decouple nxnative compression patch from file handle initialization",
-     "chore: prepare LumaNX 0.5.2 release"
+     "fix: decouple nxnative compression patch from file handle initialization"
     ]
    }
   ]
@@ -11352,21 +11352,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-22T18:32:38Z",
+  "pushed_at": "2026-12-22T23:54:35Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-22T18:32:38Z",
+    "last_commit": "2026-12-22T22:03:54Z",
     "subjects": [
-     "Merge pull request #705 from m90403/coop/10b-followers",
-     "Merge pull request #714 from m90403/coop/10d-quests",
-     "Merge pull request #713 from m90403/coop/10c-engagement",
-     "Merge pull request #712 from HK47196/pr/ini-metadata-ui",
-     "Merge pull request #711 from HK47196/pr/fps-unlock",
-     "Merge pull request #710 from HK47196/pr/xcx-ini-cleanup",
-     "Merge pull request #719 from ShannoonRuaaa/codex/windows-paired-shader-reads",
-     "Merge pull request #718 from ShannoonRuaaa/codex/melville-upload-staging"
+     "Merge pull request #740 from TechnoOerba/pr/discord-feed",
+     "Changelog entry for the Discord posts",
+     "Merge pull request #663 from HK47196/pr/high-fps-rendering-lod-lighting",
+     "Post new issues, releases and a daily list of merges to Discord",
+     "Include PR number in changelog/663.md",
+     "Merge pull request #721 from HK47196/pr/tex-pool-bounds",
+     "Merge master (#685, #709) and migrate #663 timers to host 30 Hz clocks",
+     "Merge pull request #705 from m90403/coop/10b-followers"
     ]
    }
   ]
@@ -11713,21 +11713,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-22T17:33:47Z",
+  "pushed_at": "2026-12-23T00:21:56Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T17:33:47Z",
+    "last_commit": "2026-12-23T00:21:55Z",
     "subjects": [
+     "Merge pull request #452 from AksharDP/t3/review-pr-437-439-merge",
+     "Correct two audio comments that describe the old output selection.",
+     "Merge pull request #439 from ShannoonRuaaa/codex/pcm-output-routing",
+     "Merge pull request #437 from ShannoonRuaaa/codex/audio-endpoint-id",
      "Merge pull request #451 from AksharDP/t3/torigoth-stalls",
      "Skip scenery whose shaders are not ready instead of stopping the picture in new areas.",
      "Merge pull request #449 from AksharDP/t3/sparse-mirrors",
-     "Merge pull request #448 from AksharDP/t3/fix-issue-431",
-     "Give VRAM mirrors memory only where the GPU reads them, and use smaller memory blocks on integrated GPUs.",
-     "Import game memory on AMD integrated GPUs that leave less than about 14 GB of system memory.",
-     "Merge pull request #445 from AksharDP/t3/fix-issue-444",
-     "Merge remote-tracking branch 'origin/main' into t3/fix-issue-444"
+     "Merge pull request #448 from AksharDP/t3/fix-issue-431"
     ]
    }
   ]
@@ -12280,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-22T18:56:00Z",
+  "pushed_at": "2026-12-23T01:23:39Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T18:39:31Z",
+    "last_commit": "2026-12-23T01:23:29Z",
     "subjects": [
-     "Merge fix/pad-applet-wait-3180 into main（gate2）",
-     "#3180 多人局断开一只手柄：手柄设置小程序照真机等接回，玩家可点「取消」退回上一步",
-     "Merge fix/cloud-seed-retry-hold into main（gate2）",
-     "云端管线种子单测⑫时红时绿：用扣住重试钉住「首次失败后、重试前」",
-     "Merge diag/cs-source-reject-8msp into main（gate2）",
-     "Merge fix/replay-lfs-gate-tex-heap into main（gate2）",
-     "Merge fix/easu-select-negctl-marks into main（gate2）",
-     "Merge fix/gva-gap-by-pool into main（gate2）"
+     "Merge fix/red-excerpt-check-line into main（gate2）",
+     "runtime/gate.sh 红组摘录：CHECK 宏失败行与 make Error 行算判据行、排最前",
+     "Merge fix/nvn-tm-linux into main（gate2）",
+     "原生层 nvn_tm 组挪到 Linux 段：假时钟判据只在 Linux 生效",
+     "Merge fix/weak-from-source into main（gate2）",
+     "弱引用放行集改由源码弱声明推出：安卓 / 回放场合删登记，test_audit 期望集不再手抄",
+     "Merge fix/ssbo-window-neg-parallel into main（gate2）",
+     "android-vk libpack-ssbo-window：16 个负对照按本步核数同时跑"
     ]
    }
   ]
@@ -14096,21 +14096,21 @@
   ]
  },
  "diablo2org/D2-MCP": {
-  "pushed_at": "2026-12-22T07:17:01Z",
+  "pushed_at": "2026-12-22T22:41:03Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T07:17:00Z",
+    "last_commit": "2026-12-22T22:41:01Z",
     "subjects": [
-     "d2hausos: add seperaGG's new v1.09, v1.09b and v1.09d branches to search_code, read_code and compare_versions; d2history now has notes for them too (asked by Mir Drualga, approved by Kieran in the Phrozen Keep)",
-     "Startup fetches version branches the clone doesn't have yet, so a newly added one (1.08) works straight after a deploy instead of waiting for the daily refresh (asked by Meanski)",
-     "d2hausos: add seperaGG's new v1.08 branch, the first Lord of Destruction patch, to search_code, read_code and compare_versions; d2history now has notes for 1.08 too (asked by Meanski)",
-     "d2history: seperaGG's unofficial patch notes for 1.01 to 1.07 as a code source, pointed to from search_code and compare_versions (asked by Kieran in the Phrozen Keep)",
-     "d2hausos: index its new branches v1.04b to v1.07; search_code and read_code take a version to read one, and compare_versions diffs them (asked by Mir Drualga, approved by Meanski in SlashDiablo)",
-     "HTTP mode: the first health check starts the background loading, so the first user after a restart isn't told a source isn't loaded",
-     "Fly: suspend when idle again; the always-on workaround isn't needed now the sources load once",
-     "Code sources: a clone cut off before its checkout (only .git) is cloned again at startup, instead of loading 0 files until the next daily refresh"
+     "GitHub Actions: run the tests on every pull request and push, and deploy mcp.diablo2.org after a push to main that changes the server, then check its health and tool list. Needs the Actions secret FLY_API_TOKEN (asked by Meanski)",
+     "Review fixes for PRs #8 to #12 (asked by Meanski in the Phrozen Keep)",
+     "Merge pull request #12 from Nugwa628: Docs: add ready-to-use d2-mcp agent skill (SKILL.md)",
+     "Merge pull request #11 from Nugwa628: Sprites: add cof_to_png composite animation renderer",
+     "Merge pull request #10 from Nugwa628: Maps: add inspect_ds1 and inspect_dt1 tool group",
+     "Merge pull request #9 from Nugwa628: Crash log: add analyze_crash_log tool group",
+     "Merge pull request #8 from Nugwa628: Archives: add mpq_stat and mpq_grep tools",
+     "Docs: add ready-to-use d2-mcp agent skill (SKILL.md)"
     ]
    }
   ]
