@@ -1784,21 +1784,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-23T05:42:48Z",
+  "pushed_at": "2026-12-24T05:46:07Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-23T05:42:47Z",
+    "last_commit": "2026-12-24T05:46:05Z",
     "subjects": [
+     "radar 2026-12-24",
      "radar 2026-12-23",
      "radar 2026-12-22",
      "radar 2026-12-21",
      "radar 2026-12-20",
      "radar 2026-12-19",
      "radar 2026-12-18",
-     "radar 2026-12-17",
-     "radar 2026-12-16"
+     "radar 2026-12-17"
     ]
    }
   ]
@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-24T01:30:09Z",
+  "pushed_at": "2026-12-24T09:57:34Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T01:24:23Z",
+    "last_commit": "2026-12-24T09:47:35Z",
     "subjects": [
-     "tools/engine_patches: fail closed on SMO initSystem and scene stores",
-     "games/0100F2C0115B6000: validate ScreenPicker register ownership at each load",
-     "tools/engine_patches: match Unity 2018.1 ThreadedStreamBuffer handshake",
-     "vk/tools: share Vulkan shader-content digest with vk_shaders",
-     "gfx/nvn: keep used vertex stream mask 0 when rf is null",
-     "host/input: pin partial Switch Pro sticks and override static GC motion (#4372)",
+     "games/0100A9B0187CA000: add ANONYMOUS;CODE profile",
+     "nvn: bind UBOs via state_bind_ubo in t_sbw and t_htab_update",
+     "games/0400F65024266000: add Yakuza Kiwami Switch 2 profile",
+     "nvn: reset per-submission write tables in mtl_sub_commit",
      "tools/prewarm: import inbox seed lists",
-     "gfx/nvn: bind mapped pool tail for GPU-indexed and indirect vertex streams"
+     "nvn/tex: sync self-published serial notes in tex_by_id_ref",
+     "games/040097F018538001: add DAVE THE DIVER Switch 2 profile",
+     "nvn: grow gsb_hold as sorted merged ranges instead of holding all"
     ]
    }
   ]
@@ -1964,21 +1964,21 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-23T22:54:39Z",
+  "pushed_at": "2026-12-24T06:00:17Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-23T22:54:38Z",
+    "last_commit": "2026-12-24T06:00:17Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（230 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
      "docs: README 标题下增加在线浏览入口（GitHub Pages 可视化页面）",
-     "feat: 新增 docs 展示页，通过 GitHub Pages 公开发布星标项目可视化页面",
-     "chore: 自动同步 Star 地图（228 个项目）"
+     "feat: 新增 docs 展示页，通过 GitHub Pages 公开发布星标项目可视化页面"
     ]
    }
   ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-23T19:06:07Z",
+  "pushed_at": "2026-12-24T01:32:37Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-23T19:06:06Z",
+    "last_commit": "2026-12-24T01:32:35Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -10071,7 +10071,7 @@
   ]
  },
  "PowerBeef/d2r-metal": {
-  "pushed_at": "2026-12-19T23:20:33Z",
+  "pushed_at": "2026-12-24T06:53:36Z",
   "branches": [
    {
     "branch": "main",
@@ -10599,21 +10599,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-24T00:36:43Z",
+  "pushed_at": "2026-12-24T01:46:33Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T00:36:43Z",
+    "last_commit": "2026-12-24T01:46:11Z",
     "subjects": [
+     "Merge pull request #837 from mamcjr/rel/0.9.2",
+     "0.9.2-beta: version bump and READMEs",
      "Merge pull request #835 from mamcjr/fix/learned-window-pass",
      "Learned memory windows are joined before a draw's pass opens, not inside it (#831)",
      "Merge pull request #832 from mamcjr/rel/0.9.1",
      "0.9.1-beta: version bump and READMEs",
      "Merge pull request #830 from mamcjr/fix/map-open-animation",
-     "High frame rates: the GUI speed stays steady and never goes above 1 (map flash, #788)",
-     "Merge pull request #829 from mamcjr/fix/compute-ubo-copy",
-     "Compute: uniform buffers go along when the heap's ranges are copied (slow rain on Adreno 750, #824)"
+     "High frame rates: the GUI speed stays steady and never goes above 1 (map flash, #788)"
     ]
    }
   ]
@@ -10815,7 +10815,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-23T17:19:19Z",
+  "pushed_at": "2026-12-24T08:28:52Z",
   "branches": [
    {
     "branch": "main",
@@ -11352,21 +11352,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-23T23:58:10Z",
+  "pushed_at": "2026-12-24T09:04:23Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-23T23:58:09Z",
+    "last_commit": "2026-12-24T09:04:23Z",
     "subjects": [
-     "Merge pull request #743 from HK47196/pr/totk-build-docs-cleanup",
-     "Merge pull request #741 from HK47196/pr/prune-xcx60m",
-     "Merge pull request #672 from HK47196/pr/high-fps-player-skell-movement",
-     "Merge pull request #739 from WarpedEdge/fix/details-screen-ended-squad",
-     "Merge pull request #737 from HK47196/pr/vk-replay-thread-safety",
-     "Merge pull request #736 from HK47196/pr/vk-mvobj-timer-fix",
-     "Merge pull request #735 from TechnoOerba/pr/rules-same-play",
-     "Merge pull request #734 from JulienLEUILLIER/task/fsr3-setup"
+     "Merge pull request #769 from m90403/coop/skell-send-rule",
+     "Merge master into coop/skell-send-rule",
+     "Merge pull request #757 from TechnoOerba/pr/drop-russian",
+     "Merge pull request #765 from TechnoOerba/pr/room-answers",
+     "Merge master into the room answers docs branch",
+     "Merge pull request #753 from m90403/coop/11b-riding",
+     "Merge master into pr/drop-russian",
+     "Merge pull request #771 from JulienLEUILLIER/task/ci-cancel"
     ]
    }
   ]
@@ -12280,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-24T01:30:46Z",
+  "pushed_at": "2026-12-24T10:04:46Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-23T23:54:08Z",
+    "last_commit": "2026-12-24T09:04:36Z",
     "subjects": [
-     "Merge rustpin into main（gate2）",
-     "Merge fix/withdraw-0011-29004-main into main（gate2）",
-     "手机出包子集清单再生：push_pack 现编 devpush 引入 tools/rust_pin.py",
-     "撤回补丁 0011（远端源身份跟随）：实测未降低 -29004，拆出 0012 保留 -23782 死源处理",
-     "rust_pin_test：负对照输出包进【负对照开始 / 结束】（单测接线扫描要求）",
-     "Rust 钉值按组件分开：发版用什么就钉什么（engine 与 plumesign）",
-     "编 Rust 显式按钉的版本走，不吃机器缺省工具链（tools/rust_pin.py 唯一出处）",
-     "Merge fix/merge-release-v0.8.3 into main（gate2）"
+     "Merge take/pr3496 into main（gate2）",
+     "Merge take/pr3480 into main（gate2）",
+     "接手 #3496：安卓 pad_face_custom 跟 Mac 改短的「自定义 / Custom」对齐（含 #3496）",
+     "接手 #3496：变基到最新 main，新加的离屏出图改走 TestPixels.render（含 #3496）",
+     "Mac 启动器：手柄走得到每个控件，焦点框贴合控件外形",
+     "启动器：界面规范写进 DESIGN.md 和界面 Skill，说明文档跟着改",
+     "启动器(Mac)：提升界面易读性，各页风格对齐首页",
+     "启动器：两个平台共用的文案改短改准，Windows 跟着分清按钮主次"
     ]
    }
   ]
@@ -14140,21 +14140,21 @@
   "branches": []
  },
  "thunderfireCN/livecontainer-sources": {
-  "pushed_at": "2026-12-22T18:56:01Z",
+  "pushed_at": "2026-12-24T03:21:54Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T18:56:00Z",
+    "last_commit": "2026-12-24T03:21:54Z",
     "subjects": [
      "chore: update sources from upstream releases",
+     "Add WQFiles to 实用工具 category",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
-     "fix: odd-day 03:00 cadence, single failure must not block rest",
-     "fix: transient upstream error must not fail whole run"
+     "chore: update sources from upstream releases"
     ]
    }
   ]
@@ -14293,6 +14293,27 @@
      "Fix empty skill slots emptied inside the game not opening binding",
      "Fix repeated empty-slot skill binding",
      "Fix touch empty-slot skill binding"
+    ]
+   }
+  ]
+ },
+ "sabitov-kirill/d2r-mobile": {
+  "pushed_at": "2026-12-24T09:28:37Z",
+  "branches": [
+   {
+    "branch": "android/power",
+    "ahead": 1,
+    "behind": 0,
+    "files": 26,
+    "real_files": 26,
+    "dirs": [
+     "dm/android",
+     "dm/gfx",
+     "dm/host"
+    ],
+    "last_commit": "2026-12-24T09:26:46Z",
+    "subjects": [
+     "Android: reduce idle menu rendering and respond to thermal pressure"
     ]
    }
   ]
