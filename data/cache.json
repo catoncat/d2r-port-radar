@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-24T09:57:34Z",
+  "pushed_at": "2026-12-24T17:54:19Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T09:47:35Z",
+    "last_commit": "2026-12-24T17:37:31Z",
     "subjects": [
-     "games/0100A9B0187CA000: add ANONYMOUS;CODE profile",
-     "nvn: bind UBOs via state_bind_ubo in t_sbw and t_htab_update",
-     "games/0400F65024266000: add Yakuza Kiwami Switch 2 profile",
-     "nvn: reset per-submission write tables in mtl_sub_commit",
-     "tools/prewarm: import inbox seed lists",
-     "nvn/tex: sync self-published serial notes in tex_by_id_ref",
-     "games/040097F018538001: add DAVE THE DIVER Switch 2 profile",
-     "nvn: grow gsb_hold as sorted merged ranges instead of holding all"
+     "gfx/nvn: cache Q2 texture hazard keys and read generation on treg_t",
+     "mac/pack_app: hide staging directories so Dock stacks see .app bundles",
+     "host/memory: skip unneeded mincore walks and chunk guest-file scans",
+     "games/sword-shield: fix 60 fps battle, text, and input timing structurally",
+     "ios/pack: stamp DMTitleID from the profile's title_id",
+     "host/mac: open applet alerts on the game's display (PR #4390)",
+     "packing/nsp: use the prewarm list of the title being packed",
+     "packing/jit: show the captures left out of the JIT image (PR #4392)"
     ]
    }
   ]
@@ -1964,21 +1964,21 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-24T06:00:17Z",
+  "pushed_at": "2026-12-24T13:50:04Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T06:00:17Z",
+    "last_commit": "2026-12-24T13:50:03Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（233 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（230 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
-     "docs: README 标题下增加在线浏览入口（GitHub Pages 可视化页面）",
-     "feat: 新增 docs 展示页，通过 GitHub Pages 公开发布星标项目可视化页面"
+     "docs: README 标题下增加在线浏览入口（GitHub Pages 可视化页面）"
     ]
    }
   ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-24T01:32:37Z",
+  "pushed_at": "2026-12-24T10:35:38Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T01:32:35Z",
+    "last_commit": "2026-12-24T10:35:37Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -2362,12 +2362,12 @@
   ]
  },
  "biglawine/d2r-mobile": {
-  "pushed_at": "2026-11-27T13:39:16Z",
+  "pushed_at": "2026-12-24T13:43:46Z",
   "branches": [
    {
     "branch": "codex/harmony-port",
     "ahead": 1,
-    "behind": 143,
+    "behind": 198,
     "files": 294,
     "real_files": 294,
     "dirs": [
@@ -2379,9 +2379,24 @@
     ]
    },
    {
+    "branch": "fix/1035-moved-fields",
+    "ahead": 2,
+    "behind": 0,
+    "files": 5,
+    "real_files": 5,
+    "dirs": [
+     "dm/host"
+    ],
+    "last_commit": "2026-12-24T13:42:39Z",
+    "subjects": [
+     "host: the 3D render scale works on 1.0.35 (moved renderer fields)",
+     "host: take stacks out of the Trove again on 1.0.35 (#350)"
+    ]
+   },
+   {
     "branch": "harmony",
     "ahead": 361,
-    "behind": 129,
+    "behind": 184,
     "files": 280,
     "real_files": 241,
     "dirs": [
@@ -2409,7 +2424,7 @@
    {
     "branch": "harmony-0.20",
     "ahead": 34,
-    "behind": 0,
+    "behind": 55,
     "files": 71,
     "real_files": 71,
     "dirs": [
@@ -2435,7 +2450,7 @@
    {
     "branch": "harmony-next",
     "ahead": 362,
-    "behind": 129,
+    "behind": 184,
     "files": 282,
     "real_files": 243,
     "dirs": [
@@ -10815,7 +10830,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-24T08:28:52Z",
+  "pushed_at": "2026-12-24T14:10:08Z",
   "branches": [
    {
     "branch": "main",
@@ -11352,21 +11367,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-24T09:04:23Z",
+  "pushed_at": "2026-12-24T18:12:07Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-24T09:04:23Z",
+    "last_commit": "2026-12-24T18:12:07Z",
     "subjects": [
+     "Merge pull request #763 from WarpedEdge/feat/coop-three-four-players",
      "Merge pull request #769 from m90403/coop/skell-send-rule",
      "Merge master into coop/skell-send-rule",
      "Merge pull request #757 from TechnoOerba/pr/drop-russian",
      "Merge pull request #765 from TechnoOerba/pr/room-answers",
      "Merge master into the room answers docs branch",
-     "Merge pull request #753 from m90403/coop/11b-riding",
-     "Merge master into pr/drop-russian",
-     "Merge pull request #771 from JulienLEUILLIER/task/ci-cancel"
+     "Merge upstream master into the co-op players setting",
+     "Merge pull request #753 from m90403/coop/11b-riding"
     ]
    }
   ]
@@ -11713,21 +11728,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-23T00:21:56Z",
+  "pushed_at": "2026-12-24T14:38:14Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-23T00:21:55Z",
+    "last_commit": "2026-12-24T14:38:14Z",
     "subjects": [
+     "Merge pull request #453 from ShannoonRuaaa/codex/monitor-pacing",
+     "Keep launcher settings in sync and report only installed presentation modes",
+     "Clamp low monitor rates and clarify presentation settings",
+     "Add VK_PRESENT_MODE_FIFO_RELAXED_KHR (fifo-relaxed) presentation mode",
+     "Add monitor-relative VRR frame pacing (XC2_FPS_LIMIT=display-margin)",
      "Merge pull request #452 from AksharDP/t3/review-pr-437-439-merge",
      "Correct two audio comments that describe the old output selection.",
-     "Merge pull request #439 from ShannoonRuaaa/codex/pcm-output-routing",
-     "Merge pull request #437 from ShannoonRuaaa/codex/audio-endpoint-id",
-     "Merge pull request #451 from AksharDP/t3/torigoth-stalls",
-     "Skip scenery whose shaders are not ready instead of stopping the picture in new areas.",
-     "Merge pull request #449 from AksharDP/t3/sparse-mirrors",
-     "Merge pull request #448 from AksharDP/t3/fix-issue-431"
+     "Merge pull request #439 from ShannoonRuaaa/codex/pcm-output-routing"
     ]
    }
   ]
@@ -12280,21 +12295,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-24T10:04:46Z",
+  "pushed_at": "2026-12-24T17:30:01Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T09:04:36Z",
+    "last_commit": "2026-12-24T17:25:07Z",
     "subjects": [
-     "Merge take/pr3496 into main（gate2）",
-     "Merge take/pr3480 into main（gate2）",
-     "接手 #3496：安卓 pad_face_custom 跟 Mac 改短的「自定义 / Custom」对齐（含 #3496）",
-     "接手 #3496：变基到最新 main，新加的离屏出图改走 TestPixels.render（含 #3496）",
-     "Mac 启动器：手柄走得到每个控件，焦点框贴合控件外形",
-     "启动器：界面规范写进 DESIGN.md 和界面 Skill，说明文档跟着改",
-     "启动器(Mac)：提升界面易读性，各页风格对齐首页",
-     "启动器：两个平台共用的文案改短改准，Windows 跟着分清按钮主次"
+     "Merge fix/pipe-faillog into main（gate2）",
+     "Merge take/pr3470 into main（gate2）",
+     "Merge fix/buildcache-cap into main（gate2）",
+     "Merge fix/darling248 into main（gate2）",
+     "fix(pack): 用 samefile 判断 sys.path 里的 pack 目录，修复大小写路径下出包失败（含 #3470）",
+     "Merge fix/anisette-err-log into main（gate2）",
+     "出包可重建缓存：总量上限再加固定 30 GiB，取比例与固定值小的",
+     "随包管线：没编成的每支 / 每对完整输出落盘，完成页和诊断包带上"
     ]
    }
   ]
@@ -13781,21 +13796,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-12-23T10:32:57Z",
+  "pushed_at": "2026-12-24T10:52:32Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-23T10:32:56Z",
+    "last_commit": "2026-12-24T10:52:31Z",
     "subjects": [
+     "chore: daily refresh 2026-12-24",
      "chore: daily refresh 2026-12-23",
      "chore: daily refresh 2026-12-22",
      "chore: daily refresh 2026-12-21",
      "chore: daily refresh 2026-12-20",
      "chore: daily refresh 2026-12-19",
      "chore: daily refresh 2026-12-18",
-     "chore: daily refresh 2026-12-17",
-     "chore: daily refresh 2026-12-16"
+     "chore: daily refresh 2026-12-17"
     ]
    }
   ]
@@ -14096,21 +14111,21 @@
   ]
  },
  "diablo2org/D2-MCP": {
-  "pushed_at": "2026-12-22T22:41:03Z",
+  "pushed_at": "2026-12-24T16:16:24Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T22:41:01Z",
+    "last_commit": "2026-12-24T16:16:22Z",
     "subjects": [
+     "d2hausos and d2history cover 1.10: the v1.10 branch joins the versions for search_code, read_code and compare_versions (asked by Meanski)",
      "GitHub Actions: run the tests on every pull request and push, and deploy mcp.diablo2.org after a push to main that changes the server, then check its health and tool list. Needs the Actions secret FLY_API_TOKEN (asked by Meanski)",
      "Review fixes for PRs #8 to #12 (asked by Meanski in the Phrozen Keep)",
      "Merge pull request #12 from Nugwa628: Docs: add ready-to-use d2-mcp agent skill (SKILL.md)",
      "Merge pull request #11 from Nugwa628: Sprites: add cof_to_png composite animation renderer",
      "Merge pull request #10 from Nugwa628: Maps: add inspect_ds1 and inspect_dt1 tool group",
      "Merge pull request #9 from Nugwa628: Crash log: add analyze_crash_log tool group",
-     "Merge pull request #8 from Nugwa628: Archives: add mpq_stat and mpq_grep tools",
-     "Docs: add ready-to-use d2-mcp agent skill (SKILL.md)"
+     "Merge pull request #8 from Nugwa628: Archives: add mpq_stat and mpq_grep tools"
     ]
    }
   ]
@@ -14314,6 +14329,33 @@
     "last_commit": "2026-12-24T09:26:46Z",
     "subjects": [
      "Android: reduce idle menu rendering and respond to thermal pressure"
+    ]
+   }
+  ]
+ },
+ "jibeoy/d2r-mobile": {
+  "pushed_at": "2026-10-18T15:16:41Z",
+  "branches": [
+   {
+    "branch": "main",
+    "ahead": 7,
+    "behind": 188,
+    "files": 26,
+    "real_files": 24,
+    "dirs": [
+     "FORK_CHANGES.md",
+     "dm/host",
+     "dm/i18n"
+    ],
+    "last_commit": "2026-10-18T15:16:24Z",
+    "subjects": [
+     "Add omitted weapons and armor to the Elysium gamble shelf",
+     "Merge remote-tracking branch 'origin/main'",
+     "Hold life and mana in Elysium and stop gold and durability loss",
+     "Stop belt potions vanishing, drink below 90%, and raise gamble odds",
+     "Merge remote-tracking branch 'upstream/main'",
+     "Merge branch 'jhaizhou-ops:main' into main",
+     "Elysium drop rates and touch QoL: higher uniques, belt refill, vendor autosell"
     ]
    }
   ]
