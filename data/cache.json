@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-23T18:48:06Z",
+  "pushed_at": "2026-12-24T01:30:09Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-23T18:28:59Z",
+    "last_commit": "2026-12-24T01:24:23Z",
     "subjects": [
-     "gfx/xlate: lower constant-mask SHFL to native subgroup shuffles (#4366)",
-     "gfx/nvn, dmsh: unified 2-level gmem_map directory and loop hoisting",
-     "chain/early-z: keep colour-writing pixel killers late on depth-writing draws",
-     "gfx/nvn: honor view format overrides in CopyTextureToTexture",
-     "host/web: hook nn::web::ShowOfflineHtmlPageGen0",
-     "games/010067300E024000: register Super Mega Baseball 3 1.8.0",
-     "games/0100C1800A9B6000: register GO VACATION 1.0.0",
-     "games/0100B04026946000: add Chained Beasts profile and POSIX socket/errno fix"
+     "tools/engine_patches: fail closed on SMO initSystem and scene stores",
+     "games/0100F2C0115B6000: validate ScreenPicker register ownership at each load",
+     "tools/engine_patches: match Unity 2018.1 ThreadedStreamBuffer handshake",
+     "vk/tools: share Vulkan shader-content digest with vk_shaders",
+     "gfx/nvn: keep used vertex stream mask 0 when rf is null",
+     "host/input: pin partial Switch Pro sticks and override static GC motion (#4372)",
+     "tools/prewarm: import inbox seed lists",
+     "gfx/nvn: bind mapped pool tail for GPU-indexed and indirect vertex streams"
     ]
    }
   ]
@@ -1964,20 +1964,20 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-23T13:45:18Z",
+  "pushed_at": "2026-12-23T22:54:39Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-23T13:45:16Z",
+    "last_commit": "2026-12-23T22:54:38Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（230 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
      "docs: README 标题下增加在线浏览入口（GitHub Pages 可视化页面）",
      "feat: 新增 docs 展示页，通过 GitHub Pages 公开发布星标项目可视化页面",
-     "chore: 自动同步 Star 地图（228 个项目）",
      "chore: 自动同步 Star 地图（228 个项目）"
     ]
    }
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-23T10:19:52Z",
+  "pushed_at": "2026-12-23T19:06:07Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-23T10:19:50Z",
+    "last_commit": "2026-12-23T19:06:06Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4196,21 +4196,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-23T17:46:57Z",
+  "pushed_at": "2026-12-23T23:22:55Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-23T17:45:49Z",
+    "last_commit": "2026-12-23T22:43:36Z",
     "subjects": [
-     "Merge #2625 again: its author brought the branch up to date with main",
-     "同步上游 main，修复手机手柄设置页的 CI 失败",
-     "test: the ports' update tests leave no files in the folder they run in",
-     "fix: a card image that also holds the update is enough for six more games (after issue #2629)",
-     "fix: a game file that holds its update too is built as that version (Tears of the Kingdom, Super Mario Bros. Wonder)",
-     "perf: an update of Xenoblade Chronicles 3 no longer reads its add-ons (4.4 GB)",
-     "test: the check that commands write no bytecode works under the Launcher's own Python",
-     "perf: an update no longer reads a game's add-on content: each pack is in a signed bundle of its own"
+     "chore: shader rows that came in while the 2026-12-23 round was marked",
+     "test: a busy Mac no longer fails the check that crash reports are written one at a time",
+     "fix: Animal Crossing: every local wireless function the game imports has an answer",
+     "fix: Tears of the Kingdom: a mod with other fonts gets the memory its fonts need",
+     "fix(launcher): Apple's Metal HUD over every program cannot end the Launcher",
+     "fix: a command allocator that is released has had one command buffer at a time",
+     "fix: a service a console refuses a game is refused, not the end of the game",
+     "fix: Animal Crossing: a worker takes the physics system once it is whole"
     ]
    }
   ]
@@ -10317,18 +10317,18 @@
   "branches": []
  },
  "Xc1Ym/LumaNX": {
-  "pushed_at": "2026-12-23T12:20:32Z",
+  "pushed_at": "2026-12-24T00:08:03Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-23T12:20:32Z",
+    "last_commit": "2026-12-24T00:07:55Z",
     "subjects": [
+     "chore: sync tested nxnative snapshot",
      "Merge pull request #88 from aniceberg/codex/zstd-abi-87",
      "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
      "Preserve the Zstandard ABI filename for compressed RomFS mounts and verify it after relocation",
-     "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot"
@@ -10599,21 +10599,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-23T15:36:50Z",
+  "pushed_at": "2026-12-24T00:36:43Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-23T15:35:17Z",
+    "last_commit": "2026-12-24T00:36:43Z",
     "subjects": [
+     "Merge pull request #835 from mamcjr/fix/learned-window-pass",
+     "Learned memory windows are joined before a draw's pass opens, not inside it (#831)",
      "Merge pull request #832 from mamcjr/rel/0.9.1",
      "0.9.1-beta: version bump and READMEs",
      "Merge pull request #830 from mamcjr/fix/map-open-animation",
      "High frame rates: the GUI speed stays steady and never goes above 1 (map flash, #788)",
      "Merge pull request #829 from mamcjr/fix/compute-ubo-copy",
-     "Compute: uniform buffers go along when the heap's ranges are copied (slow rain on Adreno 750, #824)",
-     "Merge pull request #827 from mamcjr/fix/dpad-rune-wheel",
-     "Touch: the right half's finger turns the rune wheel while the always-shown d-pad holds it open"
+     "Compute: uniform buffers go along when the heap's ranges are copied (slow rain on Adreno 750, #824)"
     ]
    }
   ]
@@ -11352,21 +11352,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-23T18:35:50Z",
+  "pushed_at": "2026-12-23T23:58:10Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-23T18:35:50Z",
+    "last_commit": "2026-12-23T23:58:09Z",
     "subjects": [
-     "Merge pull request #734 from JulienLEUILLIER/task/fsr3-setup",
-     "Merge remote-tracking branch 'origin/master' into task/fsr3-setup",
-     "Merge pull request #742 from JulienLEUILLIER/task/ci-parallel",
-     "Merge pull request #732 from WarpedEdge/test-plan-face-facial-hair",
-     "Name the pull request in its changelog entry",
-     "Merge pull request #752 from TechnoOerba/pr/credit-hk47196",
-     "Merge pull request #751 from TechnoOerba/pr/merge-back-0.2.1",
-     "Add the changelog entry for #752"
+     "Merge pull request #743 from HK47196/pr/totk-build-docs-cleanup",
+     "Merge pull request #741 from HK47196/pr/prune-xcx60m",
+     "Merge pull request #672 from HK47196/pr/high-fps-player-skell-movement",
+     "Merge pull request #739 from WarpedEdge/fix/details-screen-ended-squad",
+     "Merge pull request #737 from HK47196/pr/vk-replay-thread-safety",
+     "Merge pull request #736 from HK47196/pr/vk-mvobj-timer-fix",
+     "Merge pull request #735 from TechnoOerba/pr/rules-same-play",
+     "Merge pull request #734 from JulienLEUILLIER/task/fsr3-setup"
     ]
    }
   ]
@@ -12280,21 +12280,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-23T18:37:46Z",
+  "pushed_at": "2026-12-24T01:30:46Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-23T18:28:52Z",
+    "last_commit": "2026-12-23T23:54:08Z",
     "subjects": [
-     "Merge fix/android-ficlone-eacces into main（gate2）",
-     "安卓手机出包：SELinux 拒绝 FICLONE 时按「克隆不可用」退回硬链接 / 实拷，不再整单报红",
-     "Merge fix/unpack-retry-own-exefs into main（gate2）",
-     "解包降级重跑不再被自己上一遍写的 exefs 拦住",
-     "Merge fix/direct-none-main into main（gate2）",
-     "Merge fix/tests-no-caller-env into main（gate2）",
-     "两单测不再继承调用方环境：cores_lanes 清 S2A_NCPU、ns2_nup ①–⑩ 自己钉目录形态",
-     "热修 D-784W 补译文：direct_none 的标题、说明和三句完成页提示补 es / zh-Hant / ja / fr"
+     "Merge rustpin into main（gate2）",
+     "Merge fix/withdraw-0011-29004-main into main（gate2）",
+     "手机出包子集清单再生：push_pack 现编 devpush 引入 tools/rust_pin.py",
+     "撤回补丁 0011（远端源身份跟随）：实测未降低 -29004，拆出 0012 保留 -23782 死源处理",
+     "rust_pin_test：负对照输出包进【负对照开始 / 结束】（单测接线扫描要求）",
+     "Rust 钉值按组件分开：发版用什么就钉什么（engine 与 plumesign）",
+     "编 Rust 显式按钉的版本走，不吃机器缺省工具链（tools/rust_pin.py 唯一出处）",
+     "Merge fix/merge-release-v0.8.3 into main（gate2）"
     ]
    }
   ]
