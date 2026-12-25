@@ -1784,21 +1784,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-24T05:46:07Z",
+  "pushed_at": "2026-12-25T05:35:11Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T05:46:05Z",
+    "last_commit": "2026-12-25T05:35:09Z",
     "subjects": [
+     "radar 2026-12-25",
      "radar 2026-12-24",
      "radar 2026-12-23",
      "radar 2026-12-22",
      "radar 2026-12-21",
      "radar 2026-12-20",
      "radar 2026-12-19",
-     "radar 2026-12-18",
-     "radar 2026-12-17"
+     "radar 2026-12-18"
     ]
    }
   ]
@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-25T01:17:05Z",
+  "pushed_at": "2026-12-25T10:08:56Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-25T00:52:18Z",
+    "last_commit": "2026-12-25T09:59:06Z",
     "subjects": [
-     "nvn/textures: leave compressible padding out of upload tracking",
-     "gfx/nvn: run Q2 segment waits on REC_CMT_SEG cuts and post-present boundary",
-     "tools/prewarm: import inbox seed lists",
-     "games/0400617024E42000: add DYNASTY WARRIORS: ORIGINS (Switch 2) profile",
-     "gfx/nvn: cache Q2 texture hazard keys and read generation on treg_t",
-     "mac/pack_app: hide staging directories so Dock stacks see .app bundles",
-     "host/memory: skip unneeded mincore walks and chunk guest-file scans",
-     "games/sword-shield: fix 60 fps battle, text, and input timing structurally"
+     "nvn: order vertex-stage reads after earlier target stores (PR #4426)",
+     "nvn: cut bindless replay overhead",
+     "gfx/nvn: add VA directory for dirty tracking, streamline queue submit, and fuse mdx compute",
+     "gfx/nvn: vectorize prim_restart, tessellation, and fgwarp Metal kernels",
+     "host: guard gate fpcr/fpsr writes, fix now_ns init race, and hash wait buckets",
+     "gfx/nvn: isolate upload encoder end state and fix store, clear, and bounds bugs",
+     "nvn/sync: fail SyncWait on unsubmitted CommandBufferFenceSync",
+     "host/tests: wire pages and isolate bss dirty checks in t_svc_memory"
     ]
    }
   ]
@@ -1964,19 +1964,19 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-24T22:51:38Z",
+  "pushed_at": "2026-12-25T05:57:29Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T22:51:37Z",
+    "last_commit": "2026-12-25T05:57:28Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（236 个项目）",
      "chore: 自动同步 Star 地图（235 个项目）",
      "chore: 自动同步 Star 地图（233 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（230 个项目）",
-     "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）"
     ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-24T18:53:16Z",
+  "pushed_at": "2026-12-25T01:25:43Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T18:53:15Z",
+    "last_commit": "2026-12-25T01:25:42Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -10830,21 +10830,21 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-24T14:10:08Z",
+  "pushed_at": "2026-12-25T06:59:53Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-23T14:25:07Z",
+    "last_commit": "2026-12-25T05:55:47Z",
     "subjects": [
+     "Add comment guard workflow to remove malware dropper comments",
      "Version 0.5.4",
      "Merge v0.5.4-rc2 for 0.5.4",
      "Merge pull request #1960: Add an optional keyboard and mouse ZL toggle in Controls (ShannoonRuaaa) (#987)",
      "Merge pull request #2034: Keep inventory icons complete when the game reuses render targets (Amrsatrio) (#368)",
      "Merge pull request #1976: Start NGX with the game renderer instead of every Vulkan device (ShannoonRuaaa)",
      "Merge pull request #2044: Document the automatic AMD attachment workaround and how to restore it (ShannoonRuaaa)",
-     "Version 0.5.4-rc2",
-     "Merge task/perf-quick: size FSR 3.1 descriptor pools, tune Windows process priority and working set, and skip clean regions in vk_mem_changed"
+     "Version 0.5.4-rc2"
     ]
    }
   ]
@@ -11367,21 +11367,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-24T22:38:07Z",
+  "pushed_at": "2026-12-25T10:33:08Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-24T22:38:07Z",
+    "last_commit": "2026-12-25T10:33:07Z",
     "subjects": [
+     "Merge pull request #786 from m90403/coop/11e-companion-skells",
+     "Merge pull request #777 from WarpedEdge/beard-mod-speed",
+     "Merge pull request #775 from m90403/coop/11d-fight-rows",
      "Merge pull request #772 from TechnoOerba/pr/water-reflections",
      "Merge pull request #763 from WarpedEdge/feat/coop-three-four-players",
+     "Add the changelog entry.",
      "Merge pull request #769 from m90403/coop/skell-send-rule",
-     "Merge master into coop/skell-send-rule",
-     "Water reflections: keep the sea dark blue up close",
-     "Merge pull request #757 from TechnoOerba/pr/drop-russian",
-     "Merge pull request #765 from TechnoOerba/pr/room-answers",
-     "Merge master into the room answers docs branch"
+     "Describe the companions' Skells on the other games."
     ]
    }
   ]
@@ -12295,21 +12295,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-24T22:20:35Z",
+  "pushed_at": "2026-12-25T09:52:12Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T22:12:06Z",
+    "last_commit": "2026-12-25T09:38:21Z",
     "subjects": [
-     "Merge fix/combo-fact-reason-3515 into main（gate2）",
-     "Merge take/pr3417 into main（gate2）",
-     "Merge take/pr3433 into main（gate2）",
-     "Merge take/pr3502 into main（gate2）",
-     "nvn replay: 未绑 UBOP 回退只读零缓冲并拆分建表期贴图类型计数（含 #3502）",
-     "减少按需回写的重复范围扫描和分片通知锁等待，收回 0.8.4 的提交开销回退（含 #3433）",
-     "Merge contrib/n06ody-src-diag-bounds into main（gate2）",
-     "#3515 别名同步单测进独立档：同步校验带着色器访存启发，撤屏障负对照须报冒险"
+     "Merge fix/compute-pipe-fail-note into main（gate2）",
+     "Merge contrib/n06ody-libpack-vin-adapt into main（gate2）",
+     "随包管线：只有计算管线没编成时完成页也提示（补失败输出落盘的缺口）",
+     "Merge fix/buildcache-cap-fixed into main（gate2）",
+     "出包缓存上限固定 30 GiB：删掉 S2A_BUILD_CACHE_CAP_GB 开关",
+     "perf(android): LibPack 顶点输入 SPIR-V 类型原地适配",
+     "Merge take/pr3463 into main（gate2）",
+     "回放只读证明：补齐夹具与弱符号，修门禁红（含 #3463）"
     ]
    }
   ]
@@ -13421,21 +13421,21 @@
   ]
  },
  "aoxzh/bayo3-recomp": {
-  "pushed_at": "2026-11-30T16:39:47Z",
+  "pushed_at": "2026-12-25T03:48:54Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-30T16:39:39Z",
+    "last_commit": "2026-12-25T03:43:08Z",
     "subjects": [
+     "Sync from private a1a4f95 (with uncommitted changes)",
      "Sync from private 4fd5220",
      "Sync from private 5394393",
      "Sync from private 79f6b70 (with uncommitted changes)",
      "Sync from private 925cf5d",
      "Sync from private 495cf46",
      "Sync from private ab9993e",
-     "Sync from private 61e5009 (with uncommitted changes)",
-     "Sync from private 35d9f13 (with uncommitted changes)"
+     "Sync from private 61e5009 (with uncommitted changes)"
     ]
    }
   ]
