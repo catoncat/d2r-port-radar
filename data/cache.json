@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-25T10:08:56Z",
+  "pushed_at": "2026-12-25T18:46:56Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-25T09:59:06Z",
+    "last_commit": "2026-12-25T18:38:54Z",
     "subjects": [
-     "nvn: order vertex-stage reads after earlier target stores (PR #4426)",
-     "nvn: cut bindless replay overhead",
-     "gfx/nvn: add VA directory for dirty tracking, streamline queue submit, and fuse mdx compute",
-     "gfx/nvn: vectorize prim_restart, tessellation, and fgwarp Metal kernels",
-     "host: guard gate fpcr/fpsr writes, fix now_ns init race, and hash wait buckets",
-     "gfx/nvn: isolate upload encoder end state and fix store, clear, and bounds bugs",
-     "nvn/sync: fail SyncWait on unsubmitted CommandBufferFenceSync",
-     "host/tests: wire pages and isolate bss dirty checks in t_svc_memory"
+     "host/fpslock: search only main's file image for Frostbite",
+     "nvn/allocator: order cross-queue allocator fallbacks and keep coalescing within pool",
+     "games/0400CE0025D42000: add EA SPORTS FC 27 (Switch 2) profile",
+     "nvn/draw: key indirect-count masks by index and support signed range strides",
+     "gfx/nvn: search only the other side for a compressed-alias pair (#4455)",
+     "nvn/replay: check SBUFU addresses against deferred updates (PR #4454)",
+     "nvn/tex: resolve a texture ID over untracked storage at every lookup",
+     "nvn/allocator: gate reuse on real feedback and separate Q1 pool"
     ]
    }
   ]
@@ -1924,21 +1924,21 @@
   ]
  },
  "HachiMiku39/pjdv_mega39s_ios": {
-  "pushed_at": "2026-12-22T12:11:16Z",
+  "pushed_at": "2026-12-25T14:53:42Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T12:11:14Z",
+    "last_commit": "2026-12-25T14:53:41Z",
     "subjects": [
+     "Enable verified Mac 0.3.0b9 updates and the build 8 delta",
+     "Release 0.3.0b9 with selectable visual styles and expanded Metal warm-up",
      "Enable verified Mac 0.3.0b8 updates and the build 7 delta",
      "Release 0.3.0b8 with direct GameBanana mod listing for iOS and Mac",
      "Enable verified Mac 0.3.0b7 updates and the build 6 delta",
      "Release 0.3.0b7 with Mac 4K output, adaptive note timing and renderer regression tests",
      "Enable verified Mac 0.3.0b6 updates and the build 5 delta",
-     "Release 0.3.0b6 with iOS rendering optimizations, concurrency fixes and regression tests",
-     "Enable verified Mac 0.3.0b5 updates and the build 4 delta",
-     "Release 0.3.0b5 with Mac MetalFX, pipeline warm-up and character lighting"
+     "Release 0.3.0b6 with iOS rendering optimizations, concurrency fixes and regression tests"
     ]
    }
   ]
@@ -1964,20 +1964,20 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-25T05:57:29Z",
+  "pushed_at": "2026-12-25T13:43:50Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-25T05:57:28Z",
+    "last_commit": "2026-12-25T13:43:49Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（238 个项目）",
      "chore: 自动同步 Star 地图（236 个项目）",
      "chore: 自动同步 Star 地图（235 个项目）",
      "chore: 自动同步 Star 地图（233 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（230 个项目）",
-     "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）"
     ]
    }
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-25T01:25:43Z",
+  "pushed_at": "2026-12-25T10:44:35Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-25T01:25:42Z",
+    "last_commit": "2026-12-25T10:44:34Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -2294,8 +2294,21 @@
   ]
  },
  "XiongDax1a/d2r-mobile": {
-  "pushed_at": "2026-11-29T13:25:23Z",
-  "branches": []
+  "pushed_at": "2026-12-25T18:23:40Z",
+  "branches": [
+   {
+    "branch": "main",
+    "ahead": 1,
+    "behind": 55,
+    "files": 1,
+    "real_files": 0,
+    "dirs": [],
+    "last_commit": "2026-12-25T18:23:39Z",
+    "subjects": [
+     "Add scheduled upstream sync workflow"
+    ]
+   }
+  ]
  },
  "pinemilk/d2r-mobile": {
   "pushed_at": "2026-10-15T14:32:56Z",
@@ -4211,21 +4224,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-23T23:22:55Z",
+  "pushed_at": "2026-12-25T12:22:36Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-23T22:43:36Z",
+    "last_commit": "2026-12-25T11:57:09Z",
     "subjects": [
+     "fix: edge smoothing's log says when a frame had a second scene",
+     "test: TMNT's inventory names the shared gfx_retired.h",
+     "fix: edge smoothing gives back every texture it replaces, and takes one scene a frame",
+     "fix: Zelda cheats write to the game's heap only once the world is entered",
+     "fix: Kirby and the Forgotten Land: a geometry shader no longer ends the game",
+     "fix: Luigi's Mansion 3: its H.264 movies play instead of ending the game",
      "chore: shader rows that came in while the 2026-12-23 round was marked",
-     "test: a busy Mac no longer fails the check that crash reports are written one at a time",
-     "fix: Animal Crossing: every local wireless function the game imports has an answer",
-     "fix: Tears of the Kingdom: a mod with other fonts gets the memory its fonts need",
-     "fix(launcher): Apple's Metal HUD over every program cannot end the Launcher",
-     "fix: a command allocator that is released has had one command buffer at a time",
-     "fix: a service a console refuses a game is refused, not the end of the game",
-     "fix: Animal Crossing: a worker takes the physics system once it is whole"
+     "test: a busy Mac no longer fails the check that crash reports are written one at a time"
     ]
    }
   ]
@@ -10830,7 +10843,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-25T06:59:53Z",
+  "pushed_at": "2026-12-25T18:06:08Z",
   "branches": [
    {
     "branch": "main",
@@ -11896,21 +11909,21 @@
   ]
  },
  "simipoB/Galar-Native-Android": {
-  "pushed_at": "2026-12-24T23:23:47Z",
+  "pushed_at": "2026-12-25T17:42:10Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T23:23:45Z",
+    "last_commit": "2026-12-25T17:41:29Z",
     "subjects": [
+     "Galar Native 1.2.1",
+     "Online rooms: a short connection drop no longer ends the raid (the reconnection finishing at the wrong moment dropped everyone)",
+     "Menu: everything moves smoothly, pages are made ten times faster",
+     "Settings menu rebuilt: a Game page, grouped rows with choices in place, switches, Advanced apart, controller navigation; the question before the first start is gone (Auto until the player picks a mode)",
      "README: only Snapdragon and Exynos (Xclipse) phones are supported",
      "Galar Native 1.2.0: modes, Smooth motion, less heat and stutter, crash fixes",
      "README: the project is discontinued",
-     "Galar 1.1.16: local play that works, online play, play with friends over a VPN",
-     "Photo mode for Sword and Shield, .ips code patches, local play state-event fix",
-     "Automatic resolution stops at 70 % on Mali",
-     "Shared touch code: Legends Arceus' moves-only battle touch and Menu taps option",
-     "Edge smoothing, screenshot sharing and a Capture key, a Touch test, setup notices; Korean and Traditional Chinese"
+     "Galar 1.1.16: local play that works, online play, play with friends over a VPN"
     ]
    }
   ]
@@ -12295,21 +12308,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-25T09:52:12Z",
+  "pushed_at": "2026-12-25T18:17:15Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-25T09:38:21Z",
+    "last_commit": "2026-12-25T18:00:52Z",
     "subjects": [
-     "Merge fix/compute-pipe-fail-note into main（gate2）",
-     "Merge contrib/n06ody-libpack-vin-adapt into main（gate2）",
-     "随包管线：只有计算管线没编成时完成页也提示（补失败输出落盘的缺口）",
-     "Merge fix/buildcache-cap-fixed into main（gate2）",
-     "出包缓存上限固定 30 GiB：删掉 S2A_BUILD_CACHE_CAP_GB 开关",
-     "perf(android): LibPack 顶点输入 SPIR-V 类型原地适配",
-     "Merge take/pr3463 into main（gate2）",
-     "回放只读证明：补齐夹具与弱符号，修门禁红（含 #3463）"
+     "Merge fix/ctl-small-zero into main（gate2）",
+     "小控制区已用报 0：0.8.4 起 0x10 普遍阻断止血",
+     "Merge fix/android-plc-async-determ into main（gate2）",
+     "Merge fix/android-sparse-heap-acct into main（gate2）",
+     "fix(android-vk): 稀疏页堆 ma_sparse_delta 与 ma_tex_sparse_page 记同一本账，多解不下溢",
+     "管线缓存异步单测：派发不等写者改按行为判，去掉 5 ms 墙钟断言",
+     "Merge take/pr3532 into main（gate2）",
+     "Merge fix/dl-async-bindsparse into main（gate2）"
     ]
    }
   ]
@@ -12718,21 +12731,21 @@
   ]
  },
  "simipoB/Arceus-Native-Android": {
-  "pushed_at": "2026-12-24T23:23:49Z",
+  "pushed_at": "2026-12-25T17:41:51Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T23:23:47Z",
+    "last_commit": "2026-12-25T17:41:29Z",
     "subjects": [
+     "Arceus Native 1.2.1",
+     "Online rooms: a short connection drop no longer ends the session (the reconnection finishing at the wrong moment dropped everyone)",
+     "Menu: everything moves smoothly, pages are made ten times faster",
+     "Settings menu rebuilt: a Game page, grouped rows with choices in place, switches, Advanced apart, controller navigation; the question before the first start is gone (Auto until the player picks a mode)",
      "README: only Snapdragon and Exynos (Xclipse) phones are supported",
      "Arceus Native 1.2.0: look by touch, modes, 60 fps, less heat and stutter",
      "README: the project is discontinued",
-     "Arceus 1.1.16: local play, online play, play with friends over a VPN",
-     "Photo mode for Legends: Arceus, .ips code patches, local play state-event fix",
-     "Mali: automatic resolution stops at 70 %; smooth copy for scaled images",
-     "Battle touch picks moves only; a Menu taps option; other menus take no taps",
-     "Sword / Shield's helpers in this game too, Edge smoothing, a Touch test; Korean and Traditional Chinese"
+     "Arceus 1.1.16: local play, online play, play with friends over a VPN"
     ]
    }
   ]
@@ -13796,21 +13809,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-12-24T10:52:32Z",
+  "pushed_at": "2026-12-25T11:02:33Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T10:52:31Z",
+    "last_commit": "2026-12-25T11:02:32Z",
     "subjects": [
+     "chore: daily refresh 2026-12-25",
      "chore: daily refresh 2026-12-24",
      "chore: daily refresh 2026-12-23",
      "chore: daily refresh 2026-12-22",
      "chore: daily refresh 2026-12-21",
      "chore: daily refresh 2026-12-20",
      "chore: daily refresh 2026-12-19",
-     "chore: daily refresh 2026-12-18",
-     "chore: daily refresh 2026-12-17"
+     "chore: daily refresh 2026-12-18"
     ]
    }
   ]
