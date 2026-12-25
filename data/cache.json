@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-24T17:54:19Z",
+  "pushed_at": "2026-12-25T01:17:05Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T17:37:31Z",
+    "last_commit": "2026-12-25T00:52:18Z",
     "subjects": [
+     "nvn/textures: leave compressible padding out of upload tracking",
+     "gfx/nvn: run Q2 segment waits on REC_CMT_SEG cuts and post-present boundary",
+     "tools/prewarm: import inbox seed lists",
+     "games/0400617024E42000: add DYNASTY WARRIORS: ORIGINS (Switch 2) profile",
      "gfx/nvn: cache Q2 texture hazard keys and read generation on treg_t",
      "mac/pack_app: hide staging directories so Dock stacks see .app bundles",
      "host/memory: skip unneeded mincore walks and chunk guest-file scans",
-     "games/sword-shield: fix 60 fps battle, text, and input timing structurally",
-     "ios/pack: stamp DMTitleID from the profile's title_id",
-     "host/mac: open applet alerts on the game's display (PR #4390)",
-     "packing/nsp: use the prewarm list of the title being packed",
-     "packing/jit: show the captures left out of the JIT image (PR #4392)"
+     "games/sword-shield: fix 60 fps battle, text, and input timing structurally"
     ]
    }
   ]
@@ -1964,21 +1964,21 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-24T13:50:04Z",
+  "pushed_at": "2026-12-24T22:51:38Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T13:50:03Z",
+    "last_commit": "2026-12-24T22:51:37Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（235 个项目）",
      "chore: 自动同步 Star 地图（233 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（230 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
-     "chore: 自动同步 Star 地图（231 个项目）",
-     "docs: README 标题下增加在线浏览入口（GitHub Pages 可视化页面）"
+     "chore: 自动同步 Star 地图（231 个项目）"
     ]
    }
   ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-24T10:35:38Z",
+  "pushed_at": "2026-12-24T18:53:16Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T10:35:37Z",
+    "last_commit": "2026-12-24T18:53:15Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -10332,19 +10332,19 @@
   "branches": []
  },
  "Xc1Ym/LumaNX": {
-  "pushed_at": "2026-12-24T00:08:03Z",
+  "pushed_at": "2026-12-24T23:45:49Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T00:07:55Z",
+    "last_commit": "2026-12-24T23:45:40Z",
     "subjects": [
+     "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
      "Merge pull request #88 from aniceberg/codex/zstd-abi-87",
      "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
      "Preserve the Zstandard ABI filename for compressed RomFS mounts and verify it after relocation",
-     "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot"
     ]
@@ -10523,21 +10523,21 @@
   "branches": []
  },
  "Carter54git/Greates-Games-Decompilations-List": {
-  "pushed_at": "2026-12-23T18:53:39Z",
+  "pushed_at": "2026-12-24T20:17:19Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-23T18:53:37Z",
+    "last_commit": "2026-12-24T20:17:14Z",
     "subjects": [
+     "Update decomp catalog and latest additions for December 24",
      "Update game catalogs for December 23",
      "Update game catalogs for December 21",
      "Update game catalogs for December 20",
      "Update game catalogs for December 19",
      "Add PS2 racing recompilations and verified game ports",
      "Update game catalogs for December 18",
-     "Expand catalogs with verified web ports and recompilations",
-     "Update game catalogs for December 16"
+     "Expand catalogs with verified web ports and recompilations"
     ]
    }
   ]
@@ -11367,21 +11367,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-24T18:12:07Z",
+  "pushed_at": "2026-12-24T22:38:07Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-24T18:12:07Z",
+    "last_commit": "2026-12-24T22:38:07Z",
     "subjects": [
+     "Merge pull request #772 from TechnoOerba/pr/water-reflections",
      "Merge pull request #763 from WarpedEdge/feat/coop-three-four-players",
      "Merge pull request #769 from m90403/coop/skell-send-rule",
      "Merge master into coop/skell-send-rule",
+     "Water reflections: keep the sea dark blue up close",
      "Merge pull request #757 from TechnoOerba/pr/drop-russian",
      "Merge pull request #765 from TechnoOerba/pr/room-answers",
-     "Merge master into the room answers docs branch",
-     "Merge upstream master into the co-op players setting",
-     "Merge pull request #753 from m90403/coop/11b-riding"
+     "Merge master into the room answers docs branch"
     ]
    }
   ]
@@ -11896,21 +11896,21 @@
   ]
  },
  "simipoB/Galar-Native-Android": {
-  "pushed_at": "2026-12-20T18:33:56Z",
+  "pushed_at": "2026-12-24T23:23:47Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T08:58:57Z",
+    "last_commit": "2026-12-24T23:23:45Z",
     "subjects": [
+     "README: only Snapdragon and Exynos (Xclipse) phones are supported",
+     "Galar Native 1.2.0: modes, Smooth motion, less heat and stutter, crash fixes",
      "README: the project is discontinued",
      "Galar 1.1.16: local play that works, online play, play with friends over a VPN",
      "Photo mode for Sword and Shield, .ips code patches, local play state-event fix",
      "Automatic resolution stops at 70 % on Mali",
      "Shared touch code: Legends Arceus' moves-only battle touch and Menu taps option",
-     "Edge smoothing, screenshot sharing and a Capture key, a Touch test, setup notices; Korean and Traditional Chinese",
-     "Merge the public main (troubleshooting guide, README link) into Galar 1.1.14",
-     "README: a .nup dump (from a Switch 2 console) sets the game up too, without keys"
+     "Edge smoothing, screenshot sharing and a Capture key, a Touch test, setup notices; Korean and Traditional Chinese"
     ]
    }
   ]
@@ -12295,21 +12295,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-24T17:30:01Z",
+  "pushed_at": "2026-12-24T22:20:35Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T17:25:07Z",
+    "last_commit": "2026-12-24T22:12:06Z",
     "subjects": [
-     "Merge fix/pipe-faillog into main（gate2）",
-     "Merge take/pr3470 into main（gate2）",
-     "Merge fix/buildcache-cap into main（gate2）",
-     "Merge fix/darling248 into main（gate2）",
-     "fix(pack): 用 samefile 判断 sys.path 里的 pack 目录，修复大小写路径下出包失败（含 #3470）",
-     "Merge fix/anisette-err-log into main（gate2）",
-     "出包可重建缓存：总量上限再加固定 30 GiB，取比例与固定值小的",
-     "随包管线：没编成的每支 / 每对完整输出落盘，完成页和诊断包带上"
+     "Merge fix/combo-fact-reason-3515 into main（gate2）",
+     "Merge take/pr3417 into main（gate2）",
+     "Merge take/pr3433 into main（gate2）",
+     "Merge take/pr3502 into main（gate2）",
+     "nvn replay: 未绑 UBOP 回退只读零缓冲并拆分建表期贴图类型计数（含 #3502）",
+     "减少按需回写的重复范围扫描和分片通知锁等待，收回 0.8.4 的提交开销回退（含 #3433）",
+     "Merge contrib/n06ody-src-diag-bounds into main（gate2）",
+     "#3515 别名同步单测进独立档：同步校验带着色器访存启发，撤屏障负对照须报冒险"
     ]
    }
   ]
@@ -12718,21 +12718,21 @@
   ]
  },
  "simipoB/Arceus-Native-Android": {
-  "pushed_at": "2026-12-20T18:33:54Z",
+  "pushed_at": "2026-12-24T23:23:49Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-18T08:58:59Z",
+    "last_commit": "2026-12-24T23:23:47Z",
     "subjects": [
+     "README: only Snapdragon and Exynos (Xclipse) phones are supported",
+     "Arceus Native 1.2.0: look by touch, modes, 60 fps, less heat and stutter",
      "README: the project is discontinued",
      "Arceus 1.1.16: local play, online play, play with friends over a VPN",
      "Photo mode for Legends: Arceus, .ips code patches, local play state-event fix",
      "Mali: automatic resolution stops at 70 %; smooth copy for scaled images",
      "Battle touch picks moves only; a Menu taps option; other menus take no taps",
-     "Sword / Shield's helpers in this game too, Edge smoothing, a Touch test; Korean and Traditional Chinese",
-     "README: a .nup dump (from a Switch 2 console) sets the game up too, without keys",
-     "Setup: a .nup of another app's game is refused before it is unpacked"
+     "Sword / Shield's helpers in this game too, Edge smoothing, a Touch test; Korean and Traditional Chinese"
     ]
    }
   ]
@@ -13829,21 +13829,21 @@
   ]
  },
  "iceorange-dev/manosaba-mobile": {
-  "pushed_at": "2026-11-24T19:06:19Z",
+  "pushed_at": "2026-12-24T23:57:37Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-11-24T19:06:17Z",
+    "last_commit": "2026-12-24T23:57:35Z",
     "subjects": [
-     "Docs: the repository is manosaba-mobile",
-     "Docs: where the work stands after the slimming (330)",
-     "Plan batch 209: the widening leaves; the game stays at 16:9 (328)",
-     "Plan batch 208: the Mac's wide picture leaves (328)",
-     "Plan batch 207: code options, code caves and the host page leave the rewriter (328)",
-     "Plan batch 206: the RomFS overlay and the RomFS parts leave (328)",
-     "Plan batch 205: the translation thread leaves (328)",
-     "Plan batch 204: the virtual cores leave (328)"
+     "Plan and README: the rewritten code on the Redmi K100 Pro Max (332)",
+     "Plan: the job workers' fix measured on the iPhone Air (335)",
+     "Plan and README: the first trial and a trip to the background on the iPhone Air (332)",
+     "Plan batch 215: a sleep whose time had passed never ended: the game stood still on the phone (332)",
+     "Plan batch 214: the job workers sleep: a third of the CPU's watts left while the player reads (335)",
+     "Plan batch 213: five documents, one kind each, checked as the code is (334)",
+     "Plan batch 212: the linters' first findings (332)",
+     "Plan batch 211: less than a third of the code: one Metal backend, typed commands, smaller host, Android and tools (332)"
     ]
    }
   ]
@@ -14155,16 +14155,16 @@
   "branches": []
  },
  "thunderfireCN/livecontainer-sources": {
-  "pushed_at": "2026-12-24T03:21:54Z",
+  "pushed_at": "2026-12-24T18:55:46Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T03:21:54Z",
+    "last_commit": "2026-12-24T18:55:45Z",
     "subjects": [
      "chore: update sources from upstream releases",
-     "Add WQFiles to 实用工具 category",
      "chore: update sources from upstream releases",
+     "Add WQFiles to 实用工具 category",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
