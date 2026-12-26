@@ -1784,21 +1784,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-25T05:35:11Z",
+  "pushed_at": "2026-12-26T05:31:20Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-25T05:35:09Z",
+    "last_commit": "2026-12-26T05:31:18Z",
     "subjects": [
+     "radar 2026-12-26",
      "radar 2026-12-25",
      "radar 2026-12-24",
      "radar 2026-12-23",
      "radar 2026-12-22",
      "radar 2026-12-21",
      "radar 2026-12-20",
-     "radar 2026-12-19",
-     "radar 2026-12-18"
+     "radar 2026-12-19"
     ]
    }
   ]
@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-26T01:12:25Z",
+  "pushed_at": "2026-12-26T09:40:15Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-26T01:06:30Z",
+    "last_commit": "2026-12-26T09:40:00Z",
     "subjects": [
-     "packing/nsp: keep shader split and VK/GL caches for copied images (#4439)",
-     "ios/tests: keep the launcher check's files in the test's own folder (#4436)",
-     "host/hid: follow controller applet single mode in handheld mode (#4444)",
-     "host/tests: wire test pages via SYS_mlock under ASan and TSan in t_svc_memory",
-     "host/tests: count only the written pages after msync in t_svc_memory (#4456)",
-     "ios/touch: take swipes that cross the picture's edge (PR #4449)",
-     "tools/lint_c: report all compile errors and guard baseline updates (#4442)",
-     "host/thread: keep a thread's priority across guest yields (#4445)"
+     "nvn/pools: give several full-size texture pools their own IDs",
+     "nvn/texture: cut a view's layer count to the layers its texture has",
+     "tools/ue_malloc: recognize retab/retaa at function ends",
+     "nvn/tests: order t_upload_budget's staging fill before the copy",
+     "nvn/mtl: prune dead legacy lazy-clear, geo-pack, and idle-feedback paths",
+     "host/build: load game profiles at runtime with one universal dmhost",
+     "nvn/mtl: consolidate open-pass state and deferral hazard boundaries",
+     "gfx/nvn: remove DM_NVN_MTLQ2 second Metal 4 command queue"
     ]
    }
   ]
@@ -1924,21 +1924,21 @@
   ]
  },
  "HachiMiku39/pjdv_mega39s_ios": {
-  "pushed_at": "2026-12-25T14:53:42Z",
+  "pushed_at": "2026-12-26T05:32:31Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-25T14:53:41Z",
+    "last_commit": "2026-12-26T05:32:21Z",
     "subjects": [
+     "Enable signed Mac 0.3.0b10 updates and delta from build 9",
+     "Release 0.3.0b10 with extended song records, completion display and PV 1380 fixes",
+     "Explain feedback scope, demo content and moderation in all three issue forms",
+     "Add Chinese, English and Japanese issue forms for player feedback",
      "Enable verified Mac 0.3.0b9 updates and the build 8 delta",
      "Release 0.3.0b9 with selectable visual styles and expanded Metal warm-up",
      "Enable verified Mac 0.3.0b8 updates and the build 7 delta",
-     "Release 0.3.0b8 with direct GameBanana mod listing for iOS and Mac",
-     "Enable verified Mac 0.3.0b7 updates and the build 6 delta",
-     "Release 0.3.0b7 with Mac 4K output, adaptive note timing and renderer regression tests",
-     "Enable verified Mac 0.3.0b6 updates and the build 5 delta",
-     "Release 0.3.0b6 with iOS rendering optimizations, concurrency fixes and regression tests"
+     "Release 0.3.0b8 with direct GameBanana mod listing for iOS and Mac"
     ]
    }
   ]
@@ -1964,21 +1964,21 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-25T22:51:58Z",
+  "pushed_at": "2026-12-26T05:50:41Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-25T22:51:57Z",
+    "last_commit": "2026-12-26T05:50:39Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（238 个项目）",
      "chore: 自动同步 Star 地图（238 个项目）",
      "chore: 自动同步 Star 地图（238 个项目）",
      "chore: 自动同步 Star 地图（236 个项目）",
      "chore: 自动同步 Star 地图（235 个项目）",
      "chore: 自动同步 Star 地图（233 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
-     "chore: 自动同步 Star 地图（231 个项目）",
-     "chore: 自动同步 Star 地图（230 个项目）"
+     "chore: 自动同步 Star 地图（231 个项目）"
     ]
    }
   ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-25T18:47:18Z",
+  "pushed_at": "2026-12-26T01:17:45Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-25T18:47:17Z",
+    "last_commit": "2026-12-26T01:17:44Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -2294,17 +2294,18 @@
   ]
  },
  "XiongDax1a/d2r-mobile": {
-  "pushed_at": "2026-12-25T18:23:40Z",
+  "pushed_at": "2026-12-26T10:00:18Z",
   "branches": [
    {
     "branch": "main",
-    "ahead": 1,
-    "behind": 55,
+    "ahead": 2,
+    "behind": 0,
     "files": 1,
     "real_files": 0,
     "dirs": [],
-    "last_commit": "2026-12-25T18:23:39Z",
+    "last_commit": "2026-12-26T10:00:17Z",
     "subjects": [
+     "Merge branch 'jhaizhou-ops:main' into main",
      "Add scheduled upstream sync workflow"
     ]
    }
@@ -2968,7 +2969,7 @@
   "branches": []
  },
  "RaibowSky/d2r-mobile": {
-  "pushed_at": "2026-12-26T00:34:00Z",
+  "pushed_at": "2026-12-26T05:48:21Z",
   "branches": [
    {
     "branch": "android-port",
@@ -8866,7 +8867,7 @@
   ]
  },
  "JasonXZJ/d2r-mobile": {
-  "pushed_at": "2026-11-17T06:48:55Z",
+  "pushed_at": "2026-12-26T02:14:02Z",
   "branches": []
  },
  "guyuefangyuan/d2r-mobile": {
@@ -9584,21 +9585,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-22T02:54:42Z",
+  "pushed_at": "2026-12-26T08:33:17Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-20T11:03:16Z",
+    "last_commit": "2026-12-26T08:33:14Z",
     "subjects": [
+     "fix(mac): restore Increased Memory Limit entitlement during resign (#1994)",
+     "Fix iOS libc++ availability in Windows builds (#1988)",
+     "fix(ios): scale gameClip wrapper for shared-shell Picture Stretch (#1976)",
+     "feat(launcher): add select-all toggle checkbox to batch refresh summary (#1971)",
      "docs: update v1.5.5 release notes and changelogs for rc6 (#1968)",
      "fix(launcher): prefer RomFS.defaults.img when packing and cleaning shared-app archives (#1967)",
      "fix(mac): avoid unnecessary shader cache scans when opening the Manage menu (#1935)",
-     "Handle fragment-first GameMaker shader tables on Windows (#1951)",
-     "fix(ios): opt into MTL_HUD_ENABLED in shared shell only when Performance HUD is enabled (#1965)",
-     "docs(release): update v1.5.5 release notes and changelogs for rc5 (#1956)",
-     "fix(ios): unblock GL shell teardown deadlock and preserve active player across launches (#1955)",
-     "fix(ios): use single-icon native toolbar button for landscape view toggle (#1954)"
+     "Handle fragment-first GameMaker shader tables on Windows (#1951)"
     ]
    }
   ]
@@ -10631,21 +10632,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-24T01:46:33Z",
+  "pushed_at": "2026-12-26T02:55:44Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T01:46:11Z",
+    "last_commit": "2026-12-26T02:55:44Z",
     "subjects": [
+     "Merge pull request #848 from mamcjr/feat/code-cheats",
+     "Merge pull request #847 from mamcjr/fix/shadow-frustum-160",
+     "Cheat files: cheats that change the game's code work in Native mode (#846)",
+     "1.6.0: the view frustum follows a narrow Vert+ picture too (half-screen shadow at 16:10, #839)",
      "Merge pull request #837 from mamcjr/rel/0.9.2",
      "0.9.2-beta: version bump and READMEs",
      "Merge pull request #835 from mamcjr/fix/learned-window-pass",
-     "Learned memory windows are joined before a draw's pass opens, not inside it (#831)",
-     "Merge pull request #832 from mamcjr/rel/0.9.1",
-     "0.9.1-beta: version bump and READMEs",
-     "Merge pull request #830 from mamcjr/fix/map-open-animation",
-     "High frame rates: the GUI speed stays steady and never goes above 1 (map flash, #788)"
+     "Learned memory windows are joined before a draw's pass opens, not inside it (#831)"
     ]
    }
   ]
@@ -10847,7 +10848,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-25T18:06:08Z",
+  "pushed_at": "2026-12-26T06:42:27Z",
   "branches": [
    {
     "branch": "main",
@@ -11384,21 +11385,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-25T20:59:04Z",
+  "pushed_at": "2026-12-26T05:36:10Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-25T20:59:04Z",
+    "last_commit": "2026-12-26T05:36:09Z",
     "subjects": [
-     "Merge pull request #795 from m90403/coop/11b-review-points",
-     "Merge pull request #788 from m90403/coop/11f-ai-skell-events",
-     "Merge pull request #780 from WarpedEdge/creator-facial-hair-grid",
-     "Merge pull request #784 from WarpedEdge/cutscene-hair-fit",
-     "Merge pull request #798 from TechnoOerba/pr/settings-line-log",
-     "Merge pull request #794 from TechnoOerba/pr/contributor-notes",
-     "Merge pull request #792 from TechnoOerba/pr/mod-answers",
-     "Merge pull request #791 from TechnoOerba/pr/suite-prepare"
+     "Merge pull request #805 from TechnoOerba/pr/fight-lab",
+     "Merge pull request #804 from TechnoOerba/pr/plan-soul-challenges",
+     "Merge pull request #785 from HK47196/pr/totk-runtime-cleanup",
+     "Merge pull request #800 from TechnoOerba/pr/savegen-chapter-states",
+     "Merge pull request #813 from TechnoOerba/pr/docs-installing-a-mod",
+     "Merge pull request #787 from HK47196/pr/cutscene-motion-expiry",
+     "Merge pull request #783 from m90403/coop/11c-hangar",
+     "Merge pull request #807 from m90403/coop/battles-owner-leaves"
     ]
    }
   ]
@@ -12312,21 +12313,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-25T19:34:53Z",
+  "pushed_at": "2026-12-26T10:08:59Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-25T19:15:32Z",
+    "last_commit": "2026-12-26T09:55:24Z",
     "subjects": [
-     "Merge fix/android-libpack-bad-count-dedup into main（gate2）",
-     "出包预编「不可用」按程序身份计数：首遇并行重复标同一程序只算一次",
-     "Merge take/pr3481 into main（gate2）",
-     "单测 t_rp_xqueue：信号后直接读事件内存空转，由 present 冲刷放行（含 #3481）",
-     "跨队列：CPU 事件信号不在打信号的线程上回放，留给下一次提交 / 冲刷点（含 #3481）",
-     "回放层跨队列：停靠读数，每 300 帧一行（含 #3481）",
-     "回放层跨队列：保存 / 恢复时间戳报告前判指针（含 #3481）",
-     "t_rp_xqueue：补门禁结论行（含 #3481）"
+     "Merge fix/xq-test-owed2 into main（gate2）",
+     "单测 t_rp_xqueue：等欠栅栏的线程照 nvnSyncWait 处理「有信号待放行」",
+     "Merge fix/vattr-probe-fence-limit into main（gate2）",
+     "安卓顶点缩放格式探针：围栏时限改具名常量，测试夹具给宽，补慢围栏单测",
+     "Merge apple/d5eap-wg-trycatch into main（gate2）",
+     "门禁第五处红根修：run_pause_wait 脚本接入弱放行",
+     "Merge fix/fit-blackpage into main（gate2）",
+     "满屏判据：黑底页不当黑带（内沿列有内容的行不到一半）"
     ]
    }
   ]
