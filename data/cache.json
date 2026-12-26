@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-25T18:46:56Z",
+  "pushed_at": "2026-12-26T01:12:25Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-25T18:38:54Z",
+    "last_commit": "2026-12-26T01:06:30Z",
     "subjects": [
-     "host/fpslock: search only main's file image for Frostbite",
-     "nvn/allocator: order cross-queue allocator fallbacks and keep coalescing within pool",
-     "games/0400CE0025D42000: add EA SPORTS FC 27 (Switch 2) profile",
-     "nvn/draw: key indirect-count masks by index and support signed range strides",
-     "gfx/nvn: search only the other side for a compressed-alias pair (#4455)",
-     "nvn/replay: check SBUFU addresses against deferred updates (PR #4454)",
-     "nvn/tex: resolve a texture ID over untracked storage at every lookup",
-     "nvn/allocator: gate reuse on real feedback and separate Q1 pool"
+     "packing/nsp: keep shader split and VK/GL caches for copied images (#4439)",
+     "ios/tests: keep the launcher check's files in the test's own folder (#4436)",
+     "host/hid: follow controller applet single mode in handheld mode (#4444)",
+     "host/tests: wire test pages via SYS_mlock under ASan and TSan in t_svc_memory",
+     "host/tests: count only the written pages after msync in t_svc_memory (#4456)",
+     "ios/touch: take swipes that cross the picture's edge (PR #4449)",
+     "tools/lint_c: report all compile errors and guard baseline updates (#4442)",
+     "host/thread: keep a thread's priority across guest yields (#4445)"
     ]
    }
   ]
@@ -1964,21 +1964,21 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-25T13:43:50Z",
+  "pushed_at": "2026-12-25T22:51:58Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-25T13:43:49Z",
+    "last_commit": "2026-12-25T22:51:57Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（238 个项目）",
      "chore: 自动同步 Star 地图（238 个项目）",
      "chore: 自动同步 Star 地图（236 个项目）",
      "chore: 自动同步 Star 地图（235 个项目）",
      "chore: 自动同步 Star 地图（233 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）",
-     "chore: 自动同步 Star 地图（230 个项目）",
-     "chore: 自动同步 Star 地图（231 个项目）"
+     "chore: 自动同步 Star 地图（230 个项目）"
     ]
    }
   ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-25T10:44:35Z",
+  "pushed_at": "2026-12-25T18:47:18Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-25T10:44:34Z",
+    "last_commit": "2026-12-25T18:47:17Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -2968,12 +2968,12 @@
   "branches": []
  },
  "RaibowSky/d2r-mobile": {
-  "pushed_at": "2026-10-21T05:56:20Z",
+  "pushed_at": "2026-12-26T00:34:00Z",
   "branches": [
    {
     "branch": "android-port",
     "ahead": 26,
-    "behind": 15,
+    "behind": 199,
     "files": 300,
     "real_files": 287,
     "dirs": [
@@ -3002,7 +3002,7 @@
    {
     "branch": "codex/android-measured-optimizations",
     "ahead": 10,
-    "behind": 15,
+    "behind": 199,
     "files": 123,
     "real_files": 113,
     "dirs": [
@@ -3027,7 +3027,7 @@
    {
     "branch": "codex/ipad-texture-refresh",
     "ahead": 31,
-    "behind": 15,
+    "behind": 199,
     "files": 252,
     "real_files": 239,
     "dirs": [
@@ -3057,7 +3057,7 @@
    {
     "branch": "codex/touchable-ipad-build",
     "ahead": 31,
-    "behind": 15,
+    "behind": 199,
     "files": 252,
     "real_files": 238,
     "dirs": [
@@ -3087,7 +3087,7 @@
    {
     "branch": "cursor/neutral-android-labels-d653",
     "ahead": 25,
-    "behind": 15,
+    "behind": 199,
     "files": 300,
     "real_files": 287,
     "dirs": [
@@ -3116,7 +3116,7 @@
    {
     "branch": "cursor/neutral-ipad-labels-d653",
     "ahead": 26,
-    "behind": 15,
+    "behind": 199,
     "files": 247,
     "real_files": 234,
     "dirs": [
@@ -3146,7 +3146,7 @@
    {
     "branch": "cursor/neutral-project-readme-d653",
     "ahead": 15,
-    "behind": 15,
+    "behind": 199,
     "files": 132,
     "real_files": 120,
     "dirs": [
@@ -3176,7 +3176,7 @@
    {
     "branch": "cursor/update-android-display-name-5ee8",
     "ahead": 25,
-    "behind": 15,
+    "behind": 199,
     "files": 300,
     "real_files": 287,
     "dirs": [
@@ -3205,7 +3205,7 @@
    {
     "branch": "cursor/update-ipad-display-name-5ee8",
     "ahead": 26,
-    "behind": 15,
+    "behind": 199,
     "files": 247,
     "real_files": 234,
     "dirs": [
@@ -3235,7 +3235,7 @@
    {
     "branch": "cursor/update-readme-wording-5ee8",
     "ahead": 15,
-    "behind": 15,
+    "behind": 199,
     "files": 132,
     "real_files": 120,
     "dirs": [
@@ -3263,9 +3263,13 @@
     ]
    },
    {
+    "branch": "ios-keyboard-probe",
+    "unrelated": true
+   },
+   {
     "branch": "ipad-port",
     "ahead": 30,
-    "behind": 15,
+    "behind": 199,
     "files": 250,
     "real_files": 237,
     "dirs": [
@@ -3295,7 +3299,7 @@
    {
     "branch": "main",
     "ahead": 16,
-    "behind": 15,
+    "behind": 199,
     "files": 132,
     "real_files": 120,
     "dirs": [
@@ -4224,21 +4228,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-25T12:22:36Z",
+  "pushed_at": "2026-12-25T21:59:44Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-25T11:57:09Z",
+    "last_commit": "2026-12-25T20:22:29Z",
     "subjects": [
-     "fix: edge smoothing's log says when a frame had a second scene",
-     "test: TMNT's inventory names the shared gfx_retired.h",
-     "fix: edge smoothing gives back every texture it replaces, and takes one scene a frame",
-     "fix: Zelda cheats write to the game's heap only once the world is entered",
-     "fix: Kirby and the Forgotten Land: a geometry shader no longer ends the game",
-     "fix: Luigi's Mansion 3: its H.264 movies play instead of ending the game",
-     "chore: shader rows that came in while the 2026-12-23 round was marked",
-     "test: a busy Mac no longer fails the check that crash reports are written one at a time"
+     "fix(mods): a Breath of the Wild screen made for another version no longer ends the game at its start (reports 1738-1740)",
+     "fix(botw): a failed add-on extraction says what hactool said (reports 957-960)",
+     "fix(tmnt): the app is packaged without a pipeline archive when Metal's tool fails (reports 1181, 1496-1498, 1532)",
+     "fix(odyssey): a card image, or a base file with an older update, joins with the update given (reports 975-979, 1196, 1197)",
+     "fix(launcher): Dread, Echoes of Wisdom and Smash say before the build that the Metal compiler is missing",
+     "fix(pipelines): a pipeline Metal does not build no longer ends the packaging or is tried on every dispatch",
+     "fix(packaging): a failed update merge says which file and layer did not verify",
+     "fix(mods): a mod's file larger than the game's gets its size in the resource table"
     ]
    }
   ]
@@ -10345,20 +10349,20 @@
   "branches": []
  },
  "Xc1Ym/LumaNX": {
-  "pushed_at": "2026-12-24T23:45:49Z",
+  "pushed_at": "2026-12-25T23:37:04Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T23:45:40Z",
+    "last_commit": "2026-12-25T23:36:54Z",
     "subjects": [
+     "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
      "Merge pull request #88 from aniceberg/codex/zstd-abi-87",
      "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
      "Preserve the Zstandard ABI filename for compressed RomFS mounts and verify it after relocation",
-     "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot"
     ]
    }
@@ -10536,21 +10540,21 @@
   "branches": []
  },
  "Carter54git/Greates-Games-Decompilations-List": {
-  "pushed_at": "2026-12-24T20:17:19Z",
+  "pushed_at": "2026-12-25T20:50:22Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T20:17:14Z",
+    "last_commit": "2026-12-25T20:50:19Z",
     "subjects": [
+     "Update decomp catalog and latest additions for December 25",
      "Update decomp catalog and latest additions for December 24",
      "Update game catalogs for December 23",
      "Update game catalogs for December 21",
      "Update game catalogs for December 20",
      "Update game catalogs for December 19",
      "Add PS2 racing recompilations and verified game ports",
-     "Update game catalogs for December 18",
-     "Expand catalogs with verified web ports and recompilations"
+     "Update game catalogs for December 18"
     ]
    }
   ]
@@ -11380,21 +11384,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-25T10:33:08Z",
+  "pushed_at": "2026-12-25T20:59:04Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-25T10:33:07Z",
+    "last_commit": "2026-12-25T20:59:04Z",
     "subjects": [
-     "Merge pull request #786 from m90403/coop/11e-companion-skells",
-     "Merge pull request #777 from WarpedEdge/beard-mod-speed",
-     "Merge pull request #775 from m90403/coop/11d-fight-rows",
-     "Merge pull request #772 from TechnoOerba/pr/water-reflections",
-     "Merge pull request #763 from WarpedEdge/feat/coop-three-four-players",
-     "Add the changelog entry.",
-     "Merge pull request #769 from m90403/coop/skell-send-rule",
-     "Describe the companions' Skells on the other games."
+     "Merge pull request #795 from m90403/coop/11b-review-points",
+     "Merge pull request #788 from m90403/coop/11f-ai-skell-events",
+     "Merge pull request #780 from WarpedEdge/creator-facial-hair-grid",
+     "Merge pull request #784 from WarpedEdge/cutscene-hair-fit",
+     "Merge pull request #798 from TechnoOerba/pr/settings-line-log",
+     "Merge pull request #794 from TechnoOerba/pr/contributor-notes",
+     "Merge pull request #792 from TechnoOerba/pr/mod-answers",
+     "Merge pull request #791 from TechnoOerba/pr/suite-prepare"
     ]
    }
   ]
@@ -12308,21 +12312,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-25T18:17:15Z",
+  "pushed_at": "2026-12-25T19:34:53Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-25T18:00:52Z",
+    "last_commit": "2026-12-25T19:15:32Z",
     "subjects": [
-     "Merge fix/ctl-small-zero into main（gate2）",
-     "小控制区已用报 0：0.8.4 起 0x10 普遍阻断止血",
-     "Merge fix/android-plc-async-determ into main（gate2）",
-     "Merge fix/android-sparse-heap-acct into main（gate2）",
-     "fix(android-vk): 稀疏页堆 ma_sparse_delta 与 ma_tex_sparse_page 记同一本账，多解不下溢",
-     "管线缓存异步单测：派发不等写者改按行为判，去掉 5 ms 墙钟断言",
-     "Merge take/pr3532 into main（gate2）",
-     "Merge fix/dl-async-bindsparse into main（gate2）"
+     "Merge fix/android-libpack-bad-count-dedup into main（gate2）",
+     "出包预编「不可用」按程序身份计数：首遇并行重复标同一程序只算一次",
+     "Merge take/pr3481 into main（gate2）",
+     "单测 t_rp_xqueue：信号后直接读事件内存空转，由 present 冲刷放行（含 #3481）",
+     "跨队列：CPU 事件信号不在打信号的线程上回放，留给下一次提交 / 冲刷点（含 #3481）",
+     "回放层跨队列：停靠读数，每 300 帧一行（含 #3481）",
+     "回放层跨队列：保存 / 恢复时间戳报告前判指针（含 #3481）",
+     "t_rp_xqueue：补门禁结论行（含 #3481）"
     ]
    }
   ]
