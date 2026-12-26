@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-26T09:40:15Z",
+  "pushed_at": "2026-12-26T17:38:37Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-26T09:40:00Z",
+    "last_commit": "2026-12-26T17:38:35Z",
     "subjects": [
-     "nvn/pools: give several full-size texture pools their own IDs",
-     "nvn/texture: cut a view's layer count to the layers its texture has",
-     "tools/ue_malloc: recognize retab/retaa at function ends",
-     "nvn/tests: order t_upload_budget's staging fill before the copy",
-     "nvn/mtl: prune dead legacy lazy-clear, geo-pack, and idle-feedback paths",
-     "host/build: load game profiles at runtime with one universal dmhost",
-     "nvn/mtl: consolidate open-pass state and deferral hazard boundaries",
-     "gfx/nvn: remove DM_NVN_MTLQ2 second Metal 4 command queue"
+     "nvn/ubd: detect deferred-write conflicts by physical backing",
+     "gfx/nvn: end the pass before a pre-fragment read of its own target",
+     "host/audio: quiesce consumer before OutputStream purge and AudioOut flush",
+     "games/040062C02722A000: add Super Meat Boy 3D (Switch 2) profile",
+     "host/save-sync: bind sync history to destination and shared app ID",
+     "nvn/shaders: compact shader metadata, defer c1 slices, and drop unused argument encoders",
+     "gfx/nvn: unify resource ownership and residency retirement in own_res_t",
+     "nvn/draw: check exact backing ranges in mdx_note_update"
     ]
    }
   ]
@@ -1964,20 +1964,20 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-26T05:50:41Z",
+  "pushed_at": "2026-12-26T12:59:05Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-26T05:50:39Z",
+    "last_commit": "2026-12-26T12:59:04Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（239 个项目）",
      "chore: 自动同步 Star 地图（238 个项目）",
      "chore: 自动同步 Star 地图（238 个项目）",
      "chore: 自动同步 Star 地图（238 个项目）",
      "chore: 自动同步 Star 地图（236 个项目）",
      "chore: 自动同步 Star 地图（235 个项目）",
      "chore: 自动同步 Star 地图（233 个项目）",
-     "chore: 自动同步 Star 地图（231 个项目）",
      "chore: 自动同步 Star 地图（231 个项目）"
     ]
    }
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-26T01:17:45Z",
+  "pushed_at": "2026-12-26T10:14:05Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-26T01:17:44Z",
+    "last_commit": "2026-12-26T10:14:04Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -2070,7 +2070,7 @@
   "branches": []
  },
  "humfz2000-ai/d2r-mobile": {
-  "pushed_at": "2026-11-22T14:53:11Z",
+  "pushed_at": "2026-12-26T15:19:32Z",
   "branches": []
  },
  "zlinoliver/d2r-mobile": {
@@ -4229,21 +4229,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-25T21:59:44Z",
+  "pushed_at": "2026-12-26T15:25:11Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-25T20:22:29Z",
+    "last_commit": "2026-12-26T14:29:24Z",
     "subjects": [
+     "fix(build): a folder macOS keeps from the build is named, with where to allow it (reports 1775, 1785, 1786, 1789)",
+     "fix(build): a Breath of the Wild card image without add-on content builds, and a failed step's ERROR line says why",
+     "fix(botw2): a package that holds its own module registration builds and starts (reports 1771, 1842-1864, #2644)",
+     "Merge PR #2647: centre the ellipsis in TOTK Chinese text with generated Noto fonts",
+     "fix(fonts): align the standard Noto ellipsis with the baseline expected by TOTK",
      "fix(mods): a Breath of the Wild screen made for another version no longer ends the game at its start (reports 1738-1740)",
      "fix(botw): a failed add-on extraction says what hactool said (reports 957-960)",
-     "fix(tmnt): the app is packaged without a pipeline archive when Metal's tool fails (reports 1181, 1496-1498, 1532)",
-     "fix(odyssey): a card image, or a base file with an older update, joins with the update given (reports 975-979, 1196, 1197)",
-     "fix(launcher): Dread, Echoes of Wisdom and Smash say before the build that the Metal compiler is missing",
-     "fix(pipelines): a pipeline Metal does not build no longer ends the packaging or is tried on every dispatch",
-     "fix(packaging): a failed update merge says which file and layer did not verify",
-     "fix(mods): a mod's file larger than the game's gets its size in the resource table"
+     "fix(tmnt): the app is packaged without a pipeline archive when Metal's tool fails (reports 1181, 1496-1498, 1532)"
     ]
    }
   ]
@@ -9585,21 +9585,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-26T08:33:17Z",
+  "pushed_at": "2026-12-26T17:40:40Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-26T08:33:14Z",
+    "last_commit": "2026-12-26T17:40:38Z",
     "subjects": [
+     "fix(win): guard ctypes.CDLL(None) for upstream macOS APFS helpers (#1998)",
+     "chore(release): prepare v1.5.6 docs, version bump, changelog, and release notes (#1997)",
+     "engine: bump upstream pin to 60ee926e97d1 and retire 7 redundant patches (#1996)",
      "fix(mac): restore Increased Memory Limit entitlement during resign (#1994)",
      "Fix iOS libc++ availability in Windows builds (#1988)",
      "fix(ios): scale gameClip wrapper for shared-shell Picture Stretch (#1976)",
      "feat(launcher): add select-all toggle checkbox to batch refresh summary (#1971)",
-     "docs: update v1.5.5 release notes and changelogs for rc6 (#1968)",
-     "fix(launcher): prefer RomFS.defaults.img when packing and cleaning shared-app archives (#1967)",
-     "fix(mac): avoid unnecessary shader cache scans when opening the Manage menu (#1935)",
-     "Handle fragment-first GameMaker shader tables on Windows (#1951)"
+     "docs: update v1.5.5 release notes and changelogs for rc6 (#1968)"
     ]
    }
   ]
@@ -10848,7 +10848,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-26T06:42:27Z",
+  "pushed_at": "2026-12-26T13:22:03Z",
   "branches": [
    {
     "branch": "main",
@@ -12313,21 +12313,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-26T10:08:59Z",
+  "pushed_at": "2026-12-26T17:00:51Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-26T09:55:24Z",
+    "last_commit": "2026-12-26T16:42:00Z",
     "subjects": [
-     "Merge fix/xq-test-owed2 into main（gate2）",
-     "单测 t_rp_xqueue：等欠栅栏的线程照 nvnSyncWait 处理「有信号待放行」",
-     "Merge fix/vattr-probe-fence-limit into main（gate2）",
-     "安卓顶点缩放格式探针：围栏时限改具名常量，测试夹具给宽，补慢围栏单测",
-     "Merge apple/d5eap-wg-trycatch into main（gate2）",
-     "门禁第五处红根修：run_pause_wait 脚本接入弱放行",
-     "Merge fix/fit-blackpage into main（gate2）",
-     "满屏判据：黑底页不当黑带（内沿列有内容的行不到一半）"
+     "Merge fix/hostlog-key-names into main（gate2）",
+     "宿主日志里不是密钥的键改名，诊断脱敏不再抹掉着色器键",
+     "Merge fix/diag-export-speed into main（gate2）",
+     "诊断 manifest 记分段计时与最慢 5 份文件",
+     "诊断导出提速：Windows 每份文件少开两次、脱敏收尾不再逐字符",
+     "Merge fix/diag-impactor-login into main（gate2）",
+     "fix(diag): 打包顺序按定因价值排，时限用完时先丢任务记录",
+     "fix(diag): 诊断包先收 Impactor 登录记录尾部和 anisette-v3-url，不受打包时限"
     ]
    }
   ]
@@ -13814,21 +13814,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-12-25T11:02:33Z",
+  "pushed_at": "2026-12-26T10:31:55Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-25T11:02:32Z",
+    "last_commit": "2026-12-26T10:31:54Z",
     "subjects": [
+     "chore: daily refresh 2026-12-26",
      "chore: daily refresh 2026-12-25",
      "chore: daily refresh 2026-12-24",
      "chore: daily refresh 2026-12-23",
      "chore: daily refresh 2026-12-22",
      "chore: daily refresh 2026-12-21",
      "chore: daily refresh 2026-12-20",
-     "chore: daily refresh 2026-12-19",
-     "chore: daily refresh 2026-12-18"
+     "chore: daily refresh 2026-12-19"
     ]
    }
   ]
