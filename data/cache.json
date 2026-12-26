@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-26T17:38:37Z",
+  "pushed_at": "2026-12-26T18:10:30Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-26T17:38:35Z",
+    "last_commit": "2026-12-26T17:47:33Z",
     "subjects": [
+     "mac/input: derive Mac focus state and restore it when the quit prompt closes",
      "nvn/ubd: detect deferred-write conflicts by physical backing",
      "gfx/nvn: end the pass before a pre-fragment read of its own target",
      "host/audio: quiesce consumer before OutputStream purge and AudioOut flush",
      "games/040062C02722A000: add Super Meat Boy 3D (Switch 2) profile",
      "host/save-sync: bind sync history to destination and shared app ID",
      "nvn/shaders: compact shader metadata, defer c1 slices, and drop unused argument encoders",
-     "gfx/nvn: unify resource ownership and residency retirement in own_res_t",
-     "nvn/draw: check exact backing ranges in mdx_note_update"
+     "gfx/nvn: unify resource ownership and residency retirement in own_res_t"
     ]
    }
   ]
@@ -1964,21 +1964,21 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-26T12:59:05Z",
+  "pushed_at": "2026-12-26T21:47:28Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-26T12:59:04Z",
+    "last_commit": "2026-12-26T21:47:26Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（239 个项目）",
      "chore: 自动同步 Star 地图（239 个项目）",
      "chore: 自动同步 Star 地图（238 个项目）",
      "chore: 自动同步 Star 地图（238 个项目）",
      "chore: 自动同步 Star 地图（238 个项目）",
      "chore: 自动同步 Star 地图（236 个项目）",
      "chore: 自动同步 Star 地图（235 个项目）",
-     "chore: 自动同步 Star 地图（233 个项目）",
-     "chore: 自动同步 Star 地图（231 个项目）"
+     "chore: 自动同步 Star 地图（233 个项目）"
     ]
    }
   ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-26T10:14:05Z",
+  "pushed_at": "2026-12-26T17:43:44Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-26T10:14:04Z",
+    "last_commit": "2026-12-26T17:43:43Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -9585,21 +9585,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-26T17:40:40Z",
+  "pushed_at": "2026-12-26T21:33:11Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-26T17:40:38Z",
+    "last_commit": "2026-12-26T21:33:01Z",
     "subjects": [
+     "docs: record #1998 and #1999 in v1.5.6 release notes and changelogs (#2000)",
+     "fix(ios): fix NVN shell teardown sentinel crash and Picture Stretch layout/exclusivity (#1999)",
      "fix(win): guard ctypes.CDLL(None) for upstream macOS APFS helpers (#1998)",
      "chore(release): prepare v1.5.6 docs, version bump, changelog, and release notes (#1997)",
      "engine: bump upstream pin to 60ee926e97d1 and retire 7 redundant patches (#1996)",
      "fix(mac): restore Increased Memory Limit entitlement during resign (#1994)",
      "Fix iOS libc++ availability in Windows builds (#1988)",
-     "fix(ios): scale gameClip wrapper for shared-shell Picture Stretch (#1976)",
-     "feat(launcher): add select-all toggle checkbox to batch refresh summary (#1971)",
-     "docs: update v1.5.5 release notes and changelogs for rc6 (#1968)"
+     "fix(ios): scale gameClip wrapper for shared-shell Picture Stretch (#1976)"
     ]
    }
   ]
@@ -10541,21 +10541,21 @@
   "branches": []
  },
  "Carter54git/Greates-Games-Decompilations-List": {
-  "pushed_at": "2026-12-25T20:50:22Z",
+  "pushed_at": "2026-12-26T19:01:07Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-25T20:50:19Z",
+    "last_commit": "2026-12-26T19:01:04Z",
     "subjects": [
+     "Update decomp catalog for December 26",
      "Update decomp catalog and latest additions for December 25",
      "Update decomp catalog and latest additions for December 24",
      "Update game catalogs for December 23",
      "Update game catalogs for December 21",
      "Update game catalogs for December 20",
      "Update game catalogs for December 19",
-     "Add PS2 racing recompilations and verified game ports",
-     "Update game catalogs for December 18"
+     "Add PS2 racing recompilations and verified game ports"
     ]
    }
   ]
@@ -10848,7 +10848,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-26T13:22:03Z",
+  "pushed_at": "2026-12-26T19:06:06Z",
   "branches": [
    {
     "branch": "main",
@@ -11385,21 +11385,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-26T05:36:10Z",
+  "pushed_at": "2026-12-26T21:54:51Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-26T05:36:09Z",
+    "last_commit": "2026-12-26T21:54:51Z",
     "subjects": [
-     "Merge pull request #805 from TechnoOerba/pr/fight-lab",
-     "Merge pull request #804 from TechnoOerba/pr/plan-soul-challenges",
-     "Merge pull request #785 from HK47196/pr/totk-runtime-cleanup",
-     "Merge pull request #800 from TechnoOerba/pr/savegen-chapter-states",
-     "Merge pull request #813 from TechnoOerba/pr/docs-installing-a-mod",
-     "Merge pull request #787 from HK47196/pr/cutscene-motion-expiry",
-     "Merge pull request #783 from m90403/coop/11c-hangar",
-     "Merge pull request #807 from m90403/coop/battles-owner-leaves"
+     "Merge pull request #820 from TechnoOerba/pr/avatar-hooks",
+     "Merge pull request #817 from ShannoonRuaaa/codex/repeatable-mod-chance",
+     "Merge pull request #814 from ShannoonRuaaa/codex/linux-host-sdl",
+     "Merge pull request #837 from TechnoOerba/pr/setup-launcher-folders",
+     "Merge pull request #839 from TechnoOerba/pr/tested-systems",
+     "Add the changelog entry of the early install folders",
+     "Say what players see in the changelog lines of #801 and #802",
+     "Merge pull request #808 from WarpedEdge/feat/coop-room-restart"
     ]
    }
   ]
@@ -12313,21 +12313,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-26T17:00:51Z",
+  "pushed_at": "2026-12-26T21:56:54Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-26T16:42:00Z",
+    "last_commit": "2026-12-26T21:44:34Z",
     "subjects": [
-     "Merge fix/hostlog-key-names into main（gate2）",
-     "宿主日志里不是密钥的键改名，诊断脱敏不再抹掉着色器键",
-     "Merge fix/diag-export-speed into main（gate2）",
-     "诊断 manifest 记分段计时与最慢 5 份文件",
-     "诊断导出提速：Windows 每份文件少开两次、脱敏收尾不再逐字符",
-     "Merge fix/diag-impactor-login into main（gate2）",
-     "fix(diag): 打包顺序按定因价值排，时限用完时先丢任务记录",
-     "fix(diag): 诊断包先收 Impactor 登录记录尾部和 anisette-v3-url，不受打包时限"
+     "Merge fix/login-refused-wording into main（gate2）",
+     "Merge fix/vk-mode-wiring into main（gate2）",
+     "苹果拒收登录（5xx / -29004）的失败卡改成如实说法：和密码对不对无关，隔 10 分钟以上再试",
+     "安卓 Vulkan：run.sh 的模式全部接上门禁；变异锚点统一过 tools/mutate.py need()",
+     "Merge fix/key-pymod-resolve into main（gate2）",
+     "门禁键：按 Python 模块查找规则把 PYTHONPATH / sys.path 引进的目录并进键",
+     "Merge fix/tests-shadow-lint into main（gate2）",
+     "扫描：按模块名跑仓根单测时被同名 tests 包遮住就报红"
     ]
    }
   ]
@@ -14173,17 +14173,17 @@
   "branches": []
  },
  "thunderfireCN/livecontainer-sources": {
-  "pushed_at": "2026-12-24T18:55:46Z",
+  "pushed_at": "2026-12-26T18:56:00Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T18:55:45Z",
+    "last_commit": "2026-12-26T18:55:59Z",
     "subjects": [
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
-     "Add WQFiles to 实用工具 category",
      "chore: update sources from upstream releases",
+     "Add WQFiles to 实用工具 category",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
