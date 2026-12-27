@@ -1784,21 +1784,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-26T05:31:20Z",
+  "pushed_at": "2026-12-27T05:19:32Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-26T05:31:18Z",
+    "last_commit": "2026-12-27T05:19:30Z",
     "subjects": [
+     "radar 2026-12-27",
      "radar 2026-12-26",
      "radar 2026-12-25",
      "radar 2026-12-24",
      "radar 2026-12-23",
      "radar 2026-12-22",
      "radar 2026-12-21",
-     "radar 2026-12-20",
-     "radar 2026-12-19"
+     "radar 2026-12-20"
     ]
    }
   ]
@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-26T18:10:30Z",
+  "pushed_at": "2026-12-27T05:07:08Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-26T17:47:33Z",
+    "last_commit": "2026-12-27T05:01:06Z",
     "subjects": [
-     "mac/input: derive Mac focus state and restore it when the quit prompt closes",
-     "nvn/ubd: detect deferred-write conflicts by physical backing",
-     "gfx/nvn: end the pass before a pre-fragment read of its own target",
-     "host/audio: quiesce consumer before OutputStream purge and AudioOut flush",
-     "games/040062C02722A000: add Super Meat Boy 3D (Switch 2) profile",
-     "host/save-sync: bind sync history to destination and shared app ID",
-     "nvn/shaders: compact shader metadata, defer c1 slices, and drop unused argument encoders",
-     "gfx/nvn: unify resource ownership and residency retirement in own_res_t"
+     "gfx/shaders: wrap discard-before-loop with convergent ops in simd_all (#4513)",
+     "games/040078001CCF6000: add STREET FIGHTER 6 (Switch 2) profile and RE Engine SDF layout",
+     "host/hid: keep a split Joy-Con's npad when controllers come and go",
+     "host/movie: end the stream's size and format at Stop, not only at Reset (PR #4521)",
+     "host/thread: keep another loop's clock wait out of the followed one",
+     "opengl: submit a query's open command buffer when it is polled (PR #4535)",
+     "host/net: settle a network request asked only by IsNetworkAvailable (PR #4526)",
+     "nvn/fstep: number presents across windows as Metal does (PR #4522)"
     ]
    }
   ]
@@ -1964,21 +1964,21 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-26T21:47:28Z",
+  "pushed_at": "2026-12-27T05:42:01Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-26T21:47:26Z",
+    "last_commit": "2026-12-27T05:42:00Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（240 个项目）",
      "chore: 自动同步 Star 地图（239 个项目）",
      "chore: 自动同步 Star 地图（239 个项目）",
      "chore: 自动同步 Star 地图（238 个项目）",
      "chore: 自动同步 Star 地图（238 个项目）",
      "chore: 自动同步 Star 地图（238 个项目）",
      "chore: 自动同步 Star 地图（236 个项目）",
-     "chore: 自动同步 Star 地图（235 个项目）",
-     "chore: 自动同步 Star 地图（233 个项目）"
+     "chore: 自动同步 Star 地图（235 个项目）"
     ]
    }
   ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-26T17:43:44Z",
+  "pushed_at": "2026-12-26T21:59:13Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-26T17:43:43Z",
+    "last_commit": "2026-12-26T21:59:12Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4229,21 +4229,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-26T15:25:11Z",
+  "pushed_at": "2026-12-27T02:13:05Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-26T14:29:24Z",
+    "last_commit": "2026-12-27T02:12:12Z",
     "subjects": [
-     "fix(build): a folder macOS keeps from the build is named, with where to allow it (reports 1775, 1785, 1786, 1789)",
-     "fix(build): a Breath of the Wild card image without add-on content builds, and a failed step's ERROR line says why",
-     "fix(botw2): a package that holds its own module registration builds and starts (reports 1771, 1842-1864, #2644)",
-     "Merge PR #2647: centre the ellipsis in TOTK Chinese text with generated Noto fonts",
-     "fix(fonts): align the standard Noto ellipsis with the baseline expected by TOTK",
-     "fix(mods): a Breath of the Wild screen made for another version no longer ends the game at its start (reports 1738-1740)",
-     "fix(botw): a failed add-on extraction says what hactool said (reports 957-960)",
-     "fix(tmnt): the app is packaged without a pipeline archive when Metal's tool fails (reports 1181, 1496-1498, 1532)"
+     "fix(oot): frame interpolation no longer drops a third of the frames while Link stands still",
+     "fix(nvn): a captured game frame is made off the GPU feedback queue (after PR #2651)",
+     "fix(totk): plugin packets have one format, and the NS2 field-of-view probe is back (after PR #2648)",
+     "Merge PR #2648: feat(totk): add opt-in native subsdk runtime for SW1 1.4.3 on macOS",
+     "Merge PR #2651: fix: capture HDR game frames directly as dual-metadata Ultra HDR JPEGs",
+     "Merge PR #2653: perf(oot): compute dispatches without a memory range follow the game's barriers (revives #2469)",
+     "Merge PR #2655: fix(nvn): interpolation shows both pictures of every pair, and 40+40 evenly on ProMotion",
+     "fix(nvn): MetalFX interpolation shows both pictures of every pair, and 40+40 evenly on ProMotion"
     ]
    }
   ]
@@ -9585,21 +9585,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-26T21:33:11Z",
+  "pushed_at": "2026-12-26T22:52:35Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-26T21:33:01Z",
+    "last_commit": "2026-12-26T22:52:33Z",
     "subjects": [
+     "docs: refresh all 6 READMEs and 754/82 hero banners for v1.5.6 (#2002)",
      "docs: record #1998 and #1999 in v1.5.6 release notes and changelogs (#2000)",
      "fix(ios): fix NVN shell teardown sentinel crash and Picture Stretch layout/exclusivity (#1999)",
      "fix(win): guard ctypes.CDLL(None) for upstream macOS APFS helpers (#1998)",
      "chore(release): prepare v1.5.6 docs, version bump, changelog, and release notes (#1997)",
      "engine: bump upstream pin to 60ee926e97d1 and retire 7 redundant patches (#1996)",
      "fix(mac): restore Increased Memory Limit entitlement during resign (#1994)",
-     "Fix iOS libc++ availability in Windows builds (#1988)",
-     "fix(ios): scale gameClip wrapper for shared-shell Picture Stretch (#1976)"
+     "Fix iOS libc++ availability in Windows builds (#1988)"
     ]
    }
   ]
@@ -11385,21 +11385,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-26T21:54:51Z",
+  "pushed_at": "2026-12-27T02:26:29Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-26T21:54:51Z",
+    "last_commit": "2026-12-27T02:26:29Z",
     "subjects": [
-     "Merge pull request #820 from TechnoOerba/pr/avatar-hooks",
-     "Merge pull request #817 from ShannoonRuaaa/codex/repeatable-mod-chance",
-     "Merge pull request #814 from ShannoonRuaaa/codex/linux-host-sdl",
-     "Merge pull request #837 from TechnoOerba/pr/setup-launcher-folders",
-     "Merge pull request #839 from TechnoOerba/pr/tested-systems",
-     "Add the changelog entry of the early install folders",
-     "Say what players see in the changelog lines of #801 and #802",
-     "Merge pull request #808 from WarpedEdge/feat/coop-room-restart"
+     "Merge pull request #811 from WarpedEdge/beard-fit-values",
+     "Merge pull request #806 from WarpedEdge/hair-fit-values",
+     "Merge pull request #828 from TechnoOerba/pr/catalog-card",
+     "Merge pull request #826 from TechnoOerba/pr/setup-lua-archive",
+     "Merge upstream/master into beard-fit-values",
+     "Merge upstream/master into hair-fit-values",
+     "Merge pull request #831 from TechnoOerba/pr/catalog-tables",
+     "Let the newest model claim its head without values and stay quiet about gone models"
     ]
    }
   ]
@@ -12313,21 +12313,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-26T21:56:54Z",
+  "pushed_at": "2026-12-27T05:15:29Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-26T21:44:34Z",
+    "last_commit": "2026-12-27T04:43:15Z",
     "subjects": [
-     "Merge fix/login-refused-wording into main（gate2）",
-     "Merge fix/vk-mode-wiring into main（gate2）",
-     "苹果拒收登录（5xx / -29004）的失败卡改成如实说法：和密码对不对无关，隔 10 分钟以上再试",
-     "安卓 Vulkan：run.sh 的模式全部接上门禁；变异锚点统一过 tools/mutate.py need()",
-     "Merge fix/key-pymod-resolve into main（gate2）",
-     "门禁键：按 Python 模块查找规则把 PYTHONPATH / sys.path 引进的目录并进键",
-     "Merge fix/tests-shadow-lint into main（gate2）",
-     "扫描：按模块名跑仓根单测时被同名 tests 包遮住就报红"
+     "Merge take/pr3569 into main（gate2）",
+     "fix(widen): 复用网格布局时逐笔检查共享投影，覆盖改绑和恢复",
+     "Merge take/pr3547 into main（gate2）",
+     "perf(nvn): 只对近期全零的写入尝试整块零值复核，普通检查沿用主线",
+     "Merge fix/identity-not-signed-in into main（gate2）",
+     "交签名身份时没登录 Apple ID：报「没登录」，不再引导去 AltStore 导出证书（D-WE4X）",
+     "Merge fix/jobs-tests-main-at-end into main（gate2）",
+     "pack/jobs 单测：17 份文件的 unittest.main() 入口挪到文件末尾"
     ]
    }
   ]
