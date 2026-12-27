@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-27T13:29:47Z",
+  "pushed_at": "2026-12-27T17:37:16Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-27T13:21:46Z",
+    "last_commit": "2026-12-27T17:31:08Z",
     "subjects": [
-     "host/arm32: separate font and movie memory, reuse ended thread memory (#4537)",
-     "gfx/nvn: end off-g_cb encoders locally without mutating replay-thread state (#4543)",
-     "host/hid: hook GetMouseState(MouseState*, const MouseHandle&) (#4542)",
-     "nvn/host: fix multi-queue frame regression, add NVN2 push patching, skip unchanged gmem_map rebuilds, and gate busy-GPU pass splits",
-     "nvn/owner: prune idle unheld buffer textures and batch-compact sharing cells (#4523)",
-     "games/0400BB80271AE000: add Dragon's Dogma 2: Dark Arisen (Switch 2) profile",
-     "gfx/nvn: elide unread/fullscreen loads, index sparse maps, reuse NVN2 arg blocks",
-     "tools/patches: avoid Python 3.14 memoryview.index in Sword/Shield locator"
+     "gfx/nvn: run 0.5 s drawn-over render-target sweep at 75% residency",
+     "nvn/pso: write Mac pipeline archives without their shader bitcode (#4541)",
+     "gfx/nvn: accelerate nn::ndve movie U-Net with Winograd F(2x2,3x3) (#4545)",
+     "ci/tests: compile unrun GPU tests at -O0, cap ccache, install unicorn, and fix flaky tests (#4429)",
+     "packing/shaders: translate shaders in RomFS mod folders (PR #4443)",
+     "nvn: report the queue usage counters and accept SetComputeEnable (#4547)",
+     "packing/survey: name the largest files of an unknown format",
+     "nvn/textures: share IMAGE and CPU-visible resolution families (PR #4548)"
     ]
    }
   ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-27T05:56:15Z",
+  "pushed_at": "2026-12-27T13:31:21Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-27T05:56:14Z",
+    "last_commit": "2026-12-27T13:31:21Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4229,21 +4229,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-27T13:08:11Z",
+  "pushed_at": "2026-12-27T18:14:13Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-27T12:42:44Z",
+    "last_commit": "2026-12-27T18:00:40Z",
     "subjects": [
+     "fix(totk): the BotW 1.9.0 durability cheat leaves felled trunks alone (#2652)",
      "feat(totk): Breath of the Wild 1.9.0 gets its own cheat: equipment never wears out (#2652)",
      "fix(totk): a blueprint imports into a history whose entries share one number (#2634)",
      "test(runtime): the profiler test lets a thread short of a core lead with its sleep (CI 52083950744)",
      "fix: a check ended by a signal is asked again; a shader update reads the app's own seed manifest (site reports 1968, 1970, 1971)",
      "fix: a broken pipe no longer ends the game; add-on extraction, git downloads and two build errors (site reports 1902-1942)",
      "fix(oot): frame interpolation no longer drops a third of the frames while Link stands still",
-     "fix(nvn): a captured game frame is made off the GPU feedback queue (after PR #2651)",
-     "fix(totk): plugin packets have one format, and the NS2 field-of-view probe is back (after PR #2648)"
+     "fix(nvn): a captured game frame is made off the GPU feedback queue (after PR #2651)"
     ]
    }
   ]
@@ -9585,21 +9585,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-27T08:14:25Z",
+  "pushed_at": "2026-12-27T18:27:40Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-27T07:43:22Z",
+    "last_commit": "2026-12-27T16:28:42Z",
     "subjects": [
+     "docs: update v1.5.7 release notes and changelogs for rc2 (#2020)",
+     "fix(cheats): bake 16 KB RX tail caves and separate unbaked from safety-blocked (#2019)",
+     "fix(mac): restore iOS cheat fast-bake entry and seed+.img rebuild (#2015) (#2018)",
+     "chore: prepare v1.5.7 hotfix version and release notes (#2009)",
      "fix(win): wrap ctypes.CDLL as callable instead of subclassing (#2006) (#2007)",
      "docs: refresh all 6 READMEs and 754/82 hero banners for v1.5.6 (#2002)",
      "docs: record #1998 and #1999 in v1.5.6 release notes and changelogs (#2000)",
-     "fix(ios): fix NVN shell teardown sentinel crash and Picture Stretch layout/exclusivity (#1999)",
-     "fix(win): guard ctypes.CDLL(None) for upstream macOS APFS helpers (#1998)",
-     "chore(release): prepare v1.5.6 docs, version bump, changelog, and release notes (#1997)",
-     "engine: bump upstream pin to 60ee926e97d1 and retire 7 redundant patches (#1996)",
-     "fix(mac): restore Increased Memory Limit entitlement during resign (#1994)"
+     "fix(ios): fix NVN shell teardown sentinel crash and Picture Stretch layout/exclusivity (#1999)"
     ]
    }
   ]
@@ -10848,7 +10848,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-27T12:59:46Z",
+  "pushed_at": "2026-12-27T15:54:52Z",
   "branches": [
    {
     "branch": "main",
@@ -11385,21 +11385,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-27T11:34:53Z",
+  "pushed_at": "2026-12-27T19:35:29Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-27T02:26:29Z",
+    "last_commit": "2026-12-27T19:35:28Z",
     "subjects": [
-     "Merge pull request #811 from WarpedEdge/beard-fit-values",
-     "Merge pull request #806 from WarpedEdge/hair-fit-values",
-     "Merge pull request #828 from TechnoOerba/pr/catalog-card",
-     "Merge pull request #826 from TechnoOerba/pr/setup-lua-archive",
-     "Merge upstream/master into beard-fit-values",
-     "Merge upstream/master into hair-fit-values",
-     "Merge pull request #831 from TechnoOerba/pr/catalog-tables",
-     "Let the newest model claim its head without values and stay quiet about gone models"
+     "Merge pull request #868 from WarpedEdge/beard-newgame-picks",
+     "Merge pull request #861 from WarpedEdge/feat/coop-join-fight",
+     "Merge pull request #860 from TechnoOerba/pr/wasm-made-by-game",
+     "Merge pull request #859 from TechnoOerba/pr/sim-online-wording",
+     "Merge pull request #853 from TechnoOerba/pr/updater-deck-page",
+     "Merge pull request #849 from TechnoOerba/pr/answer-sums",
+     "Merge pull request #845 from TechnoOerba/pr/default-keys",
+     "Merge pull request #850 from TechnoOerba/pr/menu-key-crash"
     ]
    }
   ]
@@ -11914,21 +11914,21 @@
   ]
  },
  "simipoB/Galar-Native-Android": {
-  "pushed_at": "2026-12-27T07:52:55Z",
+  "pushed_at": "2026-12-27T15:43:11Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-27T07:52:22Z",
+    "last_commit": "2026-12-27T12:36:08Z",
     "subjects": [
+     "Version 1.2.3: README",
+     "720p draws the 3D at 720 lines instead of shrinking only the window; Xclipse: 16-bit shader maths and the GPU texture converter off (#473)",
      "BUG CAPTURE button at the top right of the game: one tap records ten seconds",
      "The issue page is open again: README and guides say so",
      "Record a bug: ten seconds of play written into the debug report, issues open again",
      "Galar Native 1.2.1",
      "Online rooms: a short connection drop no longer ends the raid (the reconnection finishing at the wrong moment dropped everyone)",
-     "Menu: everything moves smoothly, pages are made ten times faster",
-     "Settings menu rebuilt: a Game page, grouped rows with choices in place, switches, Advanced apart, controller navigation; the question before the first start is gone (Auto until the player picks a mode)",
-     "README: only Snapdragon and Exynos (Xclipse) phones are supported"
+     "Menu: everything moves smoothly, pages are made ten times faster"
     ]
    }
   ]
@@ -12313,21 +12313,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-27T12:06:31Z",
+  "pushed_at": "2026-12-27T19:45:35Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-27T11:59:48Z",
+    "last_commit": "2026-12-27T19:34:12Z",
     "subjects": [
-     "Merge ns2dump-tmp-1227 into main（gate2）",
-     "出包：Switch 2 导出目录转换前清残留目录时去掉只读再删，删不掉就报红点名，不再吞成 FileExistsError",
-     "Merge take/pr3569 into main（gate2）",
-     "fix(widen): 复用网格布局时逐笔检查共享投影，覆盖改绑和恢复",
-     "Merge take/pr3547 into main（gate2）",
-     "perf(nvn): 只对近期全零的写入尝试整块零值复核，普通检查沿用主线",
-     "Merge fix/identity-not-signed-in into main（gate2）",
-     "交签名身份时没登录 Apple ID：报「没登录」，不再引导去 AltStore 导出证书（D-WE4X）"
+     "Merge take/pr3572 into main（gate2）",
+     "fix(nvn): 落地按页保护成缺省 + 大池按冲突按需双镜像，修植被/树隔帧闪（#3545）",
+     "Merge fix/c907-wait-deadline into main（gate2）",
+     "Merge fix/sim-tiers-sys-python into main（gate2）",
+     "C907 局中写盘节流用例：写盘慢于 1 秒误报连红——等待改「写完即返回、60 秒兜底」，慢写盘注入钉住",
+     "Merge fix/gldboot-minsigstksz-2 into main（gate2）",
+     "安卓出包：内核没给 AT_MINSIGSTKSZ 时不把 0 传给 glibc（华为麒麟出包第一步 Python 退出 139）",
+     "模拟机型档：建 profiles 层查模块和建层统一用 /usr/bin/python3，不跟 PATH 走"
     ]
    }
   ]
