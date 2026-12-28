@@ -1784,21 +1784,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-27T05:19:32Z",
+  "pushed_at": "2026-12-28T05:50:46Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-27T05:19:30Z",
+    "last_commit": "2026-12-28T05:50:44Z",
     "subjects": [
+     "radar 2026-12-28",
      "radar 2026-12-27",
      "radar 2026-12-26",
      "radar 2026-12-25",
      "radar 2026-12-24",
      "radar 2026-12-23",
      "radar 2026-12-22",
-     "radar 2026-12-21",
-     "radar 2026-12-20"
+     "radar 2026-12-21"
     ]
    }
   ]
@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-28T01:09:15Z",
+  "pushed_at": "2026-12-28T11:40:37Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-28T01:01:45Z",
+    "last_commit": "2026-12-28T11:32:23Z",
     "subjects": [
-     "games/totk: share ScreenPicker lifetime fix with Switch 2 Edition (#4558)",
-     "packing/nup: build a game from separate NUPs and changed-files updates (#4554)",
-     "packing/ipa: deflate large files in blocks on all cores (#4539)",
-     "host/tests: wait for audio playback before simulating a stall",
-     "games/0100BAB01113A000: add Neon Abyss 1.0.7 profile",
-     "nvn/rt: port Indiana Jones with RT VFTs, memory fixes, and sparse IB",
-     "gfx/nvn: skip OS-incompatible archives in Metal 4 admission",
-     "host/net: support offline IPv4 loopback TCP and unwrap SDK 21 socket tags (#4557)"
+     "nvn/log: mark packaged-texture dirty misses as not checked when DM_NVN_DIRTYCHECK is off (#4597)",
+     "packing/nsp: check the heap again after a boot that stopped early (#4598)",
+     "nvn/mtl: split block-row gsb_temp_dst bands and isolate transient residency set",
+     "host/hid: drop presses made before a player is read (PR #4593)",
+     "host/arm32: hold a suspended 32-bit game's threads",
+     "host/movie: no late reads of a closed session, no late input after Reset",
+     "nvn/pso: trim pipeline archives with layer-writing vertex shaders (#4595)",
+     "nvn/pass: guard elided attachment loads and fix pass-end lookahead (PR #4602)"
     ]
    }
   ]
@@ -1964,19 +1964,19 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-27T22:14:48Z",
+  "pushed_at": "2026-12-28T06:25:56Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-27T22:14:47Z",
+    "last_commit": "2026-12-28T06:25:54Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（240 个项目）",
      "chore: 自动同步 Star 地图（239 个项目）",
      "chore: 自动同步 Star 地图（239 个项目）",
-     "chore: 自动同步 Star 地图（238 个项目）",
      "chore: 自动同步 Star 地图（238 个项目）",
      "chore: 自动同步 Star 地图（238 个项目）"
     ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-27T19:51:45Z",
+  "pushed_at": "2026-12-28T01:17:55Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-27T19:51:44Z",
+    "last_commit": "2026-12-28T01:17:54Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -9585,7 +9585,7 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-27T18:27:40Z",
+  "pushed_at": "2026-12-28T11:41:01Z",
   "branches": [
    {
     "branch": "main",
@@ -10350,21 +10350,21 @@
   "branches": []
  },
  "Xc1Ym/LumaNX": {
-  "pushed_at": "2026-12-25T23:37:04Z",
+  "pushed_at": "2026-12-28T05:46:23Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-25T23:36:54Z",
+    "last_commit": "2026-12-28T05:46:12Z",
     "subjects": [
      "chore: sync tested nxnative snapshot",
+     "Merge pull request #89 from Xc1Ym/codex/fix-nxnative-fullscreen-observer",
+     "fix: support both directory and layered nxnative NUP packers",
+     "fix: restore nxnative sync after macOS fullscreen and focus changes",
      "chore: sync tested nxnative snapshot",
      "chore: sync tested nxnative snapshot",
-     "Merge pull request #88 from aniceberg/codex/zstd-abi-87",
      "chore: sync tested nxnative snapshot",
-     "chore: sync tested nxnative snapshot",
-     "Preserve the Zstandard ABI filename for compressed RomFS mounts and verify it after relocation",
-     "chore: sync tested nxnative snapshot"
+     "Merge pull request #88 from aniceberg/codex/zstd-abi-87"
     ]
    }
   ]
@@ -10632,21 +10632,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-28T00:34:27Z",
+  "pushed_at": "2026-12-28T08:28:19Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-26T02:55:44Z",
+    "last_commit": "2026-12-28T08:28:19Z",
     "subjects": [
-     "Merge pull request #848 from mamcjr/feat/code-cheats",
-     "Merge pull request #847 from mamcjr/fix/shadow-frustum-160",
-     "Cheat files: cheats that change the game's code work in Native mode (#846)",
-     "1.6.0: the view frustum follows a narrow Vert+ picture too (half-screen shadow at 16:10, #839)",
-     "Merge pull request #837 from mamcjr/rel/0.9.2",
-     "0.9.2-beta: version bump and READMEs",
-     "Merge pull request #835 from mamcjr/fix/learned-window-pass",
-     "Learned memory windows are joined before a draw's pass opens, not inside it (#831)"
+     "Merge pull request #861 from mamcjr/fix/shader-pack-space",
+     "Shader pack: a fifth of the space, no repeated preparation, and the keys the game asks with",
+     "Merge pull request #852 from Propinbo/feat/bulk-1-shaders-packs-mali-rp",
+     "Merge pull request #858 from mamcjr/fix/pipeline-cache-limit",
+     "Merge pull request #860 from mamcjr/fix/power-30fps",
+     "Merge pull request #859 from mamcjr/feat/menu-time-log",
+     "Frame rate 20 / 30: the GPU clock floor's On works as Auto, and the window asks for 60 Hz",
+     "Merge fix/pipeline-cache-limit (#858) into feat/bulk-1-shaders-packs-mali-rp (#852)"
     ]
    }
   ]
@@ -10848,7 +10848,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-27T15:54:52Z",
+  "pushed_at": "2026-12-28T10:43:42Z",
   "branches": [
    {
     "branch": "main",
@@ -11385,21 +11385,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-27T23:23:35Z",
+  "pushed_at": "2026-12-28T08:21:56Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-27T23:23:34Z",
+    "last_commit": "2026-12-28T07:56:04Z",
     "subjects": [
-     "Merge pull request #857 from TechnoOerba/pr/savegen-shop-gear",
-     "Merge pull request #865 from WarpedEdge/facial-hair-feature",
-     "Merge pull request #463 from TechnoOerba/pr/so-load-prompt",
-     "Merge pull request #876 from TechnoOerba/pr/wasm-test-wait",
-     "Changelog for #876",
-     "Merge pull request #852 from TechnoOerba/pr/savegen-fn-layouts",
-     "Merge pull request #873 from TechnoOerba/pr/savegen-gates",
-     "Give a wasm_make test run longer than its own waits"
+     "Merge pull request #895 from TechnoOerba/pr/ci-split",
+     "Merge pull request #851 from TechnoOerba/pr/whatsnew-way-back",
+     "Changelog for #895",
+     "Merge pull request #875 from TechnoOerba/pr/avatar-hair-others",
+     "Run the co-op checks' builds side by side",
+     "Share the tests that run alone out over several runners",
+     "Merge pull request #888 from TechnoOerba/pr/folder-text-turns",
+     "Changelog for #888"
     ]
    }
   ]
@@ -11914,21 +11914,21 @@
   ]
  },
  "simipoB/Galar-Native-Android": {
-  "pushed_at": "2026-12-27T15:43:11Z",
+  "pushed_at": "2026-12-28T02:13:40Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-27T12:36:08Z",
+    "last_commit": "2026-12-28T02:12:03Z",
     "subjects": [
+     "Version 1.2.4: README",
+     "Sword / Shield: the game's own 30 in the stadiums you walk in, so the crowd no longer jumps (#475)",
      "Version 1.2.3: README",
      "720p draws the 3D at 720 lines instead of shrinking only the window; Xclipse: 16-bit shader maths and the GPU texture converter off (#473)",
      "BUG CAPTURE button at the top right of the game: one tap records ten seconds",
      "The issue page is open again: README and guides say so",
      "Record a bug: ten seconds of play written into the debug report, issues open again",
-     "Galar Native 1.2.1",
-     "Online rooms: a short connection drop no longer ends the raid (the reconnection finishing at the wrong moment dropped everyone)",
-     "Menu: everything moves smoothly, pages are made ten times faster"
+     "Galar Native 1.2.1"
     ]
    }
   ]
@@ -12313,21 +12313,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-27T19:57:32Z",
+  "pushed_at": "2026-12-28T11:30:06Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-27T19:49:38Z",
+    "last_commit": "2026-12-28T11:06:07Z",
     "subjects": [
-     "Merge lazy-edge-1227 into main（gate2）",
-     "Merge take/pr3572 into main（gate2）",
-     "fix(nvn): 落地按页保护成缺省 + 大池按冲突按需双镜像，修植被/树隔帧闪（#3545）",
-     "单测：lazy_try 多传池存储长度后，补上两处单测的调用",
-     "单测 ⑳：两臂各用一个池对象",
-     "按读落回：陷阱的整页不许伸出池存储",
-     "Merge fix/c907-wait-deadline into main（gate2）",
-     "Merge fix/sim-tiers-sys-python into main（gate2）"
+     "Merge fix/library-trash into main（gate2）",
+     "删除游戏 / 清缓存：锁内挪进回收站后作业就结束，真删交后台；启动时把被杀的任务记录标成中断",
+     "Merge fix/vk-part-main-tally-1228 into main（gate2）",
+     "vk run.sh 默认档收尾打分母行：主套件跑没跑、独立夹具共几个 / 跑几个 / 跳过几个",
+     "Merge fix/add-game-busy into main（gate2）",
+     "Windows 启动器：游戏库在忙时「添加游戏」不再灰掉或点了没反应，说清在等哪个任务、可以取消",
+     "Merge bgtask-prefix-1227 into main（gate2）",
+     "手机出包：系统不给后台继续时退回前台继续，出包页提示别切走"
     ]
    }
   ]
@@ -13499,12 +13499,12 @@
   ]
  },
  "AIshihzong/awesome-switch-recomp": {
-  "pushed_at": "2026-12-21T10:32:54Z",
+  "pushed_at": "2026-12-28T11:28:25Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-21T10:32:53Z",
+    "last_commit": "2026-12-28T11:28:25Z",
     "subjects": [
      "Refresh star counts",
      "Refresh star counts",
@@ -13513,7 +13513,7 @@
      "Refresh star counts",
      "Refresh star counts",
      "Refresh star counts",
-     "Awesome Switch Recomp: first edition, 60 projects"
+     "Refresh star counts"
     ]
    }
   ]
@@ -14129,21 +14129,21 @@
   ]
  },
  "diablo2org/D2-MCP": {
-  "pushed_at": "2026-12-24T16:16:24Z",
+  "pushed_at": "2026-12-28T02:17:28Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T16:16:22Z",
+    "last_commit": "2026-12-28T02:17:26Z",
     "subjects": [
+     "Code sources: a copy made for other folders than the ones served now is updated when the server starts, so the toolkit's knowledge/reference/ pages reach existing copies (asked by Meanski in DM)",
+     "d2rai-toolkit moves to debd3ab (16 December): 1.09d and 1.13c against D2R, save editing, charged items and more, with its full pages in knowledge/reference/. A moved pin is now fetched when the server starts, instead of leaving the source out until the next daily refresh (asked by Meanski in DM)",
      "d2hausos and d2history cover 1.10: the v1.10 branch joins the versions for search_code, read_code and compare_versions (asked by Meanski)",
      "GitHub Actions: run the tests on every pull request and push, and deploy mcp.diablo2.org after a push to main that changes the server, then check its health and tool list. Needs the Actions secret FLY_API_TOKEN (asked by Meanski)",
      "Review fixes for PRs #8 to #12 (asked by Meanski in the Phrozen Keep)",
      "Merge pull request #12 from Nugwa628: Docs: add ready-to-use d2-mcp agent skill (SKILL.md)",
      "Merge pull request #11 from Nugwa628: Sprites: add cof_to_png composite animation renderer",
-     "Merge pull request #10 from Nugwa628: Maps: add inspect_ds1 and inspect_dt1 tool group",
-     "Merge pull request #9 from Nugwa628: Crash log: add analyze_crash_log tool group",
-     "Merge pull request #8 from Nugwa628: Archives: add mpq_stat and mpq_grep tools"
+     "Merge pull request #10 from Nugwa628: Maps: add inspect_ds1 and inspect_dt1 tool group"
     ]
    }
   ]
@@ -14173,18 +14173,18 @@
   "branches": []
  },
  "thunderfireCN/livecontainer-sources": {
-  "pushed_at": "2026-12-26T18:56:00Z",
+  "pushed_at": "2026-12-28T06:23:25Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-26T18:55:59Z",
+    "last_commit": "2026-12-28T06:23:24Z",
     "subjects": [
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
-     "Add WQFiles to 实用工具 category",
      "chore: update sources from upstream releases",
+     "Add WQFiles to 实用工具 category",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases"
@@ -14244,7 +14244,7 @@
   "branches": []
  },
  "Link-248/asterwake": {
-  "pushed_at": "2026-12-22T14:58:37Z",
+  "pushed_at": "2026-12-28T04:22:22Z",
   "branches": [
    {
     "branch": "main",
