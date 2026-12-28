@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-27T17:37:16Z",
+  "pushed_at": "2026-12-28T01:09:15Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-27T17:31:08Z",
+    "last_commit": "2026-12-28T01:01:45Z",
     "subjects": [
-     "gfx/nvn: run 0.5 s drawn-over render-target sweep at 75% residency",
-     "nvn/pso: write Mac pipeline archives without their shader bitcode (#4541)",
-     "gfx/nvn: accelerate nn::ndve movie U-Net with Winograd F(2x2,3x3) (#4545)",
-     "ci/tests: compile unrun GPU tests at -O0, cap ccache, install unicorn, and fix flaky tests (#4429)",
-     "packing/shaders: translate shaders in RomFS mod folders (PR #4443)",
-     "nvn: report the queue usage counters and accept SetComputeEnable (#4547)",
-     "packing/survey: name the largest files of an unknown format",
-     "nvn/textures: share IMAGE and CPU-visible resolution families (PR #4548)"
+     "games/totk: share ScreenPicker lifetime fix with Switch 2 Edition (#4558)",
+     "packing/nup: build a game from separate NUPs and changed-files updates (#4554)",
+     "packing/ipa: deflate large files in blocks on all cores (#4539)",
+     "host/tests: wait for audio playback before simulating a stall",
+     "games/0100BAB01113A000: add Neon Abyss 1.0.7 profile",
+     "nvn/rt: port Indiana Jones with RT VFTs, memory fixes, and sparse IB",
+     "gfx/nvn: skip OS-incompatible archives in Metal 4 admission",
+     "host/net: support offline IPv4 loopback TCP and unwrap SDK 21 socket tags (#4557)"
     ]
    }
   ]
@@ -1964,21 +1964,21 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-27T13:13:26Z",
+  "pushed_at": "2026-12-27T22:14:48Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-27T13:13:25Z",
+    "last_commit": "2026-12-27T22:14:47Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（240 个项目）",
      "chore: 自动同步 Star 地图（239 个项目）",
      "chore: 自动同步 Star 地图（239 个项目）",
      "chore: 自动同步 Star 地图（238 个项目）",
      "chore: 自动同步 Star 地图（238 个项目）",
-     "chore: 自动同步 Star 地图（238 个项目）",
-     "chore: 自动同步 Star 地图（236 个项目）"
+     "chore: 自动同步 Star 地图（238 个项目）"
     ]
    }
   ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-27T13:31:21Z",
+  "pushed_at": "2026-12-27T19:51:45Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-27T13:31:21Z",
+    "last_commit": "2026-12-27T19:51:44Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -10541,21 +10541,21 @@
   "branches": []
  },
  "Carter54git/Greates-Games-Decompilations-List": {
-  "pushed_at": "2026-12-26T19:01:07Z",
+  "pushed_at": "2026-12-27T19:56:12Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-26T19:01:04Z",
+    "last_commit": "2026-12-27T19:56:10Z",
     "subjects": [
+     "Add December 27 projects, restore missing catalog entries and reconcile totals",
      "Update decomp catalog for December 26",
      "Update decomp catalog and latest additions for December 25",
      "Update decomp catalog and latest additions for December 24",
      "Update game catalogs for December 23",
      "Update game catalogs for December 21",
      "Update game catalogs for December 20",
-     "Update game catalogs for December 19",
-     "Add PS2 racing recompilations and verified game ports"
+     "Update game catalogs for December 19"
     ]
    }
   ]
@@ -10632,7 +10632,7 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-27T11:35:37Z",
+  "pushed_at": "2026-12-28T00:34:27Z",
   "branches": [
    {
     "branch": "main",
@@ -11385,21 +11385,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-27T19:35:29Z",
+  "pushed_at": "2026-12-27T23:23:35Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-27T19:35:28Z",
+    "last_commit": "2026-12-27T23:23:34Z",
     "subjects": [
-     "Merge pull request #868 from WarpedEdge/beard-newgame-picks",
-     "Merge pull request #861 from WarpedEdge/feat/coop-join-fight",
-     "Merge pull request #860 from TechnoOerba/pr/wasm-made-by-game",
-     "Merge pull request #859 from TechnoOerba/pr/sim-online-wording",
-     "Merge pull request #853 from TechnoOerba/pr/updater-deck-page",
-     "Merge pull request #849 from TechnoOerba/pr/answer-sums",
-     "Merge pull request #845 from TechnoOerba/pr/default-keys",
-     "Merge pull request #850 from TechnoOerba/pr/menu-key-crash"
+     "Merge pull request #857 from TechnoOerba/pr/savegen-shop-gear",
+     "Merge pull request #865 from WarpedEdge/facial-hair-feature",
+     "Merge pull request #463 from TechnoOerba/pr/so-load-prompt",
+     "Merge pull request #876 from TechnoOerba/pr/wasm-test-wait",
+     "Changelog for #876",
+     "Merge pull request #852 from TechnoOerba/pr/savegen-fn-layouts",
+     "Merge pull request #873 from TechnoOerba/pr/savegen-gates",
+     "Give a wasm_make test run longer than its own waits"
     ]
    }
   ]
@@ -11746,21 +11746,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-24T14:38:14Z",
+  "pushed_at": "2026-12-27T20:43:09Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-24T14:38:14Z",
+    "last_commit": "2026-12-27T20:43:09Z",
     "subjects": [
+     "Merge pull request #456 from ShannoonRuaaa/codex/retain-window-resizes",
+     "Discard retired Vulkan swapchains before retrying a failed resize",
+     "Keep resize requests received during Vulkan swapchain creation",
      "Merge pull request #453 from ShannoonRuaaa/codex/monitor-pacing",
      "Keep launcher settings in sync and report only installed presentation modes",
      "Clamp low monitor rates and clarify presentation settings",
      "Add VK_PRESENT_MODE_FIFO_RELAXED_KHR (fifo-relaxed) presentation mode",
-     "Add monitor-relative VRR frame pacing (XC2_FPS_LIMIT=display-margin)",
-     "Merge pull request #452 from AksharDP/t3/review-pr-437-439-merge",
-     "Correct two audio comments that describe the old output selection.",
-     "Merge pull request #439 from ShannoonRuaaa/codex/pcm-output-routing"
+     "Add monitor-relative VRR frame pacing (XC2_FPS_LIMIT=display-margin)"
     ]
    }
   ]
@@ -12313,21 +12313,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-27T19:45:35Z",
+  "pushed_at": "2026-12-27T19:57:32Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-27T19:34:12Z",
+    "last_commit": "2026-12-27T19:49:38Z",
     "subjects": [
+     "Merge lazy-edge-1227 into main（gate2）",
      "Merge take/pr3572 into main（gate2）",
      "fix(nvn): 落地按页保护成缺省 + 大池按冲突按需双镜像，修植被/树隔帧闪（#3545）",
+     "单测：lazy_try 多传池存储长度后，补上两处单测的调用",
+     "单测 ⑳：两臂各用一个池对象",
+     "按读落回：陷阱的整页不许伸出池存储",
      "Merge fix/c907-wait-deadline into main（gate2）",
-     "Merge fix/sim-tiers-sys-python into main（gate2）",
-     "C907 局中写盘节流用例：写盘慢于 1 秒误报连红——等待改「写完即返回、60 秒兜底」，慢写盘注入钉住",
-     "Merge fix/gldboot-minsigstksz-2 into main（gate2）",
-     "安卓出包：内核没给 AT_MINSIGSTKSZ 时不把 0 传给 glibc（华为麒麟出包第一步 Python 退出 139）",
-     "模拟机型档：建 profiles 层查模块和建层统一用 /usr/bin/python3，不跟 PATH 走"
+     "Merge fix/sim-tiers-sys-python into main（gate2）"
     ]
    }
   ]
@@ -13439,21 +13439,21 @@
   ]
  },
  "aoxzh/bayo3-recomp": {
-  "pushed_at": "2026-12-25T03:48:54Z",
+  "pushed_at": "2026-12-28T00:57:45Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-25T03:43:08Z",
+    "last_commit": "2026-12-28T00:57:25Z",
     "subjects": [
+     "Sync from private 418684a",
      "Sync from private a1a4f95 (with uncommitted changes)",
      "Sync from private 4fd5220",
      "Sync from private 5394393",
      "Sync from private 79f6b70 (with uncommitted changes)",
      "Sync from private 925cf5d",
      "Sync from private 495cf46",
-     "Sync from private ab9993e",
-     "Sync from private 61e5009 (with uncommitted changes)"
+     "Sync from private ab9993e"
     ]
    }
   ]
@@ -14374,6 +14374,58 @@
      "Merge remote-tracking branch 'upstream/main'",
      "Merge branch 'jhaizhou-ops:main' into main",
      "Elysium drop rates and touch QoL: higher uniques, belt refill, vendor autosell"
+    ]
+   }
+  ]
+ },
+ "Elastic-Heart/d2r-mobile": {
+  "pushed_at": "2026-12-27T23:13:21Z",
+  "branches": [
+   {
+    "branch": "main",
+    "ahead": 19,
+    "behind": 0,
+    "files": 14,
+    "real_files": 12,
+    "dirs": [
+     ".gitmodules",
+     "build_apk.sh",
+     "dm/android",
+     "dm/i18n",
+     "dm/tools",
+     "setup.sh",
+     "third_party/hactool"
+    ],
+    "last_commit": "2026-12-27T23:13:15Z",
+    "subjects": [
+     "Temporary disable touch overlay",
+     "Small hack to deduplicate title.keys",
+     "feat: stop bundling .data in APK assets and add --stage-data to d2rm_android.py",
+     "feat: fix DmActivity compile errors and wire SAF folder-picker data move",
+     "feat: implement pure-Java DataImporter with per-file move and unit tests",
+     "feat: add Android SAF data picker and move UI strings",
+     "chore: remove invalid aaptOptions and ignore staged android assets and out",
+     "revert: remove broken AAssetManager hacks from hle_fs and jni_android"
+    ]
+   }
+  ]
+ },
+ "Royal-Leiru/evenwake": {
+  "pushed_at": "2026-12-25T01:40:49Z",
+  "branches": [
+   {
+    "branch": "main",
+    "mirror": false,
+    "last_commit": "2026-12-25T01:29:52Z",
+    "subjects": [
+     "README: which place is shown as 60",
+     "Evenwake's own front page: Asterwake's README moves to docs, its issue forms, tip link and automatic checks are left out",
+     "README: Hyrule Field with the bottom screen",
+     "Bottom screen: an Apps button, and buttons over the stats page to turn it back on or open an app; 1.4",
+     "Bottom screen: Mario Kart World's course map in the middle of the live picture",
+     "README: the bottom screen, measured on and off",
+     "Merge branch 'release/evenwake' into feature/dual",
+     "Docs: advanced settings table"
     ]
    }
   ]
