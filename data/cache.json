@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-28T11:40:37Z",
+  "pushed_at": "2026-12-28T17:24:03Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-28T11:32:23Z",
+    "last_commit": "2026-12-28T17:14:17Z",
     "subjects": [
-     "nvn/log: mark packaged-texture dirty misses as not checked when DM_NVN_DIRTYCHECK is off (#4597)",
-     "packing/nsp: check the heap again after a boot that stopped early (#4598)",
-     "nvn/mtl: split block-row gsb_temp_dst bands and isolate transient residency set",
-     "host/hid: drop presses made before a player is read (PR #4593)",
-     "host/arm32: hold a suspended 32-bit game's threads",
-     "host/movie: no late reads of a closed session, no late input after Reset",
-     "nvn/pso: trim pipeline archives with layer-writing vertex shaders (#4595)",
-     "nvn/pass: guard elided attachment loads and fix pass-end lookahead (PR #4602)"
+     "host/threads: show Darwin thread ID in DM_HITCH_DUMP host stacks (#4622)",
+     "nvn/passdump: report the base instance for array draws (#4621)",
+     "nvn/geometry: report indirect triangle lists under the right reason (#4571)",
+     "nvn/gpuprof: log submit-thread CPU times and split multi-report timelines",
+     "nvn/pipelines: report the compiler after archive admission (#4623)",
+     "packing: match loaded modules as a set when reporting derived builds (#4569)",
+     "tools/prewarm: import inbox seed lists",
+     "gfx/tests: use args_dirty_ssbo_reg in t_pool_chunks size=0 SBUFP check"
     ]
    }
   ]
@@ -1964,20 +1964,20 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-28T06:25:56Z",
+  "pushed_at": "2026-12-28T22:25:34Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-28T06:25:54Z",
+    "last_commit": "2026-12-28T22:25:33Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（240 个项目）",
      "chore: 自动同步 Star 地图（239 个项目）",
      "chore: 自动同步 Star 地图（239 个项目）",
-     "chore: 自动同步 Star 地图（238 个项目）",
      "chore: 自动同步 Star 地图（238 个项目）"
     ]
    }
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-28T01:17:55Z",
+  "pushed_at": "2026-12-28T11:46:13Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-28T01:17:54Z",
+    "last_commit": "2026-12-28T11:46:12Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -9585,21 +9585,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-28T11:41:01Z",
+  "pushed_at": "2026-12-28T17:48:55Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-27T16:28:42Z",
+    "last_commit": "2026-12-28T15:16:00Z",
     "subjects": [
+     "Bump version to 1.5.8 and add v1.5.8 release notes (#2037)",
+     "Enforce errors=replace on all Qt launcher text subprocess calls (#2036)",
+     "ios shell: keep class objects when a game's data is restored (#2022)",
+     "Fix Unity zcull texture OOB and Windows Oodle/GBK/dotnet regressions (#2035)",
      "docs: update v1.5.7 release notes and changelogs for rc2 (#2020)",
      "fix(cheats): bake 16 KB RX tail caves and separate unbaked from safety-blocked (#2019)",
      "fix(mac): restore iOS cheat fast-bake entry and seed+.img rebuild (#2015) (#2018)",
-     "chore: prepare v1.5.7 hotfix version and release notes (#2009)",
-     "fix(win): wrap ctypes.CDLL as callable instead of subclassing (#2006) (#2007)",
-     "docs: refresh all 6 READMEs and 754/82 hero banners for v1.5.6 (#2002)",
-     "docs: record #1998 and #1999 in v1.5.6 release notes and changelogs (#2000)",
-     "fix(ios): fix NVN shell teardown sentinel crash and Picture Stretch layout/exclusivity (#1999)"
+     "chore: prepare v1.5.7 hotfix version and release notes (#2009)"
     ]
    }
   ]
@@ -10541,21 +10541,21 @@
   "branches": []
  },
  "Carter54git/Greates-Games-Decompilations-List": {
-  "pushed_at": "2026-12-27T19:56:12Z",
+  "pushed_at": "2026-12-28T18:58:03Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-27T19:56:10Z",
+    "last_commit": "2026-12-28T18:58:01Z",
     "subjects": [
+     "Update decomp catalog and latest additions for December 28",
      "Add December 27 projects, restore missing catalog entries and reconcile totals",
      "Update decomp catalog for December 26",
      "Update decomp catalog and latest additions for December 25",
      "Update decomp catalog and latest additions for December 24",
      "Update game catalogs for December 23",
      "Update game catalogs for December 21",
-     "Update game catalogs for December 20",
-     "Update game catalogs for December 19"
+     "Update game catalogs for December 20"
     ]
    }
   ]
@@ -10632,21 +10632,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-28T08:28:19Z",
+  "pushed_at": "2026-12-28T22:36:53Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-28T08:28:19Z",
+    "last_commit": "2026-12-28T22:36:53Z",
     "subjects": [
-     "Merge pull request #861 from mamcjr/fix/shader-pack-space",
-     "Shader pack: a fifth of the space, no repeated preparation, and the keys the game asks with",
-     "Merge pull request #852 from Propinbo/feat/bulk-1-shaders-packs-mali-rp",
-     "Merge pull request #858 from mamcjr/fix/pipeline-cache-limit",
-     "Merge pull request #860 from mamcjr/fix/power-30fps",
-     "Merge pull request #859 from mamcjr/feat/menu-time-log",
-     "Frame rate 20 / 30: the GPU clock floor's On works as Auto, and the window asks for 60 Hz",
-     "Merge fix/pipeline-cache-limit (#858) into feat/bulk-1-shaders-packs-mali-rp (#852)"
+     "Merge pull request #869 from mamcjr/rel/0.9.3",
+     "Arm's driver up to r32: the compile lock is off by default, and damage shaders are made ahead without it",
+     "Effects' compute shaders compiled on the start screen where pipelines are compiled one at a time",
+     "One pipeline compile at a time on Arm's driver up to r32, and damage shaders made ahead there",
+     "Damage shaders made ahead on PanVK too, with a lower memory floor of their own",
+     "Damage shaders made ahead: parts of Link no longer vanish when he takes a hit (Adreno)",
+     "README.pt-BR: the option's name as the app shows it",
+     "0.9.3-beta: version bump and READMEs"
     ]
    }
   ]
@@ -10848,7 +10848,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-28T10:43:42Z",
+  "pushed_at": "2026-12-28T16:04:21Z",
   "branches": [
    {
     "branch": "main",
@@ -11385,21 +11385,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-28T08:21:56Z",
+  "pushed_at": "2026-12-28T22:35:28Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-28T07:56:04Z",
+    "last_commit": "2026-12-28T22:35:26Z",
     "subjects": [
-     "Merge pull request #895 from TechnoOerba/pr/ci-split",
-     "Merge pull request #851 from TechnoOerba/pr/whatsnew-way-back",
-     "Changelog for #895",
-     "Merge pull request #875 from TechnoOerba/pr/avatar-hair-others",
-     "Run the co-op checks' builds side by side",
-     "Share the tests that run alone out over several runners",
-     "Merge pull request #888 from TechnoOerba/pr/folder-text-turns",
-     "Changelog for #888"
+     "Merge pull request #885 from jmars125/catalog/17-feats",
+     "Merge pull request #921 from jmars125/catalog/19-needs-updates",
+     "Merge pull request #902 from jmars125/catalog/31-coop-never",
+     "Merge pull request #900 from jmars125/catalog/15-spoils-enemy-index",
+     "Merge pull request #890 from jmars125/catalog/13-readmes",
+     "Merge pull request #899 from jmars125/catalog/16-library",
+     "Merge pull request #892 from jmars125/catalog/14-settings-clashes",
+     "Merge pull request #894 from jmars125/catalog/11-restarts"
     ]
    }
   ]
@@ -12313,21 +12313,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-28T11:30:06Z",
+  "pushed_at": "2026-12-28T21:00:40Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-28T11:06:07Z",
+    "last_commit": "2026-12-28T20:43:17Z",
     "subjects": [
-     "Merge fix/library-trash into main（gate2）",
-     "删除游戏 / 清缓存：锁内挪进回收站后作业就结束，真删交后台；启动时把被杀的任务记录标成中断",
-     "Merge fix/vk-part-main-tally-1228 into main（gate2）",
-     "vk run.sh 默认档收尾打分母行：主套件跑没跑、独立夹具共几个 / 跑几个 / 跳过几个",
-     "Merge fix/add-game-busy into main（gate2）",
-     "Windows 启动器：游戏库在忙时「添加游戏」不再灰掉或点了没反应，说清在等哪个任务、可以取消",
-     "Merge bgtask-prefix-1227 into main（gate2）",
-     "手机出包：系统不给后台继续时退回前台继续，出包页提示别切走"
+     "Merge ql-native60 into main（gate2）",
+     "Merge contrib/credits-v2 into main（gate2）",
+     "Merge fix/gfx-builtin-driver-note into main（gate2）",
+     "Merge gate/android-ccdeps-all-keys into main（gate2）",
+     "出包失败提示：自带图形驱动的程序单独说明原因（D-5MAY #2796）",
+     "Merge take/pr3570 into main（gate2）",
+     "Merge fix/rt-group-no-cross-dep into main（gate2）",
+     "Merge take/pr3588 into main（gate2）"
     ]
    }
   ]
@@ -13479,21 +13479,21 @@
   ]
  },
  "CyriacFR/Kalamar": {
-  "pushed_at": "2026-12-22T14:59:19Z",
+  "pushed_at": "2026-12-28T14:36:08Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T14:23:21Z",
+    "last_commit": "2026-12-28T13:41:27Z",
     "subjects": [
-     "Bundle the engine with the Linux heap fix",
-     "Set a replaced save aside, and end a preparation with its process group on Linux",
-     "Merge pull request #66",
-     "Merge pull request #64",
-     "Merge pull request #63: Integrate the system toolchain and game process controls",
-     "Merge pull request #62",
-     "Prepare the game's shaders before the first match, and set version 0.6.0",
-     "Handle first reads of lazy guest heap pages on Linux"
+     "Keep the view still while the game ignores the mouse's controller",
+     "Keep the console mode in the settings file and drop two settings the game ignores",
+     "Merge pull request #75 from ShannoonRuaaa",
+     "Merge pull request #71 from ShannoonRuaaa",
+     "Let players choose a compatible CPU build target and pacing settings",
+     "nvn: pace late input using the effective presentation period and test transitions",
+     "nvn: disable late_input gate on 30 Hz swap intervals",
+     "Bundle the engine with the Linux heap fix"
     ]
    }
   ]
@@ -13814,21 +13814,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-12-27T10:49:20Z",
+  "pushed_at": "2026-12-28T12:05:41Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-27T10:49:19Z",
+    "last_commit": "2026-12-28T12:05:40Z",
     "subjects": [
+     "chore: daily refresh 2026-12-28",
      "chore: daily refresh 2026-12-27",
      "chore: daily refresh 2026-12-26",
      "chore: daily refresh 2026-12-25",
      "chore: daily refresh 2026-12-24",
      "chore: daily refresh 2026-12-23",
      "chore: daily refresh 2026-12-22",
-     "chore: daily refresh 2026-12-21",
-     "chore: daily refresh 2026-12-20"
+     "chore: daily refresh 2026-12-21"
     ]
    }
   ]
@@ -14173,19 +14173,19 @@
   "branches": []
  },
  "thunderfireCN/livecontainer-sources": {
-  "pushed_at": "2026-12-28T06:23:25Z",
+  "pushed_at": "2026-12-28T18:56:03Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-28T06:23:24Z",
+    "last_commit": "2026-12-28T18:56:02Z",
     "subjects": [
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
-     "Add WQFiles to 实用工具 category",
      "chore: update sources from upstream releases",
+     "Add WQFiles to 实用工具 category",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases"
     ]
@@ -14244,21 +14244,21 @@
   "branches": []
  },
  "Link-248/asterwake": {
-  "pushed_at": "2026-12-28T04:22:22Z",
+  "pushed_at": "2026-12-28T21:19:01Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T14:58:37Z",
+    "last_commit": "2026-12-28T21:13:55Z",
     "subjects": [
-     "Merge pull request #76 from ranger-blue/pocket-ds-lower-screen",
-     "Add Ayaneo Pocket DS lower-screen support",
-     "docs: update Android download links for 1.3.4",
-     "fix: keep shader layer cleanup off the UI thread during game launch",
-     "Merge pull request #56 from Link-248/fix/ram-saver-transitions",
-     "test: reconcile texture replay and buffer tests with main",
-     "Merge pull request #53 from Link-248/bugfix/shaders-v133",
-     "test: cover opt-in GPU diagnostics and document how to share logs"
+     "fix: show the new look once after an update",
+     "docs: highlight Ko-fi and Discord above a smaller app screenshot",
+     "Merge pull request #110 from Link-248/release/2.0.0",
+     "feat: Asterwake 2.0.0",
+     "ci: run tool and graphics tests concurrently on the same Mac",
+     "feat: Asterwake 2.0.0",
+     "test: verify fence deadlines independently of runner scheduling",
+     "test: give the preparation service and policy the same simulated CPU count"
     ]
    }
   ]
@@ -14429,5 +14429,9 @@
     ]
    }
   ]
+ },
+ "oblivionkAk/d2r-mobile": {
+  "pushed_at": "2026-12-28T16:59:11Z",
+  "branches": []
  }
 }
