@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-29T17:18:48Z",
+  "pushed_at": "2026-12-29T23:28:35Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T17:01:55Z",
+    "last_commit": "2026-12-29T23:28:23Z",
     "subjects": [
+     "docs/shaders: record M1 Pro verification of coherent global loads (#4581)",
+     "games/04001A3028890000: add Clive Barker's Hellraiser: Revival (Switch 2) profile",
      "gfx/nvn: optimize deferred uniform tracking and elide invariant stencil stores",
      "nvn/feedback: match same-pass feedback across aliased texture serials (#4645)",
      "host/loader: distinguish SDK 0.x from unknown SDK major (#4647)",
      "games/0400E5502720C000: add TRUXTON EXTREME (Switch 2) profile",
      "chain/xlate: mark Ampere .STRONG.GPU/.STRONG.SYS storage buffers coherent (#4581)",
-     "games/01006F900BF8E000: add Everybody 1-2-Switch! 1.0.1 profile",
-     "tools/proc_group: propagate Exception instead of spinning in stop_all",
-     "games/01009B500007C000: add ARMS 5.5.1 profile"
+     "games/01006F900BF8E000: add Everybody 1-2-Switch! 1.0.1 profile"
     ]
    }
   ]
@@ -1964,20 +1964,20 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-29T07:03:02Z",
+  "pushed_at": "2026-12-29T19:56:07Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T07:03:00Z",
+    "last_commit": "2026-12-29T19:56:05Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（243 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（240 个项目）",
-     "chore: 自动同步 Star 地图（239 个项目）",
      "chore: 自动同步 Star 地图（239 个项目）"
     ]
    }
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-29T07:19:25Z",
+  "pushed_at": "2026-12-29T17:22:45Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T07:19:24Z",
+    "last_commit": "2026-12-29T17:22:43Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -10541,21 +10541,21 @@
   "branches": []
  },
  "Carter54git/Greates-Games-Decompilations-List": {
-  "pushed_at": "2026-12-29T16:13:29Z",
+  "pushed_at": "2026-12-29T18:51:03Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T16:13:28Z",
+    "last_commit": "2026-12-29T18:51:01Z",
     "subjects": [
+     "Apply community suggestions and correct decomp catalog entries",
      "Update decomp catalog and latest additions for December 29",
      "Update decomp catalog and latest additions for December 28",
      "Add December 27 projects, restore missing catalog entries and reconcile totals",
      "Update decomp catalog for December 26",
      "Update decomp catalog and latest additions for December 25",
      "Update decomp catalog and latest additions for December 24",
-     "Update game catalogs for December 23",
-     "Update game catalogs for December 21"
+     "Update game catalogs for December 23"
     ]
    }
   ]
@@ -10632,21 +10632,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-29T17:03:13Z",
+  "pushed_at": "2026-12-29T21:13:22Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T17:03:12Z",
+    "last_commit": "2026-12-29T21:09:57Z",
     "subjects": [
-     "Merge pull request #881 from mamcjr/fix/fps-counter-after-menu",
-     "Show FPS: no false 2-17 fps for half a second when the menu closes",
-     "Merge pull request #880 from mamcjr/feat/benchmark-button",
-     "Benchmark: goes past the DLC's window on the title screen, and no quest titles while it measures",
-     "Benchmark button in the Video settings",
-     "A save cut short by a reboot inside the app is undone, as after a crash",
-     "A reboot no longer hangs when a game thread is in the job queue's wait loop",
-     "Merge pull request #879 from mamcjr/fix/minimap-rune-wheel"
+     "Merge pull request #885 from mamcjr/rel/0.9.5",
+     "Merge pull request #884 from mamcjr/merge/brlfc-10",
+     "0.9.5-beta: version bump and READMEs",
+     "Merge pull request #849 from brLFC",
+     "Merge pull request #757 from brLFC",
+     "Merge pull request #834 from brLFC",
+     "Merge pull request #801 from brLFC",
+     "Merge pull request #851 from brLFC"
     ]
    }
   ]
@@ -10848,7 +10848,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-29T16:35:16Z",
+  "pushed_at": "2026-12-29T18:19:50Z",
   "branches": [
    {
     "branch": "main",
@@ -11385,21 +11385,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-29T17:19:03Z",
+  "pushed_at": "2026-12-29T19:54:56Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-29T16:58:55Z",
+    "last_commit": "2026-12-29T19:54:56Z",
     "subjects": [
-     "Merge pull request #946 from TechnoOerba/pr/whatsnew-layout",
-     "Merge pull request #959 from TechnoOerba/pr/tested-systems-rows",
-     "Merge pull request #958 from TechnoOerba/pr/coop-enemy-slots",
-     "Merge pull request #951 from TechnoOerba/pr/coop-member-placed-twice",
-     "Merge pull request #939 from TechnoOerba/pr/coop-facial-hair",
-     "Merge pull request #938 from TechnoOerba/pr/mod-builds",
-     "Merge branch 'pr/mod-builds' into pr/coop-facial-hair",
-     "Changelog for #959"
+     "Merge pull request #965 from TechnoOerba/pr/mods-made-later",
+     "Changelog entry for mods whose files the game still makes",
+     "Merge pull request #964 from TechnoOerba/pr/coop-credits",
+     "Changelog entry for the co-op credits",
+     "A mod whose files the game still makes counts for the safe start once it has run",
+     "Credit co-op to the three people who built it",
+     "Merge pull request #957 from jmars125/catalog/28-installing-a-mod",
+     "Merge pull request #956 from jmars125/catalog/25-saves"
     ]
    }
   ]
@@ -12313,21 +12313,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-29T16:33:13Z",
+  "pushed_at": "2026-12-29T19:20:20Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T16:09:29Z",
+    "last_commit": "2026-12-29T19:18:02Z",
     "subjects": [
-     "Merge fix/linux-host-cond-1229 into main（gate2）",
-     "Merge fix/fs205-cross-program into main（gate2）",
-     "Merge contrib/pr3607-2 into main（gate2）",
-     "Merge onphone-nup-1227 into main（gate2）",
-     "Merge fix/warm-periodic-test-timing into main（gate2）",
-     "nvn_warm 单测：周期落盘断言不数墙钟决定的次数",
-     "Merge take/pr3603 into main（gate2）",
-     "Merge fix/varying-pack-oom-1228 into main（gate2）"
+     "Merge fix/nostall-linux-ppid-cmdline into main（gate2）",
+     "Merge fix/gallery-clip-samples into main（gate2）",
+     "test(launcher-gallery): drop only off-clip samples instead of skipping whole rings",
+     "Merge fix/android-nvn-direct-gpfifo into main（gate2）",
+     "Merge fix/gallery-ring-clip-edge into main（gate2）",
+     "Merge fix/warm-test-fake-race into main（gate2）",
+     "test(launcher-gallery): skip focus rings whose sampled margin spills past the scroll clip",
+     "Merge fix/vsync-test-orphan-beat into main（gate2）"
     ]
    }
   ]
@@ -14244,21 +14244,21 @@
   "branches": []
  },
  "Link-248/asterwake": {
-  "pushed_at": "2026-12-29T16:15:17Z",
+  "pushed_at": "2026-12-29T18:57:31Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T16:15:01Z",
+    "last_commit": "2026-12-29T18:57:18Z",
     "subjects": [
+     "docs: keep both Android download links on the latest release",
+     "test: check report details when queued preparation restarts",
+     "fix: keep the private report reader out of Android preparation tools",
+     "feat: report game and preparation problems privately from Android",
      "ci: announce published releases in Discord",
      "fix: improve preparation, save imports and texture updates for 2.0.3 (#123)",
      "fix: declare the preparation queue request map as serializable",
-     "test: isolate the pass classifier in the kept pipeline fixture",
-     "fix: skip unwritten duplicate Vulkan colour attachments",
-     "test: bind the current reader in each staged range subtest",
-     "fix: track Android save initialization by the resolved save owner",
-     "fix: release unverified shader results before replaying the search"
+     "test: isolate the pass classifier in the kept pipeline fixture"
     ]
    }
   ]
@@ -14435,31 +14435,33 @@
   "branches": []
  },
  "chudczan/d2r-mobile": {
-  "pushed_at": "2026-12-29T14:25:05Z",
+  "pushed_at": "2026-12-29T20:33:16Z",
   "branches": [
    {
     "branch": "android-mali-panvk-polish",
-    "ahead": 7,
+    "ahead": 16,
     "behind": 24,
-    "files": 78,
-    "real_files": 76,
+    "files": 83,
+    "real_files": 81,
     "dirs": [
      "dm/android",
      "dm/gfx",
      "dm/host",
      "dm/i18n",
      "dm/ios",
-     "dm/third_party"
+     "dm/third_party",
+     "dm/tools"
     ],
-    "last_commit": "2026-12-29T14:20:32Z",
+    "last_commit": "2026-12-29T20:32:07Z",
     "subjects": [
-     "Keep side-by-side test imports separate from release packs",
-     "Offer startup graphics profiles before the first Vulkan surface",
-     "Record system-driver 3D success and PanVK rendering limitation",
-     "Document experimental Android driver and Polish support with device test results",
-     "Enable original Polish text and voice with Polish launcher and settings",
-     "Add per-launch Vulkan driver selection and validated custom ZIP imports",
-     "Handle Vulkan queues without GPU timestamps and expose test logs"
+     "Record unsuccessful occlusion-cost A/B diagnostic on Mali-G57",
+     "Document no measurable gain from no-load A/B on Mali-G57",
+     "Record short cave combat validation after report batching",
+     "Record on-device A/B improvement from deferred host reports",
+     "Defer host-clock reports until GPU slot completion on timestamp-less queues",
+     "Document fork migration and confirmed 1.0.35 scale fix",
+     "Fix 3D resolution scale for game revision 1.0.35",
+     "Use in-game graphics settings and simplify fork to English and Polish"
     ]
    }
   ]
