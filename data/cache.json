@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-29T07:13:04Z",
+  "pushed_at": "2026-12-29T17:18:48Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T07:03:59Z",
+    "last_commit": "2026-12-29T17:01:55Z",
     "subjects": [
-     "games/0100D1B006744000: add Crash Bandicoot N. Sane Trilogy 1.0.0 and IGA v12 support",
-     "host/profile: separate profile, title, and program IDs and validate runtime profiles",
-     "tools/regress: share shader extraction dependency tracking and validation with packer",
-     "host/sysprof: sample the Mac's GPU clock, power and limits into a TSV (#1041)",
-     "nvn/timing: clear startup counters at the first present (PR #4631)",
-     "game: OCTOPATH TRAVELER 0 ASIA add the 1.0.5 profile (#933)",
-     "gfx/tests: advance the simulated fence in t_dlss_scaler (PR #4639)",
-     "nvn/replay: count read-only pool references once in --writes (#4633)"
+     "gfx/nvn: optimize deferred uniform tracking and elide invariant stencil stores",
+     "nvn/feedback: match same-pass feedback across aliased texture serials (#4645)",
+     "host/loader: distinguish SDK 0.x from unknown SDK major (#4647)",
+     "games/0400E5502720C000: add TRUXTON EXTREME (Switch 2) profile",
+     "chain/xlate: mark Ampere .STRONG.GPU/.STRONG.SYS storage buffers coherent (#4581)",
+     "games/01006F900BF8E000: add Everybody 1-2-Switch! 1.0.1 profile",
+     "tools/proc_group: propagate Exception instead of spinning in stop_all",
+     "games/01009B500007C000: add ARMS 5.5.1 profile"
     ]
    }
   ]
@@ -1924,21 +1924,21 @@
   ]
  },
  "HachiMiku39/pjdv_mega39s_ios": {
-  "pushed_at": "2026-12-26T05:32:31Z",
+  "pushed_at": "2026-12-29T15:58:32Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-26T05:32:21Z",
+    "last_commit": "2026-12-29T15:58:30Z",
     "subjects": [
+     "Enable signed Mac 0.3.0b11 updates and delta from build 10",
+     "Release 0.3.0b11 with shared Mod atlas composition and iPad file import fixes",
      "Enable signed Mac 0.3.0b10 updates and delta from build 9",
      "Release 0.3.0b10 with extended song records, completion display and PV 1380 fixes",
      "Explain feedback scope, demo content and moderation in all three issue forms",
      "Add Chinese, English and Japanese issue forms for player feedback",
      "Enable verified Mac 0.3.0b9 updates and the build 8 delta",
-     "Release 0.3.0b9 with selectable visual styles and expanded Metal warm-up",
-     "Enable verified Mac 0.3.0b8 updates and the build 7 delta",
-     "Release 0.3.0b8 with direct GameBanana mod listing for iOS and Mac"
+     "Release 0.3.0b9 with selectable visual styles and expanded Metal warm-up"
     ]
    }
   ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-28T22:37:45Z",
+  "pushed_at": "2026-12-29T07:19:25Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-28T22:37:44Z",
+    "last_commit": "2026-12-29T07:19:24Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4229,21 +4229,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-29T02:54:48Z",
+  "pushed_at": "2026-12-29T13:26:59Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T00:49:12Z",
+    "last_commit": "2026-12-29T13:16:00Z",
     "subjects": [
-     "chore: shader lists: 518 variants and 7,053 render pipelines from players' apps",
-     "fix(build): a missing Metal compiler is said before the first step, not after 17 minutes",
-     "test(tmnt): the inventory names the shared nvn_buffer_storage.inc (after 61c0b932e)",
-     "fix(gfx): the buffer larger than its pool in every copy of the graphics layer, not the shared one only",
-     "fix(build): packaging keeps out of the games' slot, and failed steps say why",
-     "fix(gfx): an NVN buffer larger than its pool is made in every game, as the driver does",
-     "test(odyssey): the settings panel probe waits for the panel that builds itself anew",
-     "test: two tests that failed on a busy CI Mac wait for what they judge"
+     "fix(build): an installation that fails leaves the files somebody put into the app where they were (after 9952a97b0)",
+     "test(build): the stand-in Python environments have pip, as a real one does (after 9952a97b0)",
+     "fix(build): a Python environment without pip is made again, and a file somebody put into the app goes beside it (site reports 2110, 2114, 2115)",
+     "fix(graphics): a thread that waits for failed GPU work says why it failed (site reports 2143, 2150, 2151)",
+     "fix(fefw): the shared gamepad headers, so its runtime compiles again",
+     "fix(input): a controller macOS already shows keeps the automatic mouse mode off (after PRs #2693 and #2709)",
+     "test(input): TOTK_MOUSE_AUTO=1 lets a test run start the automatic mouse mode (after PR #2693)",
+     "test(tk2): the mouse routing probe stands in for the controller check of the automatic mouse mode (after PR #2693)"
     ]
    }
   ]
@@ -9585,21 +9585,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-29T02:55:10Z",
+  "pushed_at": "2026-12-29T13:22:51Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-28T15:16:00Z",
+    "last_commit": "2026-12-29T13:22:49Z",
     "subjects": [
-     "Bump version to 1.5.8 and add v1.5.8 release notes (#2037)",
-     "Enforce errors=replace on all Qt launcher text subprocess calls (#2036)",
-     "ios shell: keep class objects when a game's data is restored (#2022)",
-     "Fix Unity zcull texture OOB and Windows Oodle/GBK/dotnet regressions (#2035)",
-     "docs: update v1.5.7 release notes and changelogs for rc2 (#2020)",
-     "fix(cheats): bake 16 KB RX tail caves and separate unbaked from safety-blocked (#2019)",
-     "fix(mac): restore iOS cheat fast-bake entry and seed+.img rebuild (#2015) (#2018)",
-     "chore: prepare v1.5.7 hotfix version and release notes (#2009)"
+     "Merge pull request #2048 from LNPANDY/fix/mac-launcher-audit-batch",
+     "Merge pull request #2047 from LNPANDY/fix/engine-ios-audit-batch",
+     "Merge pull request #2046 from LNPANDY/fix/qt-win-ci-audit-batch",
+     "fix(engine): link hle_profile.c into t_lan_discovery in patch 0097",
+     "Merge pull request #2045 from nicholas-1vbw/fix/ios-empty-smb-listings",
+     "fix(engine,ios): batch audit fixes for M1 target, teardown, runtime profile, RomFS overlay, and shell",
+     "Fix Mac launcher NUP parsing, async races, Switch 2 detection, and Pro gamepad calibration",
+     "Merge pull request #1848 from ricoyudog/fix/ios-shell-cpu-target-apple-m1"
     ]
    }
   ]
@@ -10541,21 +10541,21 @@
   "branches": []
  },
  "Carter54git/Greates-Games-Decompilations-List": {
-  "pushed_at": "2026-12-28T18:58:03Z",
+  "pushed_at": "2026-12-29T16:13:29Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-28T18:58:01Z",
+    "last_commit": "2026-12-29T16:13:28Z",
     "subjects": [
+     "Update decomp catalog and latest additions for December 29",
      "Update decomp catalog and latest additions for December 28",
      "Add December 27 projects, restore missing catalog entries and reconcile totals",
      "Update decomp catalog for December 26",
      "Update decomp catalog and latest additions for December 25",
      "Update decomp catalog and latest additions for December 24",
      "Update game catalogs for December 23",
-     "Update game catalogs for December 21",
-     "Update game catalogs for December 20"
+     "Update game catalogs for December 21"
     ]
    }
   ]
@@ -10632,21 +10632,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-29T02:39:36Z",
+  "pushed_at": "2026-12-29T17:03:13Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T02:36:38Z",
+    "last_commit": "2026-12-29T17:03:12Z",
     "subjects": [
-     "Merge pull request #874 from mamcjr/rel/0.9.4",
-     "0.9.4-beta: version bump and READMEs",
-     "Merge pull request #873 from mamcjr/fix/start-screen-cropped",
-     "Start screen: whole again with \"Scaling to the screen: Display\"",
-     "Merge pull request #869 from mamcjr/rel/0.9.3",
-     "Arm's driver up to r32: the compile lock is off by default, and damage shaders are made ahead without it",
-     "Effects' compute shaders compiled on the start screen where pipelines are compiled one at a time",
-     "One pipeline compile at a time on Arm's driver up to r32, and damage shaders made ahead there"
+     "Merge pull request #881 from mamcjr/fix/fps-counter-after-menu",
+     "Show FPS: no false 2-17 fps for half a second when the menu closes",
+     "Merge pull request #880 from mamcjr/feat/benchmark-button",
+     "Benchmark: goes past the DLC's window on the title screen, and no quest titles while it measures",
+     "Benchmark button in the Video settings",
+     "A save cut short by a reboot inside the app is undone, as after a crash",
+     "A reboot no longer hangs when a game thread is in the job queue's wait loop",
+     "Merge pull request #879 from mamcjr/fix/minimap-rune-wheel"
     ]
    }
   ]
@@ -10848,7 +10848,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-28T16:04:21Z",
+  "pushed_at": "2026-12-29T16:35:16Z",
   "branches": [
    {
     "branch": "main",
@@ -11385,21 +11385,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-29T06:42:14Z",
+  "pushed_at": "2026-12-29T17:19:03Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-29T06:42:13Z",
+    "last_commit": "2026-12-29T16:58:55Z",
     "subjects": [
-     "Merge pull request #937 from ShannoonRuaaa/codex/shader-outputs",
-     "Pack shaders in the background and wait for 256 new pairs before refreshing",
-     "Merge pull request #933 from jmars125/catalog/27-wasm-cards",
-     "Merge master into WebAssembly mods in the catalog",
-     "Merge pull request #927 from TechnoOerba/pr/cutscene-fades",
-     "Merge pull request #926 from TechnoOerba/pr/wasm-switch-fixes",
-     "Pack translated shaders after preparation and refresh the pack on exit",
-     "Merge pull request #883 from ShannoonRuaaa/codex/color-adjustment"
+     "Merge pull request #946 from TechnoOerba/pr/whatsnew-layout",
+     "Merge pull request #959 from TechnoOerba/pr/tested-systems-rows",
+     "Merge pull request #958 from TechnoOerba/pr/coop-enemy-slots",
+     "Merge pull request #951 from TechnoOerba/pr/coop-member-placed-twice",
+     "Merge pull request #939 from TechnoOerba/pr/coop-facial-hair",
+     "Merge pull request #938 from TechnoOerba/pr/mod-builds",
+     "Merge branch 'pr/mod-builds' into pr/coop-facial-hair",
+     "Changelog for #959"
     ]
    }
   ]
@@ -12313,21 +12313,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-29T04:17:28Z",
+  "pushed_at": "2026-12-29T16:33:13Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T03:47:42Z",
+    "last_commit": "2026-12-29T16:09:29Z",
     "subjects": [
-     "Merge fix/vk-ft-newfix-hint into main（gate2）",
-     "android-vk sim_shard_test ⑦ 缺表提示：新夹具照手加一行，不叫人从 CI 日志重生成",
-     "Merge fix/vk-over-check-avg into main（gate2）",
-     "Merge fix/bf-fn-lock into main（gate2）",
-     "android-vk 用时表过时提示：只看热的模拟档累计，不看基线与头一档",
-     "Merge fix/tv-export-extracted into main（gate2）",
-     "Merge fix/vk-fence-waiters-cache into main（gate2）",
-     "android-vk 带编译的独立夹具：编进去的源一律放仓内固定目录"
+     "Merge fix/linux-host-cond-1229 into main（gate2）",
+     "Merge fix/fs205-cross-program into main（gate2）",
+     "Merge contrib/pr3607-2 into main（gate2）",
+     "Merge onphone-nup-1227 into main（gate2）",
+     "Merge fix/warm-periodic-test-timing into main（gate2）",
+     "nvn_warm 单测：周期落盘断言不数墙钟决定的次数",
+     "Merge take/pr3603 into main（gate2）",
+     "Merge fix/varying-pack-oom-1228 into main（gate2）"
     ]
    }
   ]
@@ -13439,21 +13439,21 @@
   ]
  },
  "aoxzh/bayo3-recomp": {
-  "pushed_at": "2026-12-28T00:57:45Z",
+  "pushed_at": "2026-12-29T11:33:46Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-28T00:57:25Z",
+    "last_commit": "2026-12-29T11:33:39Z",
     "subjects": [
+     "Sync from private d7f6d77",
+     "Sync from private 59e2d30 (with uncommitted changes)",
      "Sync from private 418684a",
      "Sync from private a1a4f95 (with uncommitted changes)",
      "Sync from private 4fd5220",
      "Sync from private 5394393",
      "Sync from private 79f6b70 (with uncommitted changes)",
-     "Sync from private 925cf5d",
-     "Sync from private 495cf46",
-     "Sync from private ab9993e"
+     "Sync from private 925cf5d"
     ]
    }
   ]
@@ -13814,21 +13814,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-12-28T12:05:41Z",
+  "pushed_at": "2026-12-29T11:34:41Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-28T12:05:40Z",
+    "last_commit": "2026-12-29T11:34:40Z",
     "subjects": [
+     "chore: daily refresh 2026-12-29",
      "chore: daily refresh 2026-12-28",
      "chore: daily refresh 2026-12-27",
      "chore: daily refresh 2026-12-26",
      "chore: daily refresh 2026-12-25",
      "chore: daily refresh 2026-12-24",
      "chore: daily refresh 2026-12-23",
-     "chore: daily refresh 2026-12-22",
-     "chore: daily refresh 2026-12-21"
+     "chore: daily refresh 2026-12-22"
     ]
    }
   ]
@@ -14244,21 +14244,21 @@
   "branches": []
  },
  "Link-248/asterwake": {
-  "pushed_at": "2026-12-29T00:33:35Z",
+  "pushed_at": "2026-12-29T16:15:17Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-28T23:39:07Z",
+    "last_commit": "2026-12-29T16:15:01Z",
     "subjects": [
-     "fix: ignore embedded assembly text when comparing shaders",
-     "fix: show the new look once after an update",
-     "docs: highlight Ko-fi and Discord above a smaller app screenshot",
-     "Merge pull request #110 from Link-248/release/2.0.0",
-     "feat: Asterwake 2.0.0",
-     "ci: run tool and graphics tests concurrently on the same Mac",
-     "feat: Asterwake 2.0.0",
-     "test: verify fence deadlines independently of runner scheduling"
+     "ci: announce published releases in Discord",
+     "fix: improve preparation, save imports and texture updates for 2.0.3 (#123)",
+     "fix: declare the preparation queue request map as serializable",
+     "test: isolate the pass classifier in the kept pipeline fixture",
+     "fix: skip unwritten duplicate Vulkan colour attachments",
+     "test: bind the current reader in each staged range subtest",
+     "fix: track Android save initialization by the resolved save owner",
+     "fix: release unverified shader results before replaying the search"
     ]
    }
   ]
@@ -14433,5 +14433,35 @@
  "oblivionkAk/d2r-mobile": {
   "pushed_at": "2026-12-28T16:59:11Z",
   "branches": []
+ },
+ "chudczan/d2r-mobile": {
+  "pushed_at": "2026-12-29T14:25:05Z",
+  "branches": [
+   {
+    "branch": "android-mali-panvk-polish",
+    "ahead": 7,
+    "behind": 24,
+    "files": 78,
+    "real_files": 76,
+    "dirs": [
+     "dm/android",
+     "dm/gfx",
+     "dm/host",
+     "dm/i18n",
+     "dm/ios",
+     "dm/third_party"
+    ],
+    "last_commit": "2026-12-29T14:20:32Z",
+    "subjects": [
+     "Keep side-by-side test imports separate from release packs",
+     "Offer startup graphics profiles before the first Vulkan surface",
+     "Record system-driver 3D success and PanVK rendering limitation",
+     "Document experimental Android driver and Polish support with device test results",
+     "Enable original Polish text and voice with Polish launcher and settings",
+     "Add per-launch Vulkan driver selection and validated custom ZIP imports",
+     "Handle Vulkan queues without GPU timestamps and expose test logs"
+    ]
+   }
+  ]
  }
 }
