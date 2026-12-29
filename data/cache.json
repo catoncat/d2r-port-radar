@@ -1784,21 +1784,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-28T05:50:46Z",
+  "pushed_at": "2026-12-29T06:49:52Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-28T05:50:44Z",
+    "last_commit": "2026-12-29T06:49:51Z",
     "subjects": [
+     "radar 2026-12-29",
      "radar 2026-12-28",
      "radar 2026-12-27",
      "radar 2026-12-26",
      "radar 2026-12-25",
      "radar 2026-12-24",
      "radar 2026-12-23",
-     "radar 2026-12-22",
-     "radar 2026-12-21"
+     "radar 2026-12-22"
     ]
    }
   ]
@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-28T17:24:03Z",
+  "pushed_at": "2026-12-29T07:13:04Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-28T17:14:17Z",
+    "last_commit": "2026-12-29T07:03:59Z",
     "subjects": [
-     "host/threads: show Darwin thread ID in DM_HITCH_DUMP host stacks (#4622)",
-     "nvn/passdump: report the base instance for array draws (#4621)",
-     "nvn/geometry: report indirect triangle lists under the right reason (#4571)",
-     "nvn/gpuprof: log submit-thread CPU times and split multi-report timelines",
-     "nvn/pipelines: report the compiler after archive admission (#4623)",
-     "packing: match loaded modules as a set when reporting derived builds (#4569)",
-     "tools/prewarm: import inbox seed lists",
-     "gfx/tests: use args_dirty_ssbo_reg in t_pool_chunks size=0 SBUFP check"
+     "games/0100D1B006744000: add Crash Bandicoot N. Sane Trilogy 1.0.0 and IGA v12 support",
+     "host/profile: separate profile, title, and program IDs and validate runtime profiles",
+     "tools/regress: share shader extraction dependency tracking and validation with packer",
+     "host/sysprof: sample the Mac's GPU clock, power and limits into a TSV (#1041)",
+     "nvn/timing: clear startup counters at the first present (PR #4631)",
+     "game: OCTOPATH TRAVELER 0 ASIA add the 1.0.5 profile (#933)",
+     "gfx/tests: advance the simulated fence in t_dlss_scaler (PR #4639)",
+     "nvn/replay: count read-only pool references once in --writes (#4633)"
     ]
    }
   ]
@@ -1964,21 +1964,21 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-28T22:25:34Z",
+  "pushed_at": "2026-12-29T07:03:02Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-28T22:25:33Z",
+    "last_commit": "2026-12-29T07:03:00Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（243 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（240 个项目）",
      "chore: 自动同步 Star 地图（239 个项目）",
-     "chore: 自动同步 Star 地图（239 个项目）",
-     "chore: 自动同步 Star 地图（238 个项目）"
+     "chore: 自动同步 Star 地图（239 个项目）"
     ]
    }
   ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-28T11:46:13Z",
+  "pushed_at": "2026-12-28T22:37:45Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-28T11:46:12Z",
+    "last_commit": "2026-12-28T22:37:44Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4229,21 +4229,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-27T18:14:13Z",
+  "pushed_at": "2026-12-29T02:54:48Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-27T18:00:40Z",
+    "last_commit": "2026-12-29T00:49:12Z",
     "subjects": [
-     "fix(totk): the BotW 1.9.0 durability cheat leaves felled trunks alone (#2652)",
-     "feat(totk): Breath of the Wild 1.9.0 gets its own cheat: equipment never wears out (#2652)",
-     "fix(totk): a blueprint imports into a history whose entries share one number (#2634)",
-     "test(runtime): the profiler test lets a thread short of a core lead with its sleep (CI 52083950744)",
-     "fix: a check ended by a signal is asked again; a shader update reads the app's own seed manifest (site reports 1968, 1970, 1971)",
-     "fix: a broken pipe no longer ends the game; add-on extraction, git downloads and two build errors (site reports 1902-1942)",
-     "fix(oot): frame interpolation no longer drops a third of the frames while Link stands still",
-     "fix(nvn): a captured game frame is made off the GPU feedback queue (after PR #2651)"
+     "chore: shader lists: 518 variants and 7,053 render pipelines from players' apps",
+     "fix(build): a missing Metal compiler is said before the first step, not after 17 minutes",
+     "test(tmnt): the inventory names the shared nvn_buffer_storage.inc (after 61c0b932e)",
+     "fix(gfx): the buffer larger than its pool in every copy of the graphics layer, not the shared one only",
+     "fix(build): packaging keeps out of the games' slot, and failed steps say why",
+     "fix(gfx): an NVN buffer larger than its pool is made in every game, as the driver does",
+     "test(odyssey): the settings panel probe waits for the panel that builds itself anew",
+     "test: two tests that failed on a busy CI Mac wait for what they judge"
     ]
    }
   ]
@@ -9585,7 +9585,7 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-28T17:48:55Z",
+  "pushed_at": "2026-12-29T02:55:10Z",
   "branches": [
    {
     "branch": "main",
@@ -10632,21 +10632,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-28T22:36:53Z",
+  "pushed_at": "2026-12-29T02:39:36Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-28T22:36:53Z",
+    "last_commit": "2026-12-29T02:36:38Z",
     "subjects": [
+     "Merge pull request #874 from mamcjr/rel/0.9.4",
+     "0.9.4-beta: version bump and READMEs",
+     "Merge pull request #873 from mamcjr/fix/start-screen-cropped",
+     "Start screen: whole again with \"Scaling to the screen: Display\"",
      "Merge pull request #869 from mamcjr/rel/0.9.3",
      "Arm's driver up to r32: the compile lock is off by default, and damage shaders are made ahead without it",
      "Effects' compute shaders compiled on the start screen where pipelines are compiled one at a time",
-     "One pipeline compile at a time on Arm's driver up to r32, and damage shaders made ahead there",
-     "Damage shaders made ahead on PanVK too, with a lower memory floor of their own",
-     "Damage shaders made ahead: parts of Link no longer vanish when he takes a hit (Adreno)",
-     "README.pt-BR: the option's name as the app shows it",
-     "0.9.3-beta: version bump and READMEs"
+     "One pipeline compile at a time on Arm's driver up to r32, and damage shaders made ahead there"
     ]
    }
   ]
@@ -11385,21 +11385,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-28T22:35:28Z",
+  "pushed_at": "2026-12-29T06:42:14Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-28T22:35:26Z",
+    "last_commit": "2026-12-29T06:42:13Z",
     "subjects": [
-     "Merge pull request #885 from jmars125/catalog/17-feats",
-     "Merge pull request #921 from jmars125/catalog/19-needs-updates",
-     "Merge pull request #902 from jmars125/catalog/31-coop-never",
-     "Merge pull request #900 from jmars125/catalog/15-spoils-enemy-index",
-     "Merge pull request #890 from jmars125/catalog/13-readmes",
-     "Merge pull request #899 from jmars125/catalog/16-library",
-     "Merge pull request #892 from jmars125/catalog/14-settings-clashes",
-     "Merge pull request #894 from jmars125/catalog/11-restarts"
+     "Merge pull request #937 from ShannoonRuaaa/codex/shader-outputs",
+     "Pack shaders in the background and wait for 256 new pairs before refreshing",
+     "Merge pull request #933 from jmars125/catalog/27-wasm-cards",
+     "Merge master into WebAssembly mods in the catalog",
+     "Merge pull request #927 from TechnoOerba/pr/cutscene-fades",
+     "Merge pull request #926 from TechnoOerba/pr/wasm-switch-fixes",
+     "Pack translated shaders after preparation and refresh the pack on exit",
+     "Merge pull request #883 from ShannoonRuaaa/codex/color-adjustment"
     ]
    }
   ]
@@ -11746,21 +11746,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-27T20:43:09Z",
+  "pushed_at": "2026-12-29T01:56:24Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-27T20:43:09Z",
+    "last_commit": "2026-12-29T01:56:24Z",
     "subjects": [
-     "Merge pull request #456 from ShannoonRuaaa/codex/retain-window-resizes",
-     "Discard retired Vulkan swapchains before retrying a failed resize",
-     "Keep resize requests received during Vulkan swapchain creation",
-     "Merge pull request #453 from ShannoonRuaaa/codex/monitor-pacing",
-     "Keep launcher settings in sync and report only installed presentation modes",
-     "Clamp low monitor rates and clarify presentation settings",
-     "Add VK_PRESENT_MODE_FIFO_RELAXED_KHR (fifo-relaxed) presentation mode",
-     "Add monitor-relative VRR frame pacing (XC2_FPS_LIMIT=display-margin)"
+     "Merge pull request #376 from AksharDP/t3/fix-issue-342",
+     "Merge remote-tracking branch 'origin/main' into t3/review-issue-342-pr",
+     "Merge pull request #458 from AksharDP/t3/low-res-edge-and-menu-text",
+     "Cover the last column at 426x240 and explain low resolutions in the menu",
+     "Merge the FSR crash fix for Blade awakenings into current main",
+     "Merge pull request #457 from ShannoonRuaaa/codex/low-resolution-455",
+     "Offer eight lower XC2 game resolutions down to 426x240",
+     "Merge pull request #456 from ShannoonRuaaa/codex/retain-window-resizes"
     ]
    }
   ]
@@ -12313,21 +12313,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-28T21:00:40Z",
+  "pushed_at": "2026-12-29T04:17:28Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-28T20:43:17Z",
+    "last_commit": "2026-12-29T03:47:42Z",
     "subjects": [
-     "Merge ql-native60 into main（gate2）",
-     "Merge contrib/credits-v2 into main（gate2）",
-     "Merge fix/gfx-builtin-driver-note into main（gate2）",
-     "Merge gate/android-ccdeps-all-keys into main（gate2）",
-     "出包失败提示：自带图形驱动的程序单独说明原因（D-5MAY #2796）",
-     "Merge take/pr3570 into main（gate2）",
-     "Merge fix/rt-group-no-cross-dep into main（gate2）",
-     "Merge take/pr3588 into main（gate2）"
+     "Merge fix/vk-ft-newfix-hint into main（gate2）",
+     "android-vk sim_shard_test ⑦ 缺表提示：新夹具照手加一行，不叫人从 CI 日志重生成",
+     "Merge fix/vk-over-check-avg into main（gate2）",
+     "Merge fix/bf-fn-lock into main（gate2）",
+     "android-vk 用时表过时提示：只看热的模拟档累计，不看基线与头一档",
+     "Merge fix/tv-export-extracted into main（gate2）",
+     "Merge fix/vk-fence-waiters-cache into main（gate2）",
+     "android-vk 带编译的独立夹具：编进去的源一律放仓内固定目录"
     ]
    }
   ]
@@ -12736,21 +12736,21 @@
   ]
  },
  "simipoB/Arceus-Native-Android": {
-  "pushed_at": "2026-12-27T07:52:53Z",
+  "pushed_at": "2026-12-29T05:33:02Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-27T07:52:22Z",
+    "last_commit": "2026-12-29T05:18:43Z",
     "subjects": [
+     "README: 1.2.3 also moves the performance overlay",
+     "The performance overlay starts past the screen's rounded corner, which hid the fps on some phones (#221)",
+     "No coloured patches on ground and rocks in the shade: their sharp outline is drawn in the sun only; 1.2.3",
      "BUG CAPTURE button at the top right of the game: one tap records ten seconds",
      "The issue page is open again: README and guides say so",
      "Record a bug: ten seconds of play written into the debug report, issues open again",
      "Arceus Native 1.2.1",
-     "Online rooms: a short connection drop no longer ends the session (the reconnection finishing at the wrong moment dropped everyone)",
-     "Menu: everything moves smoothly, pages are made ten times faster",
-     "Settings menu rebuilt: a Game page, grouped rows with choices in place, switches, Advanced apart, controller navigation; the question before the first start is gone (Auto until the player picks a mode)",
-     "README: only Snapdragon and Exynos (Xclipse) phones are supported"
+     "Online rooms: a short connection drop no longer ends the session (the reconnection finishing at the wrong moment dropped everyone)"
     ]
    }
   ]
@@ -14244,21 +14244,21 @@
   "branches": []
  },
  "Link-248/asterwake": {
-  "pushed_at": "2026-12-28T21:19:01Z",
+  "pushed_at": "2026-12-29T00:33:35Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-28T21:13:55Z",
+    "last_commit": "2026-12-28T23:39:07Z",
     "subjects": [
+     "fix: ignore embedded assembly text when comparing shaders",
      "fix: show the new look once after an update",
      "docs: highlight Ko-fi and Discord above a smaller app screenshot",
      "Merge pull request #110 from Link-248/release/2.0.0",
      "feat: Asterwake 2.0.0",
      "ci: run tool and graphics tests concurrently on the same Mac",
      "feat: Asterwake 2.0.0",
-     "test: verify fence deadlines independently of runner scheduling",
-     "test: give the preparation service and policy the same simulated CPU count"
+     "test: verify fence deadlines independently of runner scheduling"
     ]
    }
   ]
@@ -14411,21 +14411,21 @@
   ]
  },
  "Royal-Leiru/evenwake": {
-  "pushed_at": "2026-12-25T01:40:49Z",
+  "pushed_at": "2026-12-29T01:35:49Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-25T01:29:52Z",
+    "last_commit": "2026-12-29T00:23:14Z",
     "subjects": [
-     "README: which place is shown as 60",
-     "Evenwake's own front page: Asterwake's README moves to docs, its issue forms, tip link and automatic checks are left out",
-     "README: Hyrule Field with the bottom screen",
-     "Bottom screen: an Apps button, and buttons over the stats page to turn it back on or open an app; 1.4",
-     "Bottom screen: Mario Kart World's course map in the middle of the live picture",
-     "README: the bottom screen, measured on and off",
-     "Merge branch 'release/evenwake' into feature/dual",
-     "Docs: advanced settings table"
+     "README: how long the first start takes",
+     "README: what 1.5 does and measures",
+     "Every recorded pipeline is made before the game starts",
+     "The update page names Evenwake's versions as its releases do",
+     "Evenwake checks its own GitHub releases for updates",
+     "Ocarina notes: what fewer registers gain in Hyrule Field",
+     "The bundled driver orders vertex and compute shaders for fewer registers",
+     "Bottom screen: chests, doors, bosses, shops, hearts and entrances on the map, once the game counts them as found"
     ]
    }
   ]
