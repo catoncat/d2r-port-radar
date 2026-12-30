@@ -1784,21 +1784,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-29T06:49:52Z",
+  "pushed_at": "2026-12-30T05:53:41Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T06:49:51Z",
+    "last_commit": "2026-12-30T05:53:40Z",
     "subjects": [
+     "radar 2026-12-30",
      "radar 2026-12-29",
      "radar 2026-12-28",
      "radar 2026-12-27",
      "radar 2026-12-26",
      "radar 2026-12-25",
      "radar 2026-12-24",
-     "radar 2026-12-23",
-     "radar 2026-12-22"
+     "radar 2026-12-23"
     ]
    }
   ]
@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-29T23:28:35Z",
+  "pushed_at": "2026-12-30T06:41:51Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T23:28:23Z",
+    "last_commit": "2026-12-30T06:41:41Z",
     "subjects": [
-     "docs/shaders: record M1 Pro verification of coherent global loads (#4581)",
-     "games/04001A3028890000: add Clive Barker's Hellraiser: Revival (Switch 2) profile",
-     "gfx/nvn: optimize deferred uniform tracking and elide invariant stencil stores",
-     "nvn/feedback: match same-pass feedback across aliased texture serials (#4645)",
-     "host/loader: distinguish SDK 0.x from unknown SDK major (#4647)",
-     "games/0400E5502720C000: add TRUXTON EXTREME (Switch 2) profile",
-     "chain/xlate: mark Ampere .STRONG.GPU/.STRONG.SYS storage buffers coherent (#4581)",
-     "games/01006F900BF8E000: add Everybody 1-2-Switch! 1.0.1 profile"
+     "packing/tests: change bundle modes regardless of the umask",
+     "tools/regress: let impact run without macOS libproc (#4702)",
+     "tools/usage: include NVN games in offline archive impact (#4701)",
+     "nvn/pso: reuse library digests across offline archive keys and batches (#4699)",
+     "tools/prewarm: import inbox seed lists",
+     "gfx/gl: keep texture layers and levels, order pixel buffer copies (#4692)",
+     "nvn/shaders: find sibling libraries below a non-ASCII app name (#4695)",
+     "host/ldn: end the connection of a player who stops reading (PR #4696)"
     ]
    }
   ]
@@ -1964,21 +1964,21 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-29T19:56:07Z",
+  "pushed_at": "2026-12-30T06:20:30Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T19:56:05Z",
+    "last_commit": "2026-12-30T06:20:29Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（243 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）",
-     "chore: 自动同步 Star 地图（240 个项目）",
-     "chore: 自动同步 Star 地图（239 个项目）"
+     "chore: 自动同步 Star 地图（240 个项目）"
     ]
    }
   ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-29T17:22:45Z",
+  "pushed_at": "2026-12-29T23:45:40Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T17:22:43Z",
+    "last_commit": "2026-12-29T23:45:39Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -10350,21 +10350,21 @@
   "branches": []
  },
  "Xc1Ym/LumaNX": {
-  "pushed_at": "2026-12-28T05:46:23Z",
+  "pushed_at": "2026-12-30T04:09:20Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-28T05:46:12Z",
+    "last_commit": "2026-12-30T04:09:18Z",
     "subjects": [
+     "chore: prepare LumaNX 0.5.3 release",
+     "chore: sync tested nxnative snapshot",
+     "Merge pull request #91 from Xc1Ym/codex/fix-controller-focus-regression",
+     "test: connect controller fixtures through the native discovery path",
      "chore: sync tested nxnative snapshot",
      "Merge pull request #89 from Xc1Ym/codex/fix-nxnative-fullscreen-observer",
      "fix: support both directory and layered nxnative NUP packers",
-     "fix: restore nxnative sync after macOS fullscreen and focus changes",
-     "chore: sync tested nxnative snapshot",
-     "chore: sync tested nxnative snapshot",
-     "chore: sync tested nxnative snapshot",
-     "Merge pull request #88 from aniceberg/codex/zstd-abi-87"
+     "fix: restore nxnative sync after macOS fullscreen and focus changes"
     ]
    }
   ]
@@ -10848,7 +10848,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-29T18:19:50Z",
+  "pushed_at": "2026-12-30T06:12:40Z",
   "branches": [
    {
     "branch": "main",
@@ -11385,21 +11385,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-29T19:54:56Z",
+  "pushed_at": "2026-12-30T06:21:52Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-29T19:54:56Z",
+    "last_commit": "2026-12-30T06:21:52Z",
     "subjects": [
-     "Merge pull request #965 from TechnoOerba/pr/mods-made-later",
-     "Changelog entry for mods whose files the game still makes",
-     "Merge pull request #964 from TechnoOerba/pr/coop-credits",
-     "Changelog entry for the co-op credits",
-     "A mod whose files the game still makes counts for the safe start once it has run",
-     "Credit co-op to the three people who built it",
-     "Merge pull request #957 from jmars125/catalog/28-installing-a-mod",
-     "Merge pull request #956 from jmars125/catalog/25-saves"
+     "Merge pull request #913 from m90403/coop/turn-on",
+     "Merge pull request #919 from WarpedEdge/feat/coop-network-rows",
+     "Merge pull request #975 from TechnoOerba/pr/docs-pictures-030",
+     "Merge pull request #974 from TechnoOerba/pr/coop-elma-leader",
+     "Merge pull request #973 from TechnoOerba/pr/whatsnew-catalog",
+     "Merge pull request #971 from TechnoOerba/pr/whatsnew-earlier",
+     "Merge pull request #966 from TechnoOerba/pr/example-mod-names",
+     "Merge pull request #972 from TechnoOerba/pr/mod-pages-f1-mods"
     ]
    }
   ]
@@ -11746,21 +11746,21 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-29T01:56:24Z",
+  "pushed_at": "2026-12-29T23:54:59Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T01:56:24Z",
+    "last_commit": "2026-12-29T23:54:59Z",
     "subjects": [
+     "Merge pull request #460 from AksharDP/t3/builtin-fsr-pages",
+     "Build the luminance pyramids of the built-in FSR with 32-bit floats",
      "Merge pull request #376 from AksharDP/t3/fix-issue-342",
      "Merge remote-tracking branch 'origin/main' into t3/review-issue-342-pr",
      "Merge pull request #458 from AksharDP/t3/low-res-edge-and-menu-text",
      "Cover the last column at 426x240 and explain low resolutions in the menu",
      "Merge the FSR crash fix for Blade awakenings into current main",
-     "Merge pull request #457 from ShannoonRuaaa/codex/low-resolution-455",
-     "Offer eight lower XC2 game resolutions down to 426x240",
-     "Merge pull request #456 from ShannoonRuaaa/codex/retain-window-resizes"
+     "Merge pull request #457 from ShannoonRuaaa/codex/low-resolution-455"
     ]
    }
   ]
@@ -12313,21 +12313,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-29T19:20:20Z",
+  "pushed_at": "2026-12-30T03:20:50Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T19:18:02Z",
+    "last_commit": "2026-12-30T03:16:08Z",
     "subjects": [
+     "Merge fix/t-result-lint-base-ancestor into main（gate2）",
+     "t_result_lint：基准找不到分叉点 / 不存在时当场报红，不再静默退回去扫全仓",
      "Merge fix/nostall-linux-ppid-cmdline into main（gate2）",
      "Merge fix/gallery-clip-samples into main（gate2）",
      "test(launcher-gallery): drop only off-clip samples instead of skipping whole rings",
      "Merge fix/android-nvn-direct-gpfifo into main（gate2）",
      "Merge fix/gallery-ring-clip-edge into main（gate2）",
-     "Merge fix/warm-test-fake-race into main（gate2）",
-     "test(launcher-gallery): skip focus rings whose sampled margin spills past the scroll clip",
-     "Merge fix/vsync-test-orphan-beat into main（gate2）"
+     "Merge fix/warm-test-fake-race into main（gate2）"
     ]
    }
   ]
@@ -13439,21 +13439,21 @@
   ]
  },
  "aoxzh/bayo3-recomp": {
-  "pushed_at": "2026-12-29T11:33:46Z",
+  "pushed_at": "2026-12-30T03:47:18Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T11:33:39Z",
+    "last_commit": "2026-12-30T03:17:14Z",
     "subjects": [
+     "Sync from private ce78201",
+     "Sync from private c754546",
      "Sync from private d7f6d77",
      "Sync from private 59e2d30 (with uncommitted changes)",
      "Sync from private 418684a",
      "Sync from private a1a4f95 (with uncommitted changes)",
      "Sync from private 4fd5220",
-     "Sync from private 5394393",
-     "Sync from private 79f6b70 (with uncommitted changes)",
-     "Sync from private 925cf5d"
+     "Sync from private 5394393"
     ]
    }
   ]
@@ -14462,6 +14462,26 @@
      "Document fork migration and confirmed 1.0.35 scale fix",
      "Fix 3D resolution scale for game revision 1.0.35",
      "Use in-game graphics settings and simplify fork to English and Polish"
+    ]
+   }
+  ]
+ },
+ "hooxielooxie/Rekarina": {
+  "pushed_at": "2026-12-22T11:29:16Z",
+  "branches": [
+   {
+    "branch": "main",
+    "mirror": false,
+    "last_commit": "2026-12-22T11:29:13Z",
+    "subjects": [
+     "The project's page reads the same on GitHub and on RecompLauncher",
+     "The RTX 5070 joins the numbers of real PCs",
+     "Say in recomplauncher.json that the game shows its own Discord status (#22)",
+     "The project's page shows the RecompLauncher badge again",
+     "The project's page, documents and issue forms are written anew",
+     "Rekarina 2.0.11: the sources",
+     "Rekarina 2.0.10: the sources",
+     "Rekarina 2.0.9: the sources"
     ]
    }
   ]
