@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-30T06:41:51Z",
+  "pushed_at": "2026-12-30T17:02:54Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-30T06:41:41Z",
+    "last_commit": "2026-12-30T16:51:22Z",
     "subjects": [
-     "packing/tests: change bundle modes regardless of the umask",
-     "tools/regress: let impact run without macOS libproc (#4702)",
-     "tools/usage: include NVN games in offline archive impact (#4701)",
-     "nvn/pso: reuse library digests across offline archive keys and batches (#4699)",
+     "gfx/nvn: fix mesh OMAP/ViewportMask, sparse TARGET_BUFFER unmap, and SHADER_CODE pool gmem admission (#4644)",
+     "game: Chants Of Sennaar 1.0.3 profile",
+     "game: Maestro 1.0.4 profile",
+     "game: AIRPORT HERO Centrair 20TH ANNIVERSARY profile (1.0.7)",
      "tools/prewarm: import inbox seed lists",
-     "gfx/gl: keep texture layers and levels, order pixel buffer copies (#4692)",
-     "nvn/shaders: find sibling libraries below a non-ASCII app name (#4695)",
-     "host/ldn: end the connection of a player who stops reading (PR #4696)"
+     "games/0100544020572000: shrink Atelier Yumia iOS VA reservation to 15 GiB",
+     "docs/games: update 41 notes that still say their prewarm list is empty (#4700)",
+     "gfx/mtl: enforce Metal whole writeMask on RGB9E5Float attachments"
     ]
    }
   ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-29T23:45:40Z",
+  "pushed_at": "2026-12-30T06:44:04Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T23:45:39Z",
+    "last_commit": "2026-12-30T06:44:03Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4229,21 +4229,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-29T13:26:59Z",
+  "pushed_at": "2026-12-30T10:10:07Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T13:16:00Z",
+    "last_commit": "2026-12-30T09:03:35Z",
     "subjects": [
-     "fix(build): an installation that fails leaves the files somebody put into the app where they were (after 9952a97b0)",
-     "test(build): the stand-in Python environments have pip, as a real one does (after 9952a97b0)",
-     "fix(build): a Python environment without pip is made again, and a file somebody put into the app goes beside it (site reports 2110, 2114, 2115)",
-     "fix(graphics): a thread that waits for failed GPU work says why it failed (site reports 2143, 2150, 2151)",
-     "fix(fefw): the shared gamepad headers, so its runtime compiles again",
-     "fix(input): a controller macOS already shows keeps the automatic mouse mode off (after PRs #2693 and #2709)",
-     "test(input): TOTK_MOUSE_AUTO=1 lets a test run start the automatic mouse mode (after PR #2693)",
-     "test(tk2): the mouse routing probe stands in for the controller check of the automatic mouse mode (after PR #2693)"
+     "test(bw2): the save thumbnail test goes with the reference-counted copies (after PRs #2725 and #2731)",
+     "fix(cp77): builds again with games/totk's totk_nvn_ext.c (after PR #2725)",
+     "Merge pull request #2726 from 1395490241lhj-code: feat(tk2): optional plain copy instead of the game's sharpening draw at native 4K (off by default)",
+     "Merge pull request #2729 from NicolasV15: feat(botw2): add built-in invincible, infinite stamina, and infinite arrows cheats",
+     "Merge pull request #2727 from NicolasV15: fix(botw2): enable transition hold (#2138), dirty split, memory saver, pt-BR, runtime PCHTXT, and bw2.bin",
+     "Merge pull request #2731 from NicolasV15: fix(botw2): fix 2nd+ manual save black caption thumbnail and hold 30 fps during pre-rendered movies",
+     "Merge pull request #2725 from NicolasV15: fix(nvn): eliminate recording-handle boot crash and shard live copy index",
+     "fix(bw2): Breath of the Wild NS2 replays on the game's thread again by default (after PR #2704)"
     ]
    }
   ]
@@ -4637,7 +4637,7 @@
   ]
  },
  "inksnw/d2r-mobile": {
-  "pushed_at": "2026-10-21T14:36:19Z",
+  "pushed_at": "2026-12-30T07:16:50Z",
   "branches": []
  },
  "shrekzki/d2r-mobile": {
@@ -9585,21 +9585,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-29T13:22:51Z",
+  "pushed_at": "2026-12-30T16:21:01Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T13:22:49Z",
+    "last_commit": "2026-12-30T09:15:20Z",
     "subjects": [
-     "Merge pull request #2048 from LNPANDY/fix/mac-launcher-audit-batch",
-     "Merge pull request #2047 from LNPANDY/fix/engine-ios-audit-batch",
-     "Merge pull request #2046 from LNPANDY/fix/qt-win-ci-audit-batch",
-     "fix(engine): link hle_profile.c into t_lan_discovery in patch 0097",
-     "Merge pull request #2045 from nicholas-1vbw/fix/ios-empty-smb-listings",
-     "fix(engine,ios): batch audit fixes for M1 target, teardown, runtime profile, RomFS overlay, and shell",
-     "Fix Mac launcher NUP parsing, async races, Switch 2 detection, and Pro gamepad calibration",
-     "Merge pull request #1848 from ricoyudog/fix/ios-shell-cpu-target-apple-m1"
+     "Merge pull request #2053 from LNPANDY/fix/ios-signing-expiry-false-positive",
+     "Merge pull request #2050 from Sophomoresty/fix/ios-shell-code-variants",
+     "Merge pull request #2052 from LNPANDY/fix/nup-extracted-space-check",
+     "Merge pull request #1995 from SaltedTan/t3/implement-1089-motion-settings-on-mac",
+     "fix(ios): eliminate false-positive signing expiry banners and add reminder toggle",
+     "Fix preflight space check reusing NUP and dump extractions",
+     "Load code variant settings and RomFS data in the iOS shell",
+     "Merge pull request #2048 from LNPANDY/fix/mac-launcher-audit-batch"
     ]
    }
   ]
@@ -10541,21 +10541,21 @@
   "branches": []
  },
  "Carter54git/Greates-Games-Decompilations-List": {
-  "pushed_at": "2026-12-29T18:51:03Z",
+  "pushed_at": "2026-12-30T15:56:38Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T18:51:01Z",
+    "last_commit": "2026-12-30T15:56:37Z",
     "subjects": [
+     "Update decomp catalog and latest additions for December 30",
      "Apply community suggestions and correct decomp catalog entries",
      "Update decomp catalog and latest additions for December 29",
      "Update decomp catalog and latest additions for December 28",
      "Add December 27 projects, restore missing catalog entries and reconcile totals",
      "Update decomp catalog for December 26",
      "Update decomp catalog and latest additions for December 25",
-     "Update decomp catalog and latest additions for December 24",
-     "Update game catalogs for December 23"
+     "Update decomp catalog and latest additions for December 24"
     ]
    }
   ]
@@ -10632,21 +10632,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-29T21:13:22Z",
+  "pushed_at": "2026-12-30T12:56:33Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T21:09:57Z",
+    "last_commit": "2026-12-30T12:56:33Z",
     "subjects": [
+     "Merge pull request #890 from mamcjr/fix/cheats-page",
+     "Cheats: the page shows on every game version, and another version's file is not imported",
+     "Merge pull request #888 from mamcjr/feat/settings-export",
+     "Settings and touch layout: export, import and undo",
      "Merge pull request #885 from mamcjr/rel/0.9.5",
      "Merge pull request #884 from mamcjr/merge/brlfc-10",
      "0.9.5-beta: version bump and READMEs",
-     "Merge pull request #849 from brLFC",
-     "Merge pull request #757 from brLFC",
-     "Merge pull request #834 from brLFC",
-     "Merge pull request #801 from brLFC",
-     "Merge pull request #851 from brLFC"
+     "Merge pull request #849 from brLFC"
     ]
    }
   ]
@@ -10848,7 +10848,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-30T06:12:40Z",
+  "pushed_at": "2026-12-30T16:48:32Z",
   "branches": [
    {
     "branch": "main",
@@ -11385,21 +11385,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-30T06:21:52Z",
+  "pushed_at": "2026-12-30T16:35:31Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-30T06:21:52Z",
+    "last_commit": "2026-12-30T16:35:30Z",
     "subjects": [
-     "Merge pull request #913 from m90403/coop/turn-on",
-     "Merge pull request #919 from WarpedEdge/feat/coop-network-rows",
-     "Merge pull request #975 from TechnoOerba/pr/docs-pictures-030",
-     "Merge pull request #974 from TechnoOerba/pr/coop-elma-leader",
-     "Merge pull request #973 from TechnoOerba/pr/whatsnew-catalog",
-     "Merge pull request #971 from TechnoOerba/pr/whatsnew-earlier",
-     "Merge pull request #966 from TechnoOerba/pr/example-mod-names",
-     "Merge pull request #972 from TechnoOerba/pr/mod-pages-f1-mods"
+     "Merge pull request #981 from TechnoOerba/pr/publish-a-mod",
+     "Merge pull request #980 from TechnoOerba/pr/linked-zip-script",
+     "Merge pull request #978 from TechnoOerba/pr/coop-levels",
+     "Leave out of the publishing page what the library can't take yet",
+     "Add the changelog line for the publishing page",
+     "Merge pull request #967 from TechnoOerba/pr/player-docs-030",
+     "Changelog for #980",
+     "Changelog line for #978"
     ]
    }
   ]
@@ -12313,21 +12313,21 @@
   ]
  },
  "jhaizhou-ops/S2Arm": {
-  "pushed_at": "2026-12-30T03:20:50Z",
+  "pushed_at": "2026-12-30T15:02:19Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-30T03:16:08Z",
+    "last_commit": "2026-12-30T14:58:33Z",
     "subjects": [
-     "Merge fix/t-result-lint-base-ancestor into main（gate2）",
-     "t_result_lint：基准找不到分叉点 / 不存在时当场报红，不再静默退回去扫全仓",
-     "Merge fix/nostall-linux-ppid-cmdline into main（gate2）",
-     "Merge fix/gallery-clip-samples into main（gate2）",
-     "test(launcher-gallery): drop only off-clip samples instead of skipping whole rings",
-     "Merge fix/android-nvn-direct-gpfifo into main（gate2）",
-     "Merge fix/gallery-ring-clip-edge into main（gate2）",
-     "Merge fix/warm-test-fake-race into main（gate2）"
+     "Merge fix/romfs-image-zstd-one-frame into main（gate2）",
+     "Merge fix/nonsdk-entry into main（gate2）",
+     "Merge fix/subgroup-stages-1228 into main（gate2）",
+     "nx_unpack 建资源镜像：zstd 段只解一帧，帧后补齐的字节不读",
+     "Merge fix/tv-eva-all into main（gate2）",
+     "Merge take/pr3632 into main（gate2）",
+     "起局：没有任天堂 SDK 入口的程序照 Horizon 从模块入口起，走通用 GPU 路径（#3631）",
+     "Merge feat/prewarm-trace-keys into main（gate2）"
     ]
    }
   ]
@@ -13814,21 +13814,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-12-29T11:34:41Z",
+  "pushed_at": "2026-12-30T11:20:51Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T11:34:40Z",
+    "last_commit": "2026-12-30T11:20:49Z",
     "subjects": [
+     "chore: daily refresh 2026-12-30",
      "chore: daily refresh 2026-12-29",
      "chore: daily refresh 2026-12-28",
      "chore: daily refresh 2026-12-27",
      "chore: daily refresh 2026-12-26",
      "chore: daily refresh 2026-12-25",
      "chore: daily refresh 2026-12-24",
-     "chore: daily refresh 2026-12-23",
-     "chore: daily refresh 2026-12-22"
+     "chore: daily refresh 2026-12-23"
     ]
    }
   ]
@@ -14244,21 +14244,21 @@
   "branches": []
  },
  "Link-248/asterwake": {
-  "pushed_at": "2026-12-29T18:57:31Z",
+  "pushed_at": "2026-12-30T16:39:56Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T18:57:18Z",
+    "last_commit": "2026-12-30T16:39:55Z",
     "subjects": [
-     "docs: keep both Android download links on the latest release",
-     "test: check report details when queued preparation restarts",
-     "fix: keep the private report reader out of Android preparation tools",
-     "feat: report game and preparation problems privately from Android",
-     "ci: announce published releases in Discord",
-     "fix: improve preparation, save imports and texture updates for 2.0.3 (#123)",
-     "fix: declare the preparation queue request map as serializable",
-     "test: isolate the pass classifier in the kept pipeline fixture"
+     "fix: keep cutting the allocator constructor when its fixed pointer is unclear",
+     "fix(ue_malloc): populate FMallocBinned3 fixed global pointers on cut constructor",
+     "fix: list MAILBOX among the present modes of a Vulkan game's surface",
+     "Classify the Android memory exit pattern as a diagnostic in the UI inventory",
+     "perf: ship the updated Universal compiler and skip unused fragment backups on supported hardware",
+     "perf: speed up shader preparation and resume after storage pressure",
+     "test: Match large Automatic images to packaged array layouts",
+     "fix: Check available memory before large Automatic texture uploads on 8 GB"
     ]
    }
   ]
@@ -14435,14 +14435,14 @@
   "branches": []
  },
  "chudczan/d2r-mobile": {
-  "pushed_at": "2026-12-29T20:33:16Z",
+  "pushed_at": "2026-12-30T16:09:03Z",
   "branches": [
    {
     "branch": "android-mali-panvk-polish",
-    "ahead": 16,
+    "ahead": 19,
     "behind": 24,
-    "files": 83,
-    "real_files": 81,
+    "files": 88,
+    "real_files": 86,
     "dirs": [
      "dm/android",
      "dm/gfx",
@@ -14452,16 +14452,16 @@
      "dm/third_party",
      "dm/tools"
     ],
-    "last_commit": "2026-12-29T20:32:07Z",
+    "last_commit": "2026-12-30T16:07:50Z",
     "subjects": [
+     "Add saved dock/handheld choice and controller main-menu app exit",
+     "Enable Android trace markers and bounded swapchain buffer probe",
+     "Allow bounded one-shot CPU profiling from private Android request",
      "Record unsuccessful occlusion-cost A/B diagnostic on Mali-G57",
      "Document no measurable gain from no-load A/B on Mali-G57",
      "Record short cave combat validation after report batching",
      "Record on-device A/B improvement from deferred host reports",
-     "Defer host-clock reports until GPU slot completion on timestamp-less queues",
-     "Document fork migration and confirmed 1.0.35 scale fix",
-     "Fix 3D resolution scale for game revision 1.0.35",
-     "Use in-game graphics settings and simplify fork to English and Polish"
+     "Defer host-clock reports until GPU slot completion on timestamp-less queues"
     ]
    }
   ]
@@ -14485,5 +14485,13 @@
     ]
    }
   ]
+ },
+ "Gummyhihi/d2r-mobile-mod": {
+  "pushed_at": "2026-12-30T16:02:02Z",
+  "branches": []
+ },
+ "ahviplc/d2r-mobile": {
+  "pushed_at": "2026-12-30T08:58:23Z",
+  "branches": []
  }
 }
