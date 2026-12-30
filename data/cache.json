@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-30T17:02:54Z",
+  "pushed_at": "2026-12-30T23:42:38Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-30T16:51:22Z",
+    "last_commit": "2026-12-30T23:31:25Z",
     "subjects": [
+     "gfx/nvn: recycle gmem_map buffers, bound inner loops, hoist 1D pool reads",
      "gfx/nvn: fix mesh OMAP/ViewportMask, sparse TARGET_BUFFER unmap, and SHADER_CODE pool gmem admission (#4644)",
      "game: Chants Of Sennaar 1.0.3 profile",
      "game: Maestro 1.0.4 profile",
      "game: AIRPORT HERO Centrair 20TH ANNIVERSARY profile (1.0.7)",
      "tools/prewarm: import inbox seed lists",
      "games/0100544020572000: shrink Atelier Yumia iOS VA reservation to 15 GiB",
-     "docs/games: update 41 notes that still say their prewarm list is empty (#4700)",
-     "gfx/mtl: enforce Metal whole writeMask on RGB9E5Float attachments"
+     "docs/games: update 41 notes that still say their prewarm list is empty (#4700)"
     ]
    }
   ]
@@ -1964,21 +1964,21 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-30T06:20:30Z",
+  "pushed_at": "2026-12-30T19:29:31Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-30T06:20:29Z",
+    "last_commit": "2026-12-30T19:29:30Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（243 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）",
-     "chore: 自动同步 Star 地图（242 个项目）",
-     "chore: 自动同步 Star 地图（240 个项目）"
+     "chore: 自动同步 Star 地图（242 个项目）"
     ]
    }
   ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-30T06:44:04Z",
+  "pushed_at": "2026-12-30T17:06:46Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-30T06:44:03Z",
+    "last_commit": "2026-12-30T17:06:44Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -9585,21 +9585,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-30T16:21:01Z",
+  "pushed_at": "2026-12-30T21:38:06Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-30T09:15:20Z",
+    "last_commit": "2026-12-30T18:03:27Z",
     "subjects": [
-     "Merge pull request #2053 from LNPANDY/fix/ios-signing-expiry-false-positive",
-     "Merge pull request #2050 from Sophomoresty/fix/ios-shell-code-variants",
-     "Merge pull request #2052 from LNPANDY/fix/nup-extracted-space-check",
-     "Merge pull request #1995 from SaltedTan/t3/implement-1089-motion-settings-on-mac",
-     "fix(ios): eliminate false-positive signing expiry banners and add reminder toggle",
-     "Fix preflight space check reusing NUP and dump extractions",
-     "Load code variant settings and RomFS data in the iOS shell",
-     "Merge pull request #2048 from LNPANDY/fix/mac-launcher-audit-batch"
+     "Merge pull request #2060 from LNPANDY/release/v1.5.9",
+     "Bump version to 1.5.9 and add v1.5.9 release notes",
+     "Merge pull request #2059 from LNPANDY/sync/upstream-94bb0371e364",
+     "patches(0041,0054): fix t_serial_owner closing brace and t_shmap_warm owner restore",
+     "ci(host-tests): skip tmp-* shard mkdir commands in run_host_tests_ci",
+     "patches(0041): fix teardown, haptics, output stream, and svc watcher tests",
+     "Sync upstream engine to 94bb0371e364",
+     "Merge pull request #2053 from LNPANDY/fix/ios-signing-expiry-false-positive"
     ]
    }
   ]
@@ -10632,7 +10632,7 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-30T12:56:33Z",
+  "pushed_at": "2026-12-30T20:21:35Z",
   "branches": [
    {
     "branch": "main",
@@ -10848,7 +10848,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-30T16:48:32Z",
+  "pushed_at": "2026-12-30T18:16:01Z",
   "branches": [
    {
     "branch": "main",
@@ -11385,21 +11385,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-30T16:35:31Z",
+  "pushed_at": "2026-12-30T23:34:37Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-30T16:35:30Z",
+    "last_commit": "2026-12-30T23:34:36Z",
     "subjects": [
-     "Merge pull request #981 from TechnoOerba/pr/publish-a-mod",
-     "Merge pull request #980 from TechnoOerba/pr/linked-zip-script",
-     "Merge pull request #978 from TechnoOerba/pr/coop-levels",
-     "Leave out of the publishing page what the library can't take yet",
-     "Add the changelog line for the publishing page",
-     "Merge pull request #967 from TechnoOerba/pr/player-docs-030",
-     "Changelog for #980",
-     "Changelog line for #978"
+     "Merge pull request #1003 from TechnoOerba/pr/update-window-fixes",
+     "Merge pull request #1002 from TechnoOerba/pr/candidate-notes",
+     "Changelog: #1003",
+     "Changelog: #1002",
+     "Bring the cursor back on Enter after a mouse click in the update windows",
+     "Say how to gather a release candidate's notes",
+     "Keep the version off its label in the update windows, and let Enter press at once",
+     "Ship a release candidate's What's new notes in its package"
     ]
    }
   ]
@@ -11914,21 +11914,21 @@
   ]
  },
  "simipoB/Galar-Native-Android": {
-  "pushed_at": "2026-12-28T02:13:40Z",
+  "pushed_at": "2026-12-30T23:23:20Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-28T02:12:03Z",
+    "last_commit": "2026-12-30T23:21:52Z",
     "subjects": [
+     "Version 1.2.5, the final version: README",
+     "Pipelines that crashed the driver's compiler are tried again in a plainer form before they are left out (missing faces, hands and trees, Paldea #48); the overlay names this run's driver",
+     "No crash when the phone's audio gets stuck: the game's sound buffers keep moving while the device is stopped and restarted on its own thread (Paldea #50)",
+     "The performance overlay starts past the screen's rounded corner, which hid the fps on some phones (Arceus #221)",
      "Version 1.2.4: README",
      "Sword / Shield: the game's own 30 in the stadiums you walk in, so the crowd no longer jumps (#475)",
      "Version 1.2.3: README",
-     "720p draws the 3D at 720 lines instead of shrinking only the window; Xclipse: 16-bit shader maths and the GPU texture converter off (#473)",
-     "BUG CAPTURE button at the top right of the game: one tap records ten seconds",
-     "The issue page is open again: README and guides say so",
-     "Record a bug: ten seconds of play written into the debug report, issues open again",
-     "Galar Native 1.2.1"
+     "720p draws the 3D at 720 lines instead of shrinking only the window; Xclipse: 16-bit shader maths and the GPU texture converter off (#473)"
     ]
    }
   ]
@@ -12736,21 +12736,21 @@
   ]
  },
  "simipoB/Arceus-Native-Android": {
-  "pushed_at": "2026-12-29T05:33:02Z",
+  "pushed_at": "2026-12-30T23:23:56Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-29T05:18:43Z",
+    "last_commit": "2026-12-30T23:21:52Z",
     "subjects": [
+     "Version 1.2.4, the final version: README",
+     "Pipelines that crashed the driver's compiler are tried again in a plainer form before they are left out (missing faces, hands and trees, Paldea #48); the overlay names this run's driver",
+     "No crash when the phone's audio gets stuck: the game's sound buffers keep moving while the device is stopped and restarted on its own thread (Paldea #50)",
      "README: 1.2.3 also moves the performance overlay",
      "The performance overlay starts past the screen's rounded corner, which hid the fps on some phones (#221)",
      "No coloured patches on ground and rocks in the shade: their sharp outline is drawn in the sun only; 1.2.3",
      "BUG CAPTURE button at the top right of the game: one tap records ten seconds",
-     "The issue page is open again: README and guides say so",
-     "Record a bug: ten seconds of play written into the debug report, issues open again",
-     "Arceus Native 1.2.1",
-     "Online rooms: a short connection drop no longer ends the session (the reconnection finishing at the wrong moment dropped everyone)"
+     "The issue page is open again: README and guides say so"
     ]
    }
   ]
@@ -14173,19 +14173,19 @@
   "branches": []
  },
  "thunderfireCN/livecontainer-sources": {
-  "pushed_at": "2026-12-28T18:56:03Z",
+  "pushed_at": "2026-12-30T22:15:56Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-28T18:56:02Z",
+    "last_commit": "2026-12-30T22:15:56Z",
     "subjects": [
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
-     "Add WQFiles to 实用工具 category",
+     "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases"
     ]
@@ -14244,21 +14244,21 @@
   "branches": []
  },
  "Link-248/asterwake": {
-  "pushed_at": "2026-12-30T16:39:56Z",
+  "pushed_at": "2026-12-30T22:09:56Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-30T16:39:55Z",
+    "last_commit": "2026-12-30T22:09:15Z",
     "subjects": [
-     "fix: keep cutting the allocator constructor when its fixed pointer is unclear",
-     "fix(ue_malloc): populate FMallocBinned3 fixed global pointers on cut constructor",
-     "fix: list MAILBOX among the present modes of a Vulkan game's surface",
-     "Classify the Android memory exit pattern as a diagnostic in the UI inventory",
-     "perf: ship the updated Universal compiler and skip unused fragment backups on supported hardware",
-     "perf: speed up shader preparation and resume after storage pressure",
-     "test: Match large Automatic images to packaged array layouts",
-     "fix: Check available memory before large Automatic texture uploads on 8 GB"
+     "test: the sparse buffer test's pool starts at a page, as real pools do",
+     "fix: a page of tracked memory counts as written before it becomes writable",
+     "fix: a sound output that cannot be stopped is closed, so it no longer reads the queue beside the silent sink",
+     "docs: comments and references say what the code is now",
+     "fix: press and hold works on Home's large card and on the buttons under Getting ready",
+     "test: a buffer's address may share its cache slot with another buffer's",
+     "test: the capture tests find nvn_capture.c in runtime/gpu",
+     "docs: runtime/gpu says what it is now"
     ]
    }
   ]
@@ -14435,14 +14435,14 @@
   "branches": []
  },
  "chudczan/d2r-mobile": {
-  "pushed_at": "2026-12-30T16:09:03Z",
+  "pushed_at": "2026-12-30T21:58:09Z",
   "branches": [
    {
     "branch": "android-mali-panvk-polish",
-    "ahead": 19,
+    "ahead": 22,
     "behind": 24,
-    "files": 88,
-    "real_files": 86,
+    "files": 91,
+    "real_files": 89,
     "dirs": [
      "dm/android",
      "dm/gfx",
@@ -14452,16 +14452,16 @@
      "dm/third_party",
      "dm/tools"
     ],
-    "last_commit": "2026-12-30T16:07:50Z",
+    "last_commit": "2026-12-30T21:56:54Z",
     "subjects": [
+     "Document Mali affinity and rejected barrier experiments",
+     "Keep handheld fullscreen UI within its minimum 1280-wide layout",
+     "Allow libc++ shared library names in imported Vulkan drivers",
      "Add saved dock/handheld choice and controller main-menu app exit",
      "Enable Android trace markers and bounded swapchain buffer probe",
      "Allow bounded one-shot CPU profiling from private Android request",
      "Record unsuccessful occlusion-cost A/B diagnostic on Mali-G57",
-     "Document no measurable gain from no-load A/B on Mali-G57",
-     "Record short cave combat validation after report batching",
-     "Record on-device A/B improvement from deferred host reports",
-     "Defer host-clock reports until GPU slot completion on timestamp-less queues"
+     "Document no measurable gain from no-load A/B on Mali-G57"
     ]
    }
   ]
