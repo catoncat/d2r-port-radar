@@ -1964,20 +1964,20 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-31T14:40:11Z",
+  "pushed_at": "2026-12-31T23:35:13Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-31T14:40:10Z",
+    "last_commit": "2026-12-31T23:35:12Z",
     "subjects": [
      "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（244 个项目）",
+     "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（243 个项目）",
-     "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）"
     ]
    }
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-31T06:41:00Z",
+  "pushed_at": "2026-12-31T17:18:47Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-31T06:40:59Z",
+    "last_commit": "2026-12-31T17:18:45Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4229,21 +4229,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-31T14:41:36Z",
+  "pushed_at": "2026-12-31T21:49:22Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-31T13:48:14Z",
+    "last_commit": "2026-12-31T21:29:42Z",
     "subjects": [
+     "fix(totk): a mod's model that asks for a missing shader or texture no longer ends the game",
+     "fix(botw): an aimed rune lets go of an object that is destroyed",
+     "fix(totk): a mod's emptied model no longer ends the game",
      "fix(build): a build ends with its job, and a partly filled pipeline archive is kept",
      "fix(build): what the packaging reports of the site asked for",
      "fix(eow): Echoes of Wisdom compiles again",
      "fix(gfx): a geometry shader no longer ends Mario Party and four more games",
-     "fix(mods): one mod's resource size table no longer gives a file less memory than the game does",
-     "fix(gfx): edge smoothing holds the scene's depth to the end of the frame",
-     "fix(pla): key 5 switches the 60 fps track by data, not by writing read-only code",
-     "test(bw2): the save thumbnail test goes with the reference-counted copies (after PRs #2725 and #2731)"
+     "fix(mods): one mod's resource size table no longer gives a file less memory than the game does"
     ]
    }
   ]
@@ -11385,21 +11385,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-31T16:56:24Z",
+  "pushed_at": "2026-12-31T18:22:07Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-31T16:56:24Z",
+    "last_commit": "2026-12-31T17:39:50Z",
     "subjects": [
+     "Merge pull request #1013 from TechnoOerba/pr/setup-missing-files",
+     "Merge pull request #1012 from TechnoOerba/pr/withdrawn-update",
+     "Changelog for #1013",
+     "Changelog for #1012",
+     "The long-path test runs on Linux too",
+     "Merge master into pr/setup-missing-files",
      "Merge pull request #1011 from TechnoOerba/pr/setup-wrong-nup-launcher-log",
-     "Changelog for #1011",
-     "Merge pull request #983 from TechnoOerba/pr/library-mixed",
-     "Merge pull request #987 from Eaise/patch-1",
-     "Merge master with #976 into pr/library-mixed",
-     "Merge pull request #976 from TechnoOerba/pr/library-wasm",
-     "Merge pull request #968 from TechnoOerba/pr/uw-skell-box",
-     "Merge pull request #918 from ShannoonRuaaa/codex/fontconfig"
+     "Changelog for #1011"
     ]
    }
   ]
@@ -12736,21 +12736,21 @@
   ]
  },
  "simipoB/Arceus-Native-Android": {
-  "pushed_at": "2026-12-30T23:23:56Z",
+  "pushed_at": "2026-12-31T18:20:29Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-30T23:21:52Z",
+    "last_commit": "2026-12-31T18:16:33Z",
     "subjects": [
+     "Version 1.2.5: README",
+     "Legends: Arceus: Resolution 720p / 1440p moves the half and quarter size targets too",
      "Version 1.2.4, the final version: README",
      "Pipelines that crashed the driver's compiler are tried again in a plainer form before they are left out (missing faces, hands and trees, Paldea #48); the overlay names this run's driver",
      "No crash when the phone's audio gets stuck: the game's sound buffers keep moving while the device is stopped and restarted on its own thread (Paldea #50)",
      "README: 1.2.3 also moves the performance overlay",
      "The performance overlay starts past the screen's rounded corner, which hid the fps on some phones (#221)",
-     "No coloured patches on ground and rocks in the shade: their sharp outline is drawn in the sun only; 1.2.3",
-     "BUG CAPTURE button at the top right of the game: one tap records ten seconds",
-     "The issue page is open again: README and guides say so"
+     "No coloured patches on ground and rocks in the shade: their sharp outline is drawn in the sun only; 1.2.3"
     ]
    }
   ]
@@ -14173,12 +14173,12 @@
   "branches": []
  },
  "thunderfireCN/livecontainer-sources": {
-  "pushed_at": "2026-12-30T22:15:56Z",
+  "pushed_at": "2026-12-31T18:56:18Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-30T22:15:56Z",
+    "last_commit": "2026-12-31T18:56:17Z",
     "subjects": [
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
@@ -14244,21 +14244,21 @@
   "branches": []
  },
  "Link-248/asterwake": {
-  "pushed_at": "2026-12-31T15:41:18Z",
+  "pushed_at": "2026-12-31T21:38:24Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-31T15:41:16Z",
+    "last_commit": "2026-12-31T21:15:07Z",
     "subjects": [
+     "test: code mods of a game that runs as another program",
+     "fix: code mods build for every prepared game, and mods may be larger than 6 GB",
+     "refactor: the checks of a player's code mods get their own file",
+     "Merge the crash and start fixes tested as Dev 958",
      "docs: remove the source exclusion and release note from cover lookup",
      "Merge main (AGENTS.md)",
-     "docs: AGENTS.md says how games run and are checked now",
-     "docs: bring the symptom index up to date",
-     "Merge the reports that say what went wrong and where",
-     "Merge the build check for the shader conversion's C part",
-     "Merge the mesh draw fixes for the Adreno 850",
-     "Merge the shader check for games with a profile"
+     "Merge main (AGENTS.md)",
+     "fix: a Switch 2 thread's processor time is reported at the Switch 2 clock rate"
     ]
    }
   ]
@@ -14435,11 +14435,11 @@
   "branches": []
  },
  "chudczan/d2r-mobile": {
-  "pushed_at": "2026-12-31T15:31:22Z",
+  "pushed_at": "2026-12-31T20:57:30Z",
   "branches": [
    {
     "branch": "android-mali-panvk-polish",
-    "ahead": 27,
+    "ahead": 28,
     "behind": 24,
     "files": 121,
     "real_files": 119,
@@ -14452,16 +14452,16 @@
      "dm/third_party",
      "dm/tools"
     ],
-    "last_commit": "2026-12-31T15:29:55Z",
+    "last_commit": "2026-12-31T20:56:12Z",
     "subjects": [
+     "Extend quality-gated ASTC representations and report actual coverage",
      "Add opt-in quality-gated BC to ASTC texture conversion",
      "Reduce Mali inter-pass stalls with scoped fragment dependencies",
      "Add presentation FPS HUD with live custom-menu toggle on Android",
      "Fold proven full attachment clears into render-pass load operations",
      "Document measured Mali shader trials and rejected optimizations",
      "Document Mali affinity and rejected barrier experiments",
-     "Keep handheld fullscreen UI within its minimum 1280-wide layout",
-     "Allow libc++ shared library names in imported Vulkan drivers"
+     "Keep handheld fullscreen UI within its minimum 1280-wide layout"
     ]
    }
   ]
