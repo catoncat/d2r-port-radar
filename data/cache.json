@@ -1784,21 +1784,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-30T05:53:41Z",
+  "pushed_at": "2026-12-31T05:55:23Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-30T05:53:40Z",
+    "last_commit": "2026-12-31T05:55:21Z",
     "subjects": [
+     "radar 2026-12-31",
      "radar 2026-12-30",
      "radar 2026-12-29",
      "radar 2026-12-28",
      "radar 2026-12-27",
      "radar 2026-12-26",
      "radar 2026-12-25",
-     "radar 2026-12-24",
-     "radar 2026-12-23"
+     "radar 2026-12-24"
     ]
    }
   ]
@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-30T23:42:38Z",
+  "pushed_at": "2026-12-31T06:27:38Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-30T23:31:25Z",
+    "last_commit": "2026-12-31T06:27:35Z",
     "subjects": [
-     "gfx/nvn: recycle gmem_map buffers, bound inner loops, hoist 1D pool reads",
-     "gfx/nvn: fix mesh OMAP/ViewportMask, sparse TARGET_BUFFER unmap, and SHADER_CODE pool gmem admission (#4644)",
-     "game: Chants Of Sennaar 1.0.3 profile",
-     "game: Maestro 1.0.4 profile",
-     "game: AIRPORT HERO Centrair 20TH ANNIVERSARY profile (1.0.7)",
-     "tools/prewarm: import inbox seed lists",
-     "games/0100544020572000: shrink Atelier Yumia iOS VA reservation to 15 GiB",
-     "docs/games: update 41 notes that still say their prewarm list is empty (#4700)"
+     "nvn: use Metal format width for attachment byte counts (PR #4748)",
+     "games/04007D1024268000: add Yakuza Kiwami 2 Switch 2 profile",
+     "chain/xlate: turn NVN2's inline fragment shader interlock into raster order groups (PR #4741)",
+     "nvn/passdump: match mip levels, layers, and planes to Metal stores (#4746)",
+     "tools/tbdr: distinguish render passes and copy reads in pass dumps (#4739)",
+     "tools/engine_patches: keep KTGL heap headroom during KIDS read-ahead",
+     "gfx/nvn: snapshot pre-fragment depth self-feedback and cache trst prescans",
+     "chain: keep the sparse storage helpers out of line past 400 calls (#4740)"
     ]
    }
   ]
@@ -1964,18 +1964,18 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-30T19:29:31Z",
+  "pushed_at": "2026-12-31T06:16:53Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-30T19:29:30Z",
+    "last_commit": "2026-12-31T06:16:52Z",
     "subjects": [
      "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（244 个项目）",
+     "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（243 个项目）",
-     "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）"
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-30T17:06:46Z",
+  "pushed_at": "2026-12-30T23:43:29Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-30T17:06:44Z",
+    "last_commit": "2026-12-30T23:43:27Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -9585,21 +9585,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-30T21:38:06Z",
+  "pushed_at": "2026-12-31T06:38:45Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-30T18:03:27Z",
+    "last_commit": "2026-12-31T06:38:37Z",
     "subjects": [
+     "Merge pull request #2064 from LNPANDY/sync/upstream-678b7ebe1fb7",
+     "docs: relink upstream pin references to 678b7ebe1fb7",
+     "Sync upstream engine to 678b7ebe1fb7 and update v1.5.9 notes",
      "Merge pull request #2060 from LNPANDY/release/v1.5.9",
      "Bump version to 1.5.9 and add v1.5.9 release notes",
      "Merge pull request #2059 from LNPANDY/sync/upstream-94bb0371e364",
      "patches(0041,0054): fix t_serial_owner closing brace and t_shmap_warm owner restore",
-     "ci(host-tests): skip tmp-* shard mkdir commands in run_host_tests_ci",
-     "patches(0041): fix teardown, haptics, output stream, and svc watcher tests",
-     "Sync upstream engine to 94bb0371e364",
-     "Merge pull request #2053 from LNPANDY/fix/ios-signing-expiry-false-positive"
+     "ci(host-tests): skip tmp-* shard mkdir commands in run_host_tests_ci"
     ]
    }
   ]
@@ -10632,21 +10632,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-30T20:21:35Z",
+  "pushed_at": "2026-12-31T02:30:32Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-30T12:56:33Z",
+    "last_commit": "2026-12-31T02:30:31Z",
     "subjects": [
-     "Merge pull request #890 from mamcjr/fix/cheats-page",
-     "Cheats: the page shows on every game version, and another version's file is not imported",
-     "Merge pull request #888 from mamcjr/feat/settings-export",
-     "Settings and touch layout: export, import and undo",
-     "Merge pull request #885 from mamcjr/rel/0.9.5",
-     "Merge pull request #884 from mamcjr/merge/brlfc-10",
-     "0.9.5-beta: version bump and READMEs",
-     "Merge pull request #849 from brLFC"
+     "Merge pull request #896 from mamcjr/fix/cheat-register-form",
+     "Cheats: a code write through a register that is always 0 counts as one",
+     "Merge pull request #895 from mamcjr/rel/0.9.6",
+     "0.9.6-beta: version bump and READMEs",
+     "Merge pull request #894 from mamcjr/fix/missing-translations",
+     "Menus: the texts that were only in English, in every language (#892)",
+     "Menus: Russian, Japanese, Korean and Chinese letters as large as the Latin ones (#892)",
+     "Menus: the missing Italian texts"
     ]
    }
   ]
@@ -11385,21 +11385,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-30T23:34:37Z",
+  "pushed_at": "2026-12-31T06:17:26Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-30T23:34:36Z",
+    "last_commit": "2026-12-31T06:17:25Z",
     "subjects": [
+     "Merge pull request #1005 from TechnoOerba/pr/credits-030",
+     "Merge pull request #1004 from TechnoOerba/pr/feats-works-with",
+     "Changelog: #1005",
+     "Changelog: #1004",
+     "Credits: what everyone built in 0.3.0, the contributors by commits",
+     "Mod pages: Feats lists Kill Chain under Works With again",
      "Merge pull request #1003 from TechnoOerba/pr/update-window-fixes",
-     "Merge pull request #1002 from TechnoOerba/pr/candidate-notes",
-     "Changelog: #1003",
-     "Changelog: #1002",
-     "Bring the cursor back on Enter after a mouse click in the update windows",
-     "Say how to gather a release candidate's notes",
-     "Keep the version off its label in the update windows, and let Enter press at once",
-     "Ship a release candidate's What's new notes in its package"
+     "Merge pull request #1002 from TechnoOerba/pr/candidate-notes"
     ]
    }
   ]
@@ -14244,21 +14244,21 @@
   "branches": []
  },
  "Link-248/asterwake": {
-  "pushed_at": "2026-12-30T22:09:56Z",
+  "pushed_at": "2026-12-31T04:18:05Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-30T22:09:15Z",
+    "last_commit": "2026-12-31T04:16:56Z",
     "subjects": [
-     "test: the sparse buffer test's pool starts at a page, as real pools do",
-     "fix: a page of tracked memory counts as written before it becomes writable",
-     "fix: a sound output that cannot be stopped is closed, so it no longer reads the queue beside the silent sink",
-     "docs: comments and references say what the code is now",
-     "fix: press and hold works on Home's large card and on the buttons under Getting ready",
-     "test: a buffer's address may share its cache slot with another buffer's",
-     "test: the capture tests find nvn_capture.c in runtime/gpu",
-     "docs: runtime/gpu says what it is now"
+     "check: recorded sizes and exceptions only go down, and GitHub compares them with main",
+     "docs: record the shared-out end of the shader search and its times",
+     "perf: share the shader search's last files between the workers",
+     "fix: use timing plan rates for saved and live frame limits",
+     "fix: keep live cap changes on the active frame limiter",
+     "refactor: the input recorder stands in a file of its own",
+     "docs: the carried-over fixes stand once in the reference",
+     "fix: resume game audio after a call blocks a focus request"
     ]
    }
   ]
