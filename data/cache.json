@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-31T06:27:38Z",
+  "pushed_at": "2026-12-31T15:58:05Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-31T06:27:35Z",
+    "last_commit": "2026-12-31T15:43:58Z",
     "subjects": [
-     "nvn: use Metal format width for attachment byte counts (PR #4748)",
-     "games/04007D1024268000: add Yakuza Kiwami 2 Switch 2 profile",
-     "chain/xlate: turn NVN2's inline fragment shader interlock into raster order groups (PR #4741)",
-     "nvn/passdump: match mip levels, layers, and planes to Metal stores (#4746)",
-     "tools/tbdr: distinguish render passes and copy reads in pass dumps (#4739)",
-     "tools/engine_patches: keep KTGL heap headroom during KIDS read-ahead",
-     "gfx/nvn: snapshot pre-fragment depth self-feedback and cache trst prescans",
-     "chain: keep the sparse storage helpers out of line past 400 calls (#4740)"
+     "gfx/nvn: prepare tooling and residency diagnostics for nvn_mtl.m split",
+     "games/040041601D83A000: add Drag x Drive Switch 2 profile",
+     "gfx/nvn: offload MetalFX DLSS commit and speed up NVN2 arg/prescan paths",
+     "game: Skul: The Hero Slayer profile and Mac verification",
+     "game: RAIDEN FIGHTERS REMIX COLLECTION profile and Mac verification",
+     "gfx/nvn: release pool buffers after their last fence (#4764)",
+     "games/0400322024480000: add Virtua Fighter 5 R.E.V.O. World Stage Switch 2 profile",
+     "opengl: add indexed draw-buffer blend and program binary (PR #4749)"
     ]
    }
   ]
@@ -1964,19 +1964,19 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-31T06:16:53Z",
+  "pushed_at": "2026-12-31T14:40:11Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-31T06:16:52Z",
+    "last_commit": "2026-12-31T14:40:10Z",
     "subjects": [
      "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（244 个项目）",
+     "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（243 个项目）",
-     "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）",
      "chore: 自动同步 Star 地图（242 个项目）"
     ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-30T23:43:29Z",
+  "pushed_at": "2026-12-31T06:41:00Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-30T23:43:27Z",
+    "last_commit": "2026-12-31T06:40:59Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4229,21 +4229,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-30T10:10:07Z",
+  "pushed_at": "2026-12-31T14:41:36Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-30T09:03:35Z",
+    "last_commit": "2026-12-31T13:48:14Z",
     "subjects": [
-     "test(bw2): the save thumbnail test goes with the reference-counted copies (after PRs #2725 and #2731)",
-     "fix(cp77): builds again with games/totk's totk_nvn_ext.c (after PR #2725)",
-     "Merge pull request #2726 from 1395490241lhj-code: feat(tk2): optional plain copy instead of the game's sharpening draw at native 4K (off by default)",
-     "Merge pull request #2729 from NicolasV15: feat(botw2): add built-in invincible, infinite stamina, and infinite arrows cheats",
-     "Merge pull request #2727 from NicolasV15: fix(botw2): enable transition hold (#2138), dirty split, memory saver, pt-BR, runtime PCHTXT, and bw2.bin",
-     "Merge pull request #2731 from NicolasV15: fix(botw2): fix 2nd+ manual save black caption thumbnail and hold 30 fps during pre-rendered movies",
-     "Merge pull request #2725 from NicolasV15: fix(nvn): eliminate recording-handle boot crash and shard live copy index",
-     "fix(bw2): Breath of the Wild NS2 replays on the game's thread again by default (after PR #2704)"
+     "fix(build): a build ends with its job, and a partly filled pipeline archive is kept",
+     "fix(build): what the packaging reports of the site asked for",
+     "fix(eow): Echoes of Wisdom compiles again",
+     "fix(gfx): a geometry shader no longer ends Mario Party and four more games",
+     "fix(mods): one mod's resource size table no longer gives a file less memory than the game does",
+     "fix(gfx): edge smoothing holds the scene's depth to the end of the frame",
+     "fix(pla): key 5 switches the 60 fps track by data, not by writing read-only code",
+     "test(bw2): the save thumbnail test goes with the reference-counted copies (after PRs #2725 and #2731)"
     ]
    }
   ]
@@ -9585,21 +9585,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-31T06:38:45Z",
+  "pushed_at": "2026-12-31T17:01:21Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-31T06:38:37Z",
+    "last_commit": "2026-12-31T17:01:15Z",
     "subjects": [
+     "Merge pull request #2065 from LNPANDY/sync/upstream-28ae8bfb8f25",
+     "Sync upstream engine to 28ae8bfb8f25 and update v1.5.9 notes",
      "Merge pull request #2064 from LNPANDY/sync/upstream-678b7ebe1fb7",
      "docs: relink upstream pin references to 678b7ebe1fb7",
      "Sync upstream engine to 678b7ebe1fb7 and update v1.5.9 notes",
      "Merge pull request #2060 from LNPANDY/release/v1.5.9",
      "Bump version to 1.5.9 and add v1.5.9 release notes",
-     "Merge pull request #2059 from LNPANDY/sync/upstream-94bb0371e364",
-     "patches(0041,0054): fix t_serial_owner closing brace and t_shmap_warm owner restore",
-     "ci(host-tests): skip tmp-* shard mkdir commands in run_host_tests_ci"
+     "Merge pull request #2059 from LNPANDY/sync/upstream-94bb0371e364"
     ]
    }
   ]
@@ -10541,21 +10541,21 @@
   "branches": []
  },
  "Carter54git/Greates-Games-Decompilations-List": {
-  "pushed_at": "2026-12-30T15:56:38Z",
+  "pushed_at": "2026-12-31T13:07:59Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-30T15:56:37Z",
+    "last_commit": "2026-12-31T13:07:53Z",
     "subjects": [
+     "Update decomp catalog and latest additions for December 31",
      "Update decomp catalog and latest additions for December 30",
      "Apply community suggestions and correct decomp catalog entries",
      "Update decomp catalog and latest additions for December 29",
      "Update decomp catalog and latest additions for December 28",
      "Add December 27 projects, restore missing catalog entries and reconcile totals",
      "Update decomp catalog for December 26",
-     "Update decomp catalog and latest additions for December 25",
-     "Update decomp catalog and latest additions for December 24"
+     "Update decomp catalog and latest additions for December 25"
     ]
    }
   ]
@@ -10632,7 +10632,7 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-31T02:30:32Z",
+  "pushed_at": "2026-12-31T14:36:05Z",
   "branches": [
    {
     "branch": "main",
@@ -10848,21 +10848,21 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-30T18:16:01Z",
+  "pushed_at": "2026-12-31T10:20:40Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-25T05:55:47Z",
+    "last_commit": "2026-12-31T10:19:10Z",
     "subjects": [
-     "Add comment guard workflow to remove malware dropper comments",
-     "Version 0.5.4",
-     "Merge v0.5.4-rc2 for 0.5.4",
-     "Merge pull request #1960: Add an optional keyboard and mouse ZL toggle in Controls (ShannoonRuaaa) (#987)",
-     "Merge pull request #2034: Keep inventory icons complete when the game reuses render targets (Amrsatrio) (#368)",
-     "Merge pull request #1976: Start NGX with the game renderer instead of every Vulkan device (ShannoonRuaaa)",
-     "Merge pull request #2044: Document the automatic AMD attachment workaround and how to restore it (ShannoonRuaaa)",
-     "Version 0.5.4-rc2"
+     "Merge dev for 0.6.0",
+     "Version 0.6.0",
+     "Merge task/horse-pitch-121: fix direct mouse vertical camera on horseback for 1.2.1, 1.1.0 and 1.1.1 (#2198)",
+     "Move horse camera pitch base hook to manual branch on 1.2.1, 1.1.0 and 1.1.1 (#2198)",
+     "Merge task/rtfmt2189: Default colour render target format lists off without feedback loop layout (#2189)",
+     "Default colour render target format lists off without feedback loop layout (#2189)",
+     "Merge task/fb-half-v2: Decode half-float feedback bounds in software for x86-64-v2 (#2200)",
+     "Decode half-float feedback bounds in software for x86-64-v2 (#2200)"
     ]
    }
   ]
@@ -11385,21 +11385,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-31T06:17:26Z",
+  "pushed_at": "2026-12-31T16:56:24Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-31T06:17:25Z",
+    "last_commit": "2026-12-31T16:56:24Z",
     "subjects": [
-     "Merge pull request #1005 from TechnoOerba/pr/credits-030",
-     "Merge pull request #1004 from TechnoOerba/pr/feats-works-with",
-     "Changelog: #1005",
-     "Changelog: #1004",
-     "Credits: what everyone built in 0.3.0, the contributors by commits",
-     "Mod pages: Feats lists Kill Chain under Works With again",
-     "Merge pull request #1003 from TechnoOerba/pr/update-window-fixes",
-     "Merge pull request #1002 from TechnoOerba/pr/candidate-notes"
+     "Merge pull request #1011 from TechnoOerba/pr/setup-wrong-nup-launcher-log",
+     "Changelog for #1011",
+     "Merge pull request #983 from TechnoOerba/pr/library-mixed",
+     "Merge pull request #987 from Eaise/patch-1",
+     "Merge master with #976 into pr/library-mixed",
+     "Merge pull request #976 from TechnoOerba/pr/library-wasm",
+     "Merge pull request #968 from TechnoOerba/pr/uw-skell-box",
+     "Merge pull request #918 from ShannoonRuaaa/codex/fontconfig"
     ]
    }
   ]
@@ -13814,21 +13814,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-12-30T11:20:51Z",
+  "pushed_at": "2026-12-31T11:27:53Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-30T11:20:49Z",
+    "last_commit": "2026-12-31T11:27:51Z",
     "subjects": [
+     "chore: daily refresh 2026-12-31",
      "chore: daily refresh 2026-12-30",
      "chore: daily refresh 2026-12-29",
      "chore: daily refresh 2026-12-28",
      "chore: daily refresh 2026-12-27",
      "chore: daily refresh 2026-12-26",
      "chore: daily refresh 2026-12-25",
-     "chore: daily refresh 2026-12-24",
-     "chore: daily refresh 2026-12-23"
+     "chore: daily refresh 2026-12-24"
     ]
    }
   ]
@@ -14220,21 +14220,21 @@
   ]
  },
  "simipoB/Paldea-Native-Android": {
-  "pushed_at": "2026-12-27T07:53:27Z",
+  "pushed_at": "2026-12-31T12:59:42Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-27T07:52:57Z",
+    "last_commit": "2026-12-31T11:43:04Z",
     "subjects": [
+     "Samsung Xclipse, the new engine: the game's memory no longer imported into the driver (GPU lost on an Xclipse 940, #50), the GPU texture converter never set up, 16-bit shader maths off; as in Galar 1.2.5 and Arceus 1.2.4",
+     "Trees and fences that flash or are missing (#34, #21): the game's culling step counts in groups of 32 threads, an Adreno runs 64 or 128, now each thread counts for itself (DM_NR_LANES=0: the game's); the black sun (#48): the colour table of the final picture ends at its last layer (DM_PAL_SUN=0: the game's)",
+     "No crash when the phone's audio gets stuck: the game's sound buffers keep moving while the device is stopped and restarted on its own thread (Paldea #50)",
+     "The performance overlay starts past the screen's rounded corner, which hid the fps on some phones (Arceus #221)",
+     "Pipelines that crashed the driver's compiler are tried again in a plainer form before they are left out (missing faces, hands and trees, #48); the overlay names this run's driver",
      "BUG CAPTURE button at the top right of the game: one tap records ten seconds",
      "The issue page is open again: README and guides say so",
-     "Record a bug: ten seconds of play written into the debug report, issues open again",
-     "README: the project is discontinued",
-     "Paldea 1.1.13: local play, online play, play with friends over a VPN",
-     ".ips code patches, local play state-event fix",
-     "Mali: automatic resolution stops at 70 %; smooth copy for scaled images",
-     "Load mods' code plugins (exlaunch subsdks such as Pokémon Compass)"
+     "Record a bug: ten seconds of play written into the debug report, issues open again"
     ]
    }
   ]
@@ -14244,21 +14244,21 @@
   "branches": []
  },
  "Link-248/asterwake": {
-  "pushed_at": "2026-12-31T04:18:05Z",
+  "pushed_at": "2026-12-31T15:41:18Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-31T04:16:56Z",
+    "last_commit": "2026-12-31T15:41:16Z",
     "subjects": [
-     "check: recorded sizes and exceptions only go down, and GitHub compares them with main",
-     "docs: record the shared-out end of the shader search and its times",
-     "perf: share the shader search's last files between the workers",
-     "fix: use timing plan rates for saved and live frame limits",
-     "fix: keep live cap changes on the active frame limiter",
-     "refactor: the input recorder stands in a file of its own",
-     "docs: the carried-over fixes stand once in the reference",
-     "fix: resume game audio after a call blocks a focus request"
+     "docs: remove the source exclusion and release note from cover lookup",
+     "Merge main (AGENTS.md)",
+     "docs: AGENTS.md says how games run and are checked now",
+     "docs: bring the symptom index up to date",
+     "Merge the reports that say what went wrong and where",
+     "Merge the build check for the shader conversion's C part",
+     "Merge the mesh draw fixes for the Adreno 850",
+     "Merge the shader check for games with a profile"
     ]
    }
   ]
@@ -14435,14 +14435,14 @@
   "branches": []
  },
  "chudczan/d2r-mobile": {
-  "pushed_at": "2026-12-30T21:58:09Z",
+  "pushed_at": "2026-12-31T15:31:22Z",
   "branches": [
    {
     "branch": "android-mali-panvk-polish",
-    "ahead": 22,
+    "ahead": 27,
     "behind": 24,
-    "files": 91,
-    "real_files": 89,
+    "files": 121,
+    "real_files": 119,
     "dirs": [
      "dm/android",
      "dm/gfx",
@@ -14452,16 +14452,16 @@
      "dm/third_party",
      "dm/tools"
     ],
-    "last_commit": "2026-12-30T21:56:54Z",
+    "last_commit": "2026-12-31T15:29:55Z",
     "subjects": [
+     "Add opt-in quality-gated BC to ASTC texture conversion",
+     "Reduce Mali inter-pass stalls with scoped fragment dependencies",
+     "Add presentation FPS HUD with live custom-menu toggle on Android",
+     "Fold proven full attachment clears into render-pass load operations",
+     "Document measured Mali shader trials and rejected optimizations",
      "Document Mali affinity and rejected barrier experiments",
      "Keep handheld fullscreen UI within its minimum 1280-wide layout",
-     "Allow libc++ shared library names in imported Vulkan drivers",
-     "Add saved dock/handheld choice and controller main-menu app exit",
-     "Enable Android trace markers and bounded swapchain buffer probe",
-     "Allow bounded one-shot CPU profiling from private Android request",
-     "Record unsuccessful occlusion-cost A/B diagnostic on Mali-G57",
-     "Document no measurable gain from no-load A/B on Mali-G57"
+     "Allow libc++ shared library names in imported Vulkan drivers"
     ]
    }
   ]
@@ -14487,8 +14487,32 @@
   ]
  },
  "Gummyhihi/d2r-mobile-mod": {
-  "pushed_at": "2026-12-30T16:02:02Z",
-  "branches": []
+  "pushed_at": "2026-12-31T16:37:10Z",
+  "branches": [
+   {
+    "branch": "mod-v239",
+    "ahead": 7,
+    "behind": 24,
+    "files": 10,
+    "real_files": 10,
+    "dirs": [
+     "dm/gfx",
+     "dm/host",
+     "dm/i18n",
+     "dm/ios"
+    ],
+    "last_commit": "2026-12-31T16:37:09Z",
+    "subjects": [
+     "Add files via upload",
+     "Add files via upload",
+     "Add files via upload",
+     "Add files via upload",
+     "Add files via upload",
+     "wings phase1",
+     "dmsh_build: tolerate FileExistsError when creating cache dirs on network shares (S2Arm #2665)"
+    ]
+   }
+  ]
  },
  "ahviplc/d2r-mobile": {
   "pushed_at": "2026-12-30T08:58:23Z",
