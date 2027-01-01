@@ -1784,21 +1784,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2026-12-31T05:55:23Z",
+  "pushed_at": "2027-01-01T06:20:31Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-31T05:55:21Z",
+    "last_commit": "2027-01-01T06:20:30Z",
     "subjects": [
+     "radar 2027-01-01",
      "radar 2026-12-31",
      "radar 2026-12-30",
      "radar 2026-12-29",
      "radar 2026-12-28",
      "radar 2026-12-27",
      "radar 2026-12-26",
-     "radar 2026-12-25",
-     "radar 2026-12-24"
+     "radar 2026-12-25"
     ]
    }
   ]
@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2026-12-31T15:58:05Z",
+  "pushed_at": "2027-01-01T06:24:59Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-31T15:43:58Z",
+    "last_commit": "2027-01-01T06:12:06Z",
     "subjects": [
-     "gfx/nvn: prepare tooling and residency diagnostics for nvn_mtl.m split",
-     "games/040041601D83A000: add Drag x Drive Switch 2 profile",
-     "gfx/nvn: offload MetalFX DLSS commit and speed up NVN2 arg/prescan paths",
-     "game: Skul: The Hero Slayer profile and Mac verification",
-     "game: RAIDEN FIGHTERS REMIX COLLECTION profile and Mac verification",
-     "gfx/nvn: release pool buffers after their last fence (#4764)",
-     "games/0400322024480000: add Virtua Fighter 5 R.E.V.O. World Stage Switch 2 profile",
-     "opengl: add indexed draw-buffer blend and program binary (PR #4749)"
+     "gfx/nvn: extract Layer 2 texture storage, sparse, and staging into nvn_tex_mtl.{h,m}",
+     "gfx/nvn: extract Layer 2 shader loading, maps, and specialization into nvn_shader.m",
+     "gfx/nvn: extract Layer 1 memory pools, snapshots, write history, and arenas into nvn_mem.m",
+     "gfx/nvn: decouple nvn_owner reverse hooks and move deferred release to Layer 1",
+     "gfx/nvn: extract Layer 0 Metal device and residency module (nvn_device)",
+     "gfx/nvn: extract pipeline archive file validator into nvn_arch_file.m",
+     "host/gfx: back off empty message-queue polls, hoist across OP_RENDER_COND, and allow branch-invariant pos_expr early returns",
+     "gfx/nvn: prepare tooling and residency diagnostics for nvn_mtl.m split"
     ]
    }
   ]
@@ -1964,12 +1964,12 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2026-12-31T23:35:13Z",
+  "pushed_at": "2027-01-01T06:50:33Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-31T23:35:12Z",
+    "last_commit": "2027-01-01T06:50:32Z",
     "subjects": [
      "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（244 个项目）",
@@ -1977,8 +1977,8 @@
      "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（244 个项目）",
-     "chore: 自动同步 Star 地图（243 个项目）",
-     "chore: 自动同步 Star 地图（242 个项目）"
+     "chore: 自动同步 Star 地图（244 个项目）",
+     "chore: 自动同步 Star 地图（243 个项目）"
     ]
    }
   ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-31T17:18:47Z",
+  "pushed_at": "2026-12-31T23:42:32Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-31T17:18:45Z",
+    "last_commit": "2026-12-31T23:42:31Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -9585,7 +9585,7 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2026-12-31T17:01:21Z",
+  "pushed_at": "2027-01-01T06:24:14Z",
   "branches": [
    {
     "branch": "main",
@@ -11914,21 +11914,21 @@
   ]
  },
  "simipoB/Galar-Native-Android": {
-  "pushed_at": "2026-12-30T23:23:20Z",
+  "pushed_at": "2027-01-01T04:38:30Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-30T23:21:52Z",
+    "last_commit": "2027-01-01T04:38:26Z",
     "subjects": [
-     "Version 1.2.5, the final version: README",
-     "Pipelines that crashed the driver's compiler are tried again in a plainer form before they are left out (missing faces, hands and trees, Paldea #48); the overlay names this run's driver",
-     "No crash when the phone's audio gets stuck: the game's sound buffers keep moving while the device is stopped and restarted on its own thread (Paldea #50)",
-     "The performance overlay starts past the screen's rounded corner, which hid the fps on some phones (Arceus #221)",
-     "Version 1.2.4: README",
-     "Sword / Shield: the game's own 30 in the stadiums you walk in, so the crowd no longer jumps (#475)",
-     "Version 1.2.3: README",
-     "720p draws the 3D at 720 lines instead of shrinking only the window; Xclipse: 16-bit shader maths and the GPU texture converter off (#473)"
+     "Room server on Cloudflare: close silent connections sooner, don't count closing ones",
+     "The project is finished: a debug report is only saved on the phone, the issue form is gone",
+     "Version 1.2.6: README",
+     "Play together: rooms with one tap, a steadier connection, and packets from other players checked",
+     "The fixes made for Paldea Native since 1.2.5: 60 fps, automatic resolution, memory, Xclipse, PowerVR and Mali",
+     "Freed memory pools no longer stop the drawing until the GPU is idle (DM_NR_POOL_LATE=0: waits); the automatic resolution no longer takes slowed-down clocks for a slow GPU: heat takes it to 80 % at most, and the picture comes back",
+     "A screen slower than the game no longer slows the game: it keeps its own speed, and a frame without a free image is not shown",
+     "Stores left out only for images nothing has ever read: depth or fog from older frames no longer shows"
     ]
    }
   ]
@@ -12736,21 +12736,21 @@
   ]
  },
  "simipoB/Arceus-Native-Android": {
-  "pushed_at": "2026-12-31T18:20:29Z",
+  "pushed_at": "2027-01-01T04:38:33Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-31T18:16:33Z",
+    "last_commit": "2027-01-01T04:38:30Z",
     "subjects": [
-     "Version 1.2.5: README",
-     "Legends: Arceus: Resolution 720p / 1440p moves the half and quarter size targets too",
-     "Version 1.2.4, the final version: README",
-     "Pipelines that crashed the driver's compiler are tried again in a plainer form before they are left out (missing faces, hands and trees, Paldea #48); the overlay names this run's driver",
-     "No crash when the phone's audio gets stuck: the game's sound buffers keep moving while the device is stopped and restarted on its own thread (Paldea #50)",
-     "README: 1.2.3 also moves the performance overlay",
-     "The performance overlay starts past the screen's rounded corner, which hid the fps on some phones (#221)",
-     "No coloured patches on ground and rocks in the shade: their sharp outline is drawn in the sun only; 1.2.3"
+     "Room server on Cloudflare: close silent connections sooner, don't count closing ones",
+     "The project is finished: a debug report is only saved on the phone, the issue form is gone",
+     "Version 1.2.6: README",
+     "Play together: rooms with one tap, a steadier connection, and packets from other players checked",
+     "The fixes made for Paldea Native since 1.2.5: 60 fps, automatic resolution, memory, Xclipse, PowerVR and Mali",
+     "A screen slower than the game no longer slows the game: it keeps its own speed, and a frame without a free image is not shown",
+     "Freed memory pools no longer stop the drawing until the GPU is idle: their pages go back at once, the GPU memory once the GPU is done with it (DM_NR_POOL_LATE=0: waits)",
+     "Stores the older rule would still leave out are counted in the log, by image; what is stored is unchanged"
     ]
    }
   ]
@@ -14173,14 +14173,14 @@
   "branches": []
  },
  "thunderfireCN/livecontainer-sources": {
-  "pushed_at": "2026-12-31T18:56:18Z",
+  "pushed_at": "2027-01-01T01:08:16Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-31T18:56:17Z",
+    "last_commit": "2027-01-01T01:08:15Z",
     "subjects": [
-     "chore: update sources from upstream releases",
+     "cron 加 UTC 31 日消除跨月漏排（2027-01-01 Lyn 定）",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
      "chore: update sources from upstream releases",
@@ -14220,21 +14220,21 @@
   ]
  },
  "simipoB/Paldea-Native-Android": {
-  "pushed_at": "2026-12-31T12:59:42Z",
+  "pushed_at": "2027-01-01T04:38:39Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-31T11:43:04Z",
+    "last_commit": "2027-01-01T04:38:36Z",
     "subjects": [
-     "Samsung Xclipse, the new engine: the game's memory no longer imported into the driver (GPU lost on an Xclipse 940, #50), the GPU texture converter never set up, 16-bit shader maths off; as in Galar 1.2.5 and Arceus 1.2.4",
-     "Trees and fences that flash or are missing (#34, #21): the game's culling step counts in groups of 32 threads, an Adreno runs 64 or 128, now each thread counts for itself (DM_NR_LANES=0: the game's); the black sun (#48): the colour table of the final picture ends at its last layer (DM_PAL_SUN=0: the game's)",
-     "No crash when the phone's audio gets stuck: the game's sound buffers keep moving while the device is stopped and restarted on its own thread (Paldea #50)",
-     "The performance overlay starts past the screen's rounded corner, which hid the fps on some phones (Arceus #221)",
-     "Pipelines that crashed the driver's compiler are tried again in a plainer form before they are left out (missing faces, hands and trees, #48); the overlay names this run's driver",
-     "BUG CAPTURE button at the top right of the game: one tap records ten seconds",
-     "The issue page is open again: README and guides say so",
-     "Record a bug: ten seconds of play written into the debug report, issues open again"
+     "Room server on Cloudflare: close silent connections sooner, don't count closing ones",
+     "The project is finished: a debug report is only saved on the phone, the issue form is gone",
+     "Test: the simulated phones' check of the game's port knows Legends Z-A too",
+     "Version 1.1.19: README",
+     "Play together: rooms with one tap, a steadier connection, and packets from other players checked",
+     "Play with friends over a room server: the log line for a server that does not answer reads no unset bytes",
+     "Test: a simulated phone leaves no folder of shaders in /tmp (10 MB a run)",
+     "60 fps comes back after a hitch, a loading screen or a heavy scene; fixes to the changes before"
     ]
    }
   ]
@@ -14244,21 +14244,21 @@
   "branches": []
  },
  "Link-248/asterwake": {
-  "pushed_at": "2026-12-31T21:38:24Z",
+  "pushed_at": "2027-01-01T06:09:54Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-31T21:15:07Z",
+    "last_commit": "2027-01-01T06:09:51Z",
     "subjects": [
-     "test: code mods of a game that runs as another program",
-     "fix: code mods build for every prepared game, and mods may be larger than 6 GB",
-     "refactor: the checks of a player's code mods get their own file",
-     "Merge the crash and start fixes tested as Dev 958",
-     "docs: remove the source exclusion and release note from cover lookup",
-     "Merge main (AGENTS.md)",
-     "Merge main (AGENTS.md)",
-     "fix: a Switch 2 thread's processor time is reported at the Switch 2 clock rate"
+     "test: the converter's test finds its sources again",
+     "fix: a .nup whose table of contents is not right after its header converts to NX and back",
+     "fix: a .nup whose table of contents is not right after its header opens",
+     "docs: how a log shows that the driver stopped clearing twice",
+     "Merge main",
+     "fix: PRAGMATA's graphics faults are as rare as before the driver change for Mario Kart",
+     "ci: a GitHub Action makes the code map and publishes it",
+     "feat: the code map tells tests that failed from jobs that could not run"
     ]
    }
   ]
