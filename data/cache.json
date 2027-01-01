@@ -1964,12 +1964,12 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2027-01-01T06:50:33Z",
+  "pushed_at": "2027-01-01T19:50:29Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2027-01-01T06:50:32Z",
+    "last_commit": "2027-01-01T19:50:28Z",
     "subjects": [
      "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（244 个项目）",
@@ -1978,7 +1978,7 @@
      "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（244 个项目）",
-     "chore: 自动同步 Star 地图（243 个项目）"
+     "chore: 自动同步 Star 地图（244 个项目）"
     ]
    }
   ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2027-01-01T07:08:29Z",
+  "pushed_at": "2027-01-01T17:33:30Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2027-01-01T07:08:28Z",
+    "last_commit": "2027-01-01T17:33:29Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -9585,21 +9585,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2027-01-01T06:24:14Z",
+  "pushed_at": "2027-01-01T18:10:52Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-31T17:01:15Z",
+    "last_commit": "2027-01-01T18:10:16Z",
     "subjects": [
+     "Merge pull request #2069 from LNPANDY/fix/v159-release-fixes",
+     "v1.5.9: fix cheat page overlap (#2066), APFS profile pruning (#2067), GPU pool retire backport, and release notes",
      "Merge pull request #2065 from LNPANDY/sync/upstream-28ae8bfb8f25",
      "Sync upstream engine to 28ae8bfb8f25 and update v1.5.9 notes",
      "Merge pull request #2064 from LNPANDY/sync/upstream-678b7ebe1fb7",
      "docs: relink upstream pin references to 678b7ebe1fb7",
      "Sync upstream engine to 678b7ebe1fb7 and update v1.5.9 notes",
-     "Merge pull request #2060 from LNPANDY/release/v1.5.9",
-     "Bump version to 1.5.9 and add v1.5.9 release notes",
-     "Merge pull request #2059 from LNPANDY/sync/upstream-94bb0371e364"
+     "Merge pull request #2060 from LNPANDY/release/v1.5.9"
     ]
    }
   ]
@@ -11385,21 +11385,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2027-01-01T17:22:48Z",
+  "pushed_at": "2027-01-01T22:14:26Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2027-01-01T17:22:48Z",
+    "last_commit": "2027-01-01T22:14:26Z",
     "subjects": [
-     "Merge pull request #925 from TechnoOerba/pr/mod-decisions",
-     "Merge pull request #1017 from TechnoOerba/pr/saved-value-names",
-     "Merge pull request #1014 from TechnoOerba/pr/library-game-files",
-     "Merge pull request #1024 from TechnoOerba/pr/coop-empty-batch",
-     "Merge pull request #1023 from TechnoOerba/pr/update-check-each-start",
-     "Changelog for #1024",
-     "Changelog: updates are checked at every start",
-     "Check for updates at every start instead of once a day"
+     "Merge pull request #1015 from TechnoOerba/pr/library-live-features",
+     "Merge pull request #1035 from TechnoOerba/pr/mod-page-button-icons",
+     "Merge pull request #1010 from TechnoOerba/pr/retrain-profile",
+     "Merge pull request #1022 from TechnoOerba/pr/coop-leave-row",
+     "Changelog for #1035",
+     "Merge pull request #1021 from TechnoOerba/pr/coop-parked-skell",
+     "Merge pull request #1019 from TechnoOerba/pr/coop-story-leader",
+     "Merge pull request #1018 from TechnoOerba/pr/coop-voices"
     ]
    }
   ]
@@ -11746,7 +11746,7 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2026-12-29T23:54:59Z",
+  "pushed_at": "2027-01-01T20:24:18Z",
   "branches": [
    {
     "branch": "main",
@@ -14244,21 +14244,21 @@
   "branches": []
  },
  "Link-248/asterwake": {
-  "pushed_at": "2027-01-01T17:17:30Z",
+  "pushed_at": "2027-01-01T19:17:36Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2027-01-01T17:16:53Z",
+    "last_commit": "2027-01-01T19:17:20Z",
     "subjects": [
-     "fix: a changed setting makes only the shader parts it changes, and the change back makes none",
-     "refactor: the lists the shader parts pass reads sit with its work list",
-     "fix: small mip chains a Switch 1 game draws and then moves with the CPU keep their picture",
-     "ci: releases take the Turnip driver the source pins",
-     "test: the rule against tests that cut code also sees indented text and helpers; 16 older ones are listed",
-     "fix: the table of lists read in place shares the pool bitmap's binding, and a list whose place is gone gives up its image",
-     "fix: lists read through the texture pool are read in place at any address, so a list made in the same frame is never zeros (with DM_VK_TBUF_DIRECT=1)",
-     "feat: buffer textures read straight from guest memory again, off by default (DM_VK_TBUF_DIRECT=1)"
+     "fix: a phone that once had an impossible mesh count no longer keeps the largest mesh buffer in every later run",
+     "fix: a game that insists on its online library starts",
+     "fix: Oodle under the flag of the format it replaced still goes to Oodle",
+     "fix: count Unreal Engine 3 packages with Oodle blocks in the survey",
+     "fix: read LZO1X blocks in Unreal Engine 3 packages during shader search",
+     "feat: the graphics preparation says what was not needed apart from what is left out, and why",
+     "fix: a game started right after a setting was switched back takes the older shader parts instead of compiling them",
+     "fix: lists are read in place with Turnip, so particles and skin in Unreal games no longer read zeros"
     ]
    }
   ]
@@ -14467,7 +14467,7 @@
   ]
  },
  "hooxielooxie/Rekarina": {
-  "pushed_at": "2026-12-31T17:03:39Z",
+  "pushed_at": "2027-01-01T23:35:51Z",
   "branches": [
    {
     "branch": "main",
@@ -14534,11 +14534,11 @@
   "branches": []
  },
  "Dooode/d2r-mobile": {
-  "pushed_at": "2027-01-01T17:15:07Z",
+  "pushed_at": "2027-01-01T21:00:18Z",
   "branches": [
    {
     "branch": "android/release-2.4.0",
-    "ahead": 180,
+    "ahead": 181,
     "behind": 0,
     "files": 300,
     "real_files": 263,
@@ -14554,16 +14554,16 @@
      "dm/host",
      "dm/i18n"
     ],
-    "last_commit": "2027-01-01T13:36:42Z",
+    "last_commit": "2027-01-01T20:17:29Z",
     "subjects": [
+     "The test of lost sound no longer depends on the clock",
      "The app updates itself; export and import work on Android 12",
      "Merge branch 'android/combined' into android/release-2.4.0",
      "Building the game files works on the Thor Max: 7 minutes, every file identical",
      "The release app compiles without the test commands; setup guide names the first buttons",
      "Update screens, version 2: the player opens the app again when the restart isn't allowed",
      "Merge branch 'android/combined' into android/release-2.4.0",
-     "First release, 2.4.0: pages, application ID, licences, signing",
-     "Updating from inside the app: tried on the Odin 3 Max"
+     "First release, 2.4.0: pages, application ID, licences, signing"
     ]
    }
   ]
