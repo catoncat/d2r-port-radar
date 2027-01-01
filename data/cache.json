@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2027-01-01T06:24:59Z",
+  "pushed_at": "2027-01-01T16:31:29Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2027-01-01T06:12:06Z",
+    "last_commit": "2027-01-01T15:57:55Z",
     "subjects": [
-     "gfx/nvn: extract Layer 2 texture storage, sparse, and staging into nvn_tex_mtl.{h,m}",
-     "gfx/nvn: extract Layer 2 shader loading, maps, and specialization into nvn_shader.m",
-     "gfx/nvn: extract Layer 1 memory pools, snapshots, write history, and arenas into nvn_mem.m",
-     "gfx/nvn: decouple nvn_owner reverse hooks and move deferred release to Layer 1",
-     "gfx/nvn: extract Layer 0 Metal device and residency module (nvn_device)",
-     "gfx/nvn: extract pipeline archive file validator into nvn_arch_file.m",
-     "host/gfx: back off empty message-queue polls, hoist across OP_RENDER_COND, and allow branch-invariant pos_expr early returns",
-     "gfx/nvn: prepare tooling and residency diagnostics for nvn_mtl.m split"
+     "tools: create save and temp folders for Mac 60 fps launchers",
+     "host/fs: report 0 / 0 save size max when control.nacp declares no max (PR #4792)",
+     "ios/nvn: exclude pipeline archives from iOS device backups (PR #4772)",
+     "host/input: read Hekate USB gamepad mode in Nintendo HID layout (PR #4793)",
+     "rewriter/patch_nso: leave an empty back patch area out of layout and fixups.tsv",
+     "tools/regress: reject empty NVN shader splits (#4796)",
+     "ios/launcher: honor the saved account when DM_USER is empty (#4783)",
+     "nvn: finish detached row releases before pool promotion"
     ]
    }
   ]
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2026-12-31T23:42:32Z",
+  "pushed_at": "2027-01-01T07:08:29Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-31T23:42:31Z",
+    "last_commit": "2027-01-01T07:08:28Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -4229,21 +4229,21 @@
   ]
  },
  "ly05010419/MacNativeGames": {
-  "pushed_at": "2026-12-31T21:49:22Z",
+  "pushed_at": "2027-01-01T15:41:48Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-31T21:29:42Z",
+    "last_commit": "2027-01-01T15:41:38Z",
     "subjects": [
-     "fix(totk): a mod's model that asks for a missing shader or texture no longer ends the game",
-     "fix(botw): an aimed rune lets go of an object that is destroyed",
-     "fix(totk): a mod's emptied model no longer ends the game",
-     "fix(build): a build ends with its job, and a partly filled pipeline archive is kept",
-     "fix(build): what the packaging reports of the site asked for",
-     "fix(eow): Echoes of Wisdom compiles again",
-     "fix(gfx): a geometry shader no longer ends Mario Party and four more games",
-     "fix(mods): one mod's resource size table no longer gives a file less memory than the game does"
+     "chore: shader lists: 8 rows that came in while the last ones were marked",
+     "chore: shader lists: what players' Macs sent on 2026-12-31 and 2027-01-01",
+     "fix(build): what the website's build failures of 2027-01-01 showed",
+     "fix: a refused service keeps the session's place in a TIPC answer",
+     "fix(oot): a work folder's environment of an older Python is made again, with the Python that runs the build (after PR #2739)",
+     "perf(oot): the list of pipelines played on this Mac comes along to a new translation chain's cache",
+     "fix(totk): the live 16:10 layouts freeze the guest threads with threads.c only, so the game links (after PR #2736)",
+     "fix(oot): the express update writes the cheats' record of main too (after PR #2739)"
     ]
    }
   ]
@@ -11385,21 +11385,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2026-12-31T18:22:07Z",
+  "pushed_at": "2027-01-01T17:22:48Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2026-12-31T17:39:50Z",
+    "last_commit": "2027-01-01T17:22:48Z",
     "subjects": [
-     "Merge pull request #1013 from TechnoOerba/pr/setup-missing-files",
-     "Merge pull request #1012 from TechnoOerba/pr/withdrawn-update",
-     "Changelog for #1013",
-     "Changelog for #1012",
-     "The long-path test runs on Linux too",
-     "Merge master into pr/setup-missing-files",
-     "Merge pull request #1011 from TechnoOerba/pr/setup-wrong-nup-launcher-log",
-     "Changelog for #1011"
+     "Merge pull request #925 from TechnoOerba/pr/mod-decisions",
+     "Merge pull request #1017 from TechnoOerba/pr/saved-value-names",
+     "Merge pull request #1014 from TechnoOerba/pr/library-game-files",
+     "Merge pull request #1024 from TechnoOerba/pr/coop-empty-batch",
+     "Merge pull request #1023 from TechnoOerba/pr/update-check-each-start",
+     "Changelog for #1024",
+     "Changelog: updates are checked at every start",
+     "Check for updates at every start instead of once a day"
     ]
    }
   ]
@@ -13479,7 +13479,7 @@
   ]
  },
  "CyriacFR/Kalamar": {
-  "pushed_at": "2026-12-28T14:36:08Z",
+  "pushed_at": "2027-01-01T14:10:01Z",
   "branches": [
    {
     "branch": "main",
@@ -13814,21 +13814,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2026-12-31T11:27:53Z",
+  "pushed_at": "2027-01-01T11:38:44Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-31T11:27:51Z",
+    "last_commit": "2027-01-01T11:38:43Z",
     "subjects": [
+     "chore: daily refresh 2027-01-01",
      "chore: daily refresh 2026-12-31",
      "chore: daily refresh 2026-12-30",
      "chore: daily refresh 2026-12-29",
      "chore: daily refresh 2026-12-28",
      "chore: daily refresh 2026-12-27",
      "chore: daily refresh 2026-12-26",
-     "chore: daily refresh 2026-12-25",
-     "chore: daily refresh 2026-12-24"
+     "chore: daily refresh 2026-12-25"
     ]
    }
   ]
@@ -14244,21 +14244,21 @@
   "branches": []
  },
  "Link-248/asterwake": {
-  "pushed_at": "2027-01-01T06:09:54Z",
+  "pushed_at": "2027-01-01T17:17:30Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2027-01-01T06:09:51Z",
+    "last_commit": "2027-01-01T17:16:53Z",
     "subjects": [
-     "test: the converter's test finds its sources again",
-     "fix: a .nup whose table of contents is not right after its header converts to NX and back",
-     "fix: a .nup whose table of contents is not right after its header opens",
-     "docs: how a log shows that the driver stopped clearing twice",
-     "Merge main",
-     "fix: PRAGMATA's graphics faults are as rare as before the driver change for Mario Kart",
-     "ci: a GitHub Action makes the code map and publishes it",
-     "feat: the code map tells tests that failed from jobs that could not run"
+     "fix: a changed setting makes only the shader parts it changes, and the change back makes none",
+     "refactor: the lists the shader parts pass reads sit with its work list",
+     "fix: small mip chains a Switch 1 game draws and then moves with the CPU keep their picture",
+     "ci: releases take the Turnip driver the source pins",
+     "test: the rule against tests that cut code also sees indented text and helpers; 16 older ones are listed",
+     "fix: the table of lists read in place shares the pool bitmap's binding, and a list whose place is gone gives up its image",
+     "fix: lists read through the texture pool are read in place at any address, so a list made in the same frame is never zeros (with DM_VK_TBUF_DIRECT=1)",
+     "feat: buffer textures read straight from guest memory again, off by default (DM_VK_TBUF_DIRECT=1)"
     ]
    }
   ]
@@ -14467,49 +14467,64 @@
   ]
  },
  "hooxielooxie/Rekarina": {
-  "pushed_at": "2026-12-22T11:29:16Z",
+  "pushed_at": "2026-12-31T17:03:39Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-22T11:29:13Z",
+    "last_commit": "2026-12-31T17:03:30Z",
     "subjects": [
+     "Rekarina 2.0.12: the sources",
      "The project's page reads the same on GitHub and on RecompLauncher",
      "The RTX 5070 joins the numbers of real PCs",
      "Say in recomplauncher.json that the game shows its own Discord status (#22)",
      "The project's page shows the RecompLauncher badge again",
      "The project's page, documents and issue forms are written anew",
      "Rekarina 2.0.11: the sources",
-     "Rekarina 2.0.10: the sources",
-     "Rekarina 2.0.9: the sources"
+     "Rekarina 2.0.10: the sources"
     ]
    }
   ]
  },
  "Gummyhihi/d2r-mobile-mod": {
-  "pushed_at": "2026-12-31T16:37:10Z",
+  "pushed_at": "2027-01-01T16:30:26Z",
   "branches": [
    {
+    "branch": "main",
+    "ahead": 1,
+    "behind": 0,
+    "files": 1,
+    "real_files": 1,
+    "dirs": [
+     "dm_wings.c"
+    ],
+    "last_commit": "2027-01-01T13:09:47Z",
+    "subjects": [
+     "Add files via upload"
+    ]
+   },
+   {
     "branch": "mod-v239",
-    "ahead": 7,
+    "ahead": 10,
     "behind": 24,
-    "files": 10,
-    "real_files": 10,
+    "files": 11,
+    "real_files": 11,
     "dirs": [
      "dm/gfx",
      "dm/host",
      "dm/i18n",
      "dm/ios"
     ],
-    "last_commit": "2026-12-31T16:37:09Z",
+    "last_commit": "2027-01-01T16:30:25Z",
     "subjects": [
      "Add files via upload",
      "Add files via upload",
      "Add files via upload",
      "Add files via upload",
      "Add files via upload",
-     "wings phase1",
-     "dmsh_build: tolerate FileExistsError when creating cache dirs on network shares (S2Arm #2665)"
+     "Add files via upload",
+     "Add files via upload",
+     "Add files via upload"
     ]
    }
   ]
@@ -14517,5 +14532,40 @@
  "ahviplc/d2r-mobile": {
   "pushed_at": "2026-12-30T08:58:23Z",
   "branches": []
+ },
+ "Dooode/d2r-mobile": {
+  "pushed_at": "2027-01-01T17:15:07Z",
+  "branches": [
+   {
+    "branch": "android/release-2.4.0",
+    "ahead": 180,
+    "behind": 0,
+    "files": 300,
+    "real_files": 263,
+    "dirs": [
+     ".claude/settings.json",
+     ".claude/skills",
+     "CLAUDE.md",
+     "CONTRIBUTING.md",
+     "REVIEW.md",
+     "dm/.gitignore",
+     "dm/android",
+     "dm/gfx",
+     "dm/host",
+     "dm/i18n"
+    ],
+    "last_commit": "2027-01-01T13:36:42Z",
+    "subjects": [
+     "The app updates itself; export and import work on Android 12",
+     "Merge branch 'android/combined' into android/release-2.4.0",
+     "Building the game files works on the Thor Max: 7 minutes, every file identical",
+     "The release app compiles without the test commands; setup guide names the first buttons",
+     "Update screens, version 2: the player opens the app again when the restart isn't allowed",
+     "Merge branch 'android/combined' into android/release-2.4.0",
+     "First release, 2.4.0: pages, application ID, licences, signing",
+     "Updating from inside the app: tried on the Odin 3 Max"
+    ]
+   }
+  ]
  }
 }
