@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2027-01-02T05:14:07Z",
+  "pushed_at": "2027-01-02T15:45:35Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2027-01-02T05:00:32Z",
+    "last_commit": "2027-01-02T15:40:10Z",
     "subjects": [
-     "games/mhwilds: port Monster Hunter Wilds and unlock 60 fps",
-     "nvn/shaders: compact fixed uniform extents in NvShader",
-     "tools/prewarm: import inbox seed lists",
-     "games/0100316025376000: add Dome Keeper profile",
-     "gfx/nvn: carve partial-vtex gmem pools, bound REACH_SPAN vtouch, and drain retired spans",
-     "chain/nvn: prune dead phi edges for gmem_map and fix csh_cs SSBO checks",
-     "nvn/queue: poll texture writes across coalesced guest submissions",
-     "gfx/nvn: end hot-edge poll registration on retirement and pool finalize"
+     "games/0400D5302788C000: port It Takes Two (Switch 2) and relax NVN2 RT init",
+     "games/040081702541E000: add DYNASTY WARRIORS 3: Complete Edition Remastered Switch 2 profile",
+     "nvn/alias: stage upcoming draw and dispatch compressed-alias writes",
+     "host/ssl,ci: report Poll Read on TLS EOF and cache NuGet in tool tests",
+     "gfx/nvn: optimize vtex seq, seen scan, sparse slot caches, fs_tri, and lazy clears",
+     "gfx/nvn: keep slice-merged layer draws together across uniform copies",
+     "host/audio: use HALOutput when DM_AUDIO_DEVICE pins a Mac output (#4801)",
+     "games/0100606026F12000: order the bound shader cache's flag (#1424)"
     ]
    }
   ]
@@ -1964,15 +1964,15 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2027-01-02T06:07:38Z",
+  "pushed_at": "2027-01-02T13:40:19Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2027-01-02T06:07:36Z",
+    "last_commit": "2027-01-02T13:40:18Z",
     "subjects": [
+     "chore: 自动同步 Star 地图（246 个项目）",
      "chore: 自动同步 Star 地图（245 个项目）",
-     "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（244 个项目）",
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2027-01-01T23:49:12Z",
+  "pushed_at": "2027-01-02T06:39:48Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2027-01-01T23:49:11Z",
+    "last_commit": "2027-01-02T06:39:47Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -9585,21 +9585,21 @@
   ]
  },
  "LNPANDY/NX2Apple": {
-  "pushed_at": "2027-01-01T18:10:52Z",
+  "pushed_at": "2027-01-02T15:56:58Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2027-01-01T18:10:16Z",
+    "last_commit": "2027-01-02T15:22:20Z",
     "subjects": [
+     "Merge pull request #2078 from LNPANDY/fix/v159-coalesce-and-notes",
+     "Merge pull request #2072 from SaltedTan/fix/2071-macnativegames-mod-controls",
+     "v1.5.9: backport coalesced submission texture write polling (1aed85e0) and update release notes",
+     "Mac: direct MacNativeGames builds to MNG Launcher for mods",
      "Merge pull request #2069 from LNPANDY/fix/v159-release-fixes",
      "v1.5.9: fix cheat page overlap (#2066), APFS profile pruning (#2067), GPU pool retire backport, and release notes",
      "Merge pull request #2065 from LNPANDY/sync/upstream-28ae8bfb8f25",
-     "Sync upstream engine to 28ae8bfb8f25 and update v1.5.9 notes",
-     "Merge pull request #2064 from LNPANDY/sync/upstream-678b7ebe1fb7",
-     "docs: relink upstream pin references to 678b7ebe1fb7",
-     "Sync upstream engine to 678b7ebe1fb7 and update v1.5.9 notes",
-     "Merge pull request #2060 from LNPANDY/release/v1.5.9"
+     "Sync upstream engine to 28ae8bfb8f25 and update v1.5.9 notes"
     ]
    }
   ]
@@ -10632,21 +10632,21 @@
   ]
  },
  "mamcjr/BOTWRecompAndroid": {
-  "pushed_at": "2026-12-31T14:36:05Z",
+  "pushed_at": "2027-01-02T15:57:22Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-31T02:30:31Z",
+    "last_commit": "2027-01-02T15:57:21Z",
     "subjects": [
+     "Merge pull request #908 from mamcjr/fix/opaque-talk-box",
+     "Simple controls stay up during a talk with the opaque message box",
+     "Merge pull request #907 from mamcjr/fix/map-close-bars",
+     "Closing the map no longer shows the world squeezed between black bars",
      "Merge pull request #896 from mamcjr/fix/cheat-register-form",
      "Cheats: a code write through a register that is always 0 counts as one",
      "Merge pull request #895 from mamcjr/rel/0.9.6",
-     "0.9.6-beta: version bump and READMEs",
-     "Merge pull request #894 from mamcjr/fix/missing-translations",
-     "Menus: the texts that were only in English, in every language (#892)",
-     "Menus: Russian, Japanese, Korean and Chinese letters as large as the Latin ones (#892)",
-     "Menus: the missing Italian texts"
+     "0.9.6-beta: version bump and READMEs"
     ]
    }
   ]
@@ -10848,7 +10848,7 @@
   "branches": []
  },
  "valentderah/totk-pc-recomp": {
-  "pushed_at": "2026-12-31T10:20:40Z",
+  "pushed_at": "2027-01-02T15:43:08Z",
   "branches": [
    {
     "branch": "main",
@@ -10992,30 +10992,30 @@
   ]
  },
  "Zhuxy/d2r-mobile": {
-  "pushed_at": "2026-12-13T05:10:25Z",
+  "pushed_at": "2027-01-02T16:02:33Z",
   "branches": [
    {
     "branch": "custom",
-    "ahead": 10,
+    "ahead": 11,
     "behind": 24,
-    "files": 30,
-    "real_files": 29,
+    "files": 35,
+    "real_files": 33,
     "dirs": [
      "dm/gfx",
      "dm/host",
      "dm/i18n",
      "dm/ios"
     ],
-    "last_commit": "2026-12-13T05:10:22Z",
+    "last_commit": "2027-01-02T10:24:08Z",
     "subjects": [
+     "Add auto_tp option, quick-tp state machine, and portal entry from server",
      "Merge upstream v2.3.9",
      "Add orb potion tap, touch_walk option, and hold-to-portal",
      "dmsh_build: tolerate FileExistsError when creating cache dirs on network shares (S2Arm #2665)",
      "Merge upstream v2.3.0",
      "Merge upstream v2.2.4",
      "Merge upstream v2.2.2",
-     "Add combined Teleport / town-portal touch button",
-     "Add optional in-game belt potion refill"
+     "Add combined Teleport / town-portal touch button"
     ]
    },
    {
@@ -11385,21 +11385,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2027-01-02T05:09:47Z",
+  "pushed_at": "2027-01-02T15:15:29Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2027-01-02T05:09:47Z",
+    "last_commit": "2027-01-02T15:15:29Z",
     "subjects": [
-     "Merge pull request #1038 from TechnoOerba/pr/state-log-limits",
-     "Merge pull request #1028 from TechnoOerba/pr/withdrawn-notices-read",
-     "Merge pull request #1030 from TechnoOerba/pr/mod-facts",
-     "Merge pull request #1020 from TechnoOerba/pr/coop-order-answers",
-     "Changelog for #1038",
-     "Merge master: both kinds of co-op voice hooks stay",
-     "Merge pull request #1015 from TechnoOerba/pr/library-live-features",
-     "Merge master into pr/mod-facts"
+     "Merge pull request #1031 from TechnoOerba/pr/squad-orders",
+     "Merge pull request #1049 from TechnoOerba/pr/art-kinds",
+     "Merge pull request #1048 from TechnoOerba/pr/bloom-steady",
+     "Merge pull request #1043 from TechnoOerba/pr/screen-swaps",
+     "Merge pull request #1037 from TechnoOerba/pr/pad-hides-cursor",
+     "Merge pull request #1033 from TechnoOerba/pr/hire-clock",
+     "Merge pull request #1029 from TechnoOerba/pr/savegen-map-typical",
+     "Merge pull request #1039 from TechnoOerba/pr/savegen-describe"
     ]
    }
   ]
@@ -12126,7 +12126,7 @@
   ]
  },
  "jeff92002/d2r-mobile": {
-  "pushed_at": "2026-11-05T17:03:16Z",
+  "pushed_at": "2027-01-02T12:21:08Z",
   "branches": []
  },
  "Desm0nt/diablo3-port": {
@@ -13814,21 +13814,21 @@
   ]
  },
  "SubmitGame/awesome-decomp-games": {
-  "pushed_at": "2027-01-01T11:38:44Z",
+  "pushed_at": "2027-01-02T10:56:11Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2027-01-01T11:38:43Z",
+    "last_commit": "2027-01-02T10:56:09Z",
     "subjects": [
+     "chore: daily refresh 2027-01-02",
      "chore: daily refresh 2027-01-01",
      "chore: daily refresh 2026-12-31",
      "chore: daily refresh 2026-12-30",
      "chore: daily refresh 2026-12-29",
      "chore: daily refresh 2026-12-28",
      "chore: daily refresh 2026-12-27",
-     "chore: daily refresh 2026-12-26",
-     "chore: daily refresh 2026-12-25"
+     "chore: daily refresh 2026-12-26"
     ]
    }
   ]
@@ -14244,21 +14244,21 @@
   "branches": []
  },
  "Link-248/asterwake": {
-  "pushed_at": "2027-01-01T19:17:36Z",
+  "pushed_at": "2027-01-02T10:18:13Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2027-01-01T19:17:20Z",
+    "last_commit": "2027-01-02T08:07:31Z",
     "subjects": [
-     "fix: a phone that once had an impossible mesh count no longer keeps the largest mesh buffer in every later run",
-     "fix: a game that insists on its online library starts",
-     "fix: Oodle under the flag of the format it replaced still goes to Oodle",
-     "fix: count Unreal Engine 3 packages with Oodle blocks in the survey",
-     "fix: read LZO1X blocks in Unreal Engine 3 packages during shader search",
-     "feat: the graphics preparation says what was not needed apart from what is left out, and why",
-     "fix: a game started right after a setting was switched back takes the older shader parts instead of compiling them",
-     "fix: lists are read in place with Turnip, so particles and skin in Unreal games no longer read zeros"
+     "fix: a window crop larger than its texture shows the part inside instead of repeated edges",
+     "fix: the texture trace shows when a binding loses its view",
+     "chore: a screenshot reports the window image size and the crop used for presentation",
+     "fix: memory releases keep the last sleep inside their shared wait budget",
+     "test: the rejected-present test leaves out the vivid colours call",
+     "feat: Joy-Con that a driver app brings in, one gamepad for each hand, are one player with motion from both",
+     "feat: a game goes back to where it was started when it stops",
+     "test: the sound feed's real-time check tries again on a busy Mac"
     ]
    }
   ]
@@ -14467,7 +14467,7 @@
   ]
  },
  "hooxielooxie/Rekarina": {
-  "pushed_at": "2027-01-01T23:35:51Z",
+  "pushed_at": "2027-01-02T16:09:05Z",
   "branches": [
    {
     "branch": "main",
@@ -14487,7 +14487,7 @@
   ]
  },
  "Gummyhihi/d2r-mobile-mod": {
-  "pushed_at": "2027-01-02T06:20:25Z",
+  "pushed_at": "2027-01-02T15:52:58Z",
   "branches": [
    {
     "branch": "main",
@@ -14505,7 +14505,7 @@
    },
    {
     "branch": "mod-v239",
-    "ahead": 15,
+    "ahead": 24,
     "behind": 24,
     "files": 30,
     "real_files": 30,
@@ -14515,7 +14515,7 @@
      "dm/i18n",
      "dm/ios"
     ],
-    "last_commit": "2027-01-02T06:20:18Z",
+    "last_commit": "2027-01-02T15:52:57Z",
     "subjects": [
      "Add files via upload",
      "Add files via upload",
@@ -14534,7 +14534,7 @@
   "branches": []
  },
  "Dooode/d2r-mobile": {
-  "pushed_at": "2027-01-01T23:58:42Z",
+  "pushed_at": "2027-01-02T13:45:36Z",
   "branches": [
    {
     "branch": "android/release-2.4.0",
@@ -14564,6 +14564,60 @@
      "Update screens, version 2: the player opens the app again when the restart isn't allowed",
      "Merge branch 'android/combined' into android/release-2.4.0",
      "First release, 2.4.0: pages, application ID, licences, signing"
+    ]
+   },
+   {
+    "branch": "main",
+    "ahead": 182,
+    "behind": 0,
+    "files": 300,
+    "real_files": 263,
+    "dirs": [
+     ".claude/settings.json",
+     ".claude/skills",
+     "CLAUDE.md",
+     "CONTRIBUTING.md",
+     "REVIEW.md",
+     "dm/.gitignore",
+     "dm/android",
+     "dm/gfx",
+     "dm/host",
+     "dm/i18n"
+    ],
+    "last_commit": "2027-01-02T10:53:10Z",
+    "subjects": [
+     "Merge pull request #1 from Dooode/android/release-2.4.0",
+     "The test of lost sound no longer depends on the clock",
+     "The app updates itself; export and import work on Android 12",
+     "Merge branch 'android/combined' into android/release-2.4.0",
+     "Building the game files works on the Thor Max: 7 minutes, every file identical",
+     "The release app compiles without the test commands; setup guide names the first buttons",
+     "Update screens, version 2: the player opens the app again when the restart isn't allowed",
+     "Merge branch 'android/combined' into android/release-2.4.0"
+    ]
+   }
+  ]
+ },
+ "klink-lab/d2r-mobile": {
+  "pushed_at": "2026-10-23T01:49:08Z",
+  "branches": []
+ },
+ "WPVATechLabs/d2r-mobile-wpva": {
+  "pushed_at": "2027-01-02T10:44:52Z",
+  "branches": [
+   {
+    "branch": "main",
+    "mirror": false,
+    "last_commit": "2027-01-02T10:44:47Z",
+    "subjects": [
+     "Add optional donation link below WPVA features",
+     "Highlight WPVA inventory, boss retry and mobile features",
+     "Document r672 provenance, gameplay assistance and release verification",
+     "Use WPVA Tech Labs launcher and identify tested r671 Android build",
+     "Align Android review snapshot with r670 and include software notices",
+     "Sync reviewed WPVA source paths",
+     "Clarify WPVA independence, game ownership and bundled tables",
+     "Keep the overview focused on the Android project"
     ]
    }
   ]
