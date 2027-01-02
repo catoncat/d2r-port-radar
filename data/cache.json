@@ -1784,21 +1784,21 @@
   ]
  },
  "craftsail/awesome-early-radar": {
-  "pushed_at": "2027-01-01T06:20:31Z",
+  "pushed_at": "2027-01-02T05:45:40Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2027-01-01T06:20:30Z",
+    "last_commit": "2027-01-02T05:45:38Z",
     "subjects": [
+     "radar 2027-01-02",
      "radar 2027-01-01",
      "radar 2026-12-31",
      "radar 2026-12-30",
      "radar 2026-12-29",
      "radar 2026-12-28",
      "radar 2026-12-27",
-     "radar 2026-12-26",
-     "radar 2026-12-25"
+     "radar 2026-12-26"
     ]
    }
   ]
@@ -1884,21 +1884,21 @@
   ]
  },
  "seedds/nxnative": {
-  "pushed_at": "2027-01-01T16:31:29Z",
+  "pushed_at": "2027-01-02T05:14:07Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2027-01-01T15:57:55Z",
+    "last_commit": "2027-01-02T05:00:32Z",
     "subjects": [
-     "tools: create save and temp folders for Mac 60 fps launchers",
-     "host/fs: report 0 / 0 save size max when control.nacp declares no max (PR #4792)",
-     "ios/nvn: exclude pipeline archives from iOS device backups (PR #4772)",
-     "host/input: read Hekate USB gamepad mode in Nintendo HID layout (PR #4793)",
-     "rewriter/patch_nso: leave an empty back patch area out of layout and fixups.tsv",
-     "tools/regress: reject empty NVN shader splits (#4796)",
-     "ios/launcher: honor the saved account when DM_USER is empty (#4783)",
-     "nvn: finish detached row releases before pool promotion"
+     "games/mhwilds: port Monster Hunter Wilds and unlock 60 fps",
+     "nvn/shaders: compact fixed uniform extents in NvShader",
+     "tools/prewarm: import inbox seed lists",
+     "games/0100316025376000: add Dome Keeper profile",
+     "gfx/nvn: carve partial-vtex gmem pools, bound REACH_SPAN vtouch, and drain retired spans",
+     "chain/nvn: prune dead phi edges for gmem_map and fix csh_cs SSBO checks",
+     "nvn/queue: poll texture writes across coalesced guest submissions",
+     "gfx/nvn: end hot-edge poll registration on retirement and pool finalize"
     ]
    }
   ]
@@ -1964,14 +1964,14 @@
   ]
  },
  "changshiyu12138/github-stars-map": {
-  "pushed_at": "2027-01-01T19:50:29Z",
+  "pushed_at": "2027-01-02T06:07:38Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2027-01-01T19:50:28Z",
+    "last_commit": "2027-01-02T06:07:36Z",
     "subjects": [
-     "chore: 自动同步 Star 地图（244 个项目）",
+     "chore: 自动同步 Star 地图（245 个项目）",
      "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（244 个项目）",
      "chore: 自动同步 Star 地图（244 个项目）",
@@ -1992,12 +1992,12 @@
   "branches": []
  },
  "catoncat/d2r-port-radar": {
-  "pushed_at": "2027-01-01T17:33:30Z",
+  "pushed_at": "2027-01-01T23:49:12Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2027-01-01T17:33:29Z",
+    "last_commit": "2027-01-01T23:49:11Z",
     "subjects": [
      "data: refresh cache",
      "data: refresh cache",
@@ -11385,21 +11385,21 @@
   ]
  },
  "jmars125/xcx-recomp": {
-  "pushed_at": "2027-01-01T22:14:26Z",
+  "pushed_at": "2027-01-02T05:09:47Z",
   "branches": [
    {
     "branch": "master",
     "mirror": false,
-    "last_commit": "2027-01-01T22:14:26Z",
+    "last_commit": "2027-01-02T05:09:47Z",
     "subjects": [
+     "Merge pull request #1038 from TechnoOerba/pr/state-log-limits",
+     "Merge pull request #1028 from TechnoOerba/pr/withdrawn-notices-read",
+     "Merge pull request #1030 from TechnoOerba/pr/mod-facts",
+     "Merge pull request #1020 from TechnoOerba/pr/coop-order-answers",
+     "Changelog for #1038",
+     "Merge master: both kinds of co-op voice hooks stay",
      "Merge pull request #1015 from TechnoOerba/pr/library-live-features",
-     "Merge pull request #1035 from TechnoOerba/pr/mod-page-button-icons",
-     "Merge pull request #1010 from TechnoOerba/pr/retrain-profile",
-     "Merge pull request #1022 from TechnoOerba/pr/coop-leave-row",
-     "Changelog for #1035",
-     "Merge pull request #1021 from TechnoOerba/pr/coop-parked-skell",
-     "Merge pull request #1019 from TechnoOerba/pr/coop-story-leader",
-     "Merge pull request #1018 from TechnoOerba/pr/coop-voices"
+     "Merge master into pr/mod-facts"
     ]
    }
   ]
@@ -11430,7 +11430,7 @@
   "branches": []
  },
  "dipperc/d2r-mobile": {
-  "pushed_at": "2026-11-01T05:20:07Z",
+  "pushed_at": "2027-01-02T01:42:36Z",
   "branches": []
  },
  "wonderwrz0606/D2R-Sam": {
@@ -11746,7 +11746,7 @@
   ]
  },
  "AksharDP/xc2-recomp": {
-  "pushed_at": "2027-01-01T20:24:18Z",
+  "pushed_at": "2027-01-02T01:45:04Z",
   "branches": [
    {
     "branch": "main",
@@ -14129,21 +14129,21 @@
   ]
  },
  "diablo2org/D2-MCP": {
-  "pushed_at": "2026-12-28T02:17:28Z",
+  "pushed_at": "2027-01-02T04:27:55Z",
   "branches": [
    {
     "branch": "main",
     "mirror": false,
-    "last_commit": "2026-12-28T02:17:26Z",
+    "last_commit": "2027-01-02T04:27:53Z",
     "subjects": [
+     "Hosted server: daily usage counts (D2MCP_USAGE=1): calls per tool, programs and roughly how many users, never queries or addresses (asked by Meanski in DM)",
      "Code sources: a copy made for other folders than the ones served now is updated when the server starts, so the toolkit's knowledge/reference/ pages reach existing copies (asked by Meanski in DM)",
      "d2rai-toolkit moves to debd3ab (16 December): 1.09d and 1.13c against D2R, save editing, charged items and more, with its full pages in knowledge/reference/. A moved pin is now fetched when the server starts, instead of leaving the source out until the next daily refresh (asked by Meanski in DM)",
      "d2hausos and d2history cover 1.10: the v1.10 branch joins the versions for search_code, read_code and compare_versions (asked by Meanski)",
      "GitHub Actions: run the tests on every pull request and push, and deploy mcp.diablo2.org after a push to main that changes the server, then check its health and tool list. Needs the Actions secret FLY_API_TOKEN (asked by Meanski)",
      "Review fixes for PRs #8 to #12 (asked by Meanski in the Phrozen Keep)",
      "Merge pull request #12 from Nugwa628: Docs: add ready-to-use d2-mcp agent skill (SKILL.md)",
-     "Merge pull request #11 from Nugwa628: Sprites: add cof_to_png composite animation renderer",
-     "Merge pull request #10 from Nugwa628: Maps: add inspect_ds1 and inspect_dt1 tool group"
+     "Merge pull request #11 from Nugwa628: Sprites: add cof_to_png composite animation renderer"
     ]
    }
   ]
@@ -14487,7 +14487,7 @@
   ]
  },
  "Gummyhihi/d2r-mobile-mod": {
-  "pushed_at": "2027-01-01T16:30:26Z",
+  "pushed_at": "2027-01-02T06:20:25Z",
   "branches": [
    {
     "branch": "main",
@@ -14505,17 +14505,17 @@
    },
    {
     "branch": "mod-v239",
-    "ahead": 10,
+    "ahead": 15,
     "behind": 24,
-    "files": 11,
-    "real_files": 11,
+    "files": 30,
+    "real_files": 30,
     "dirs": [
      "dm/gfx",
      "dm/host",
      "dm/i18n",
      "dm/ios"
     ],
-    "last_commit": "2027-01-01T16:30:25Z",
+    "last_commit": "2027-01-02T06:20:18Z",
     "subjects": [
      "Add files via upload",
      "Add files via upload",
@@ -14534,7 +14534,7 @@
   "branches": []
  },
  "Dooode/d2r-mobile": {
-  "pushed_at": "2027-01-01T21:00:18Z",
+  "pushed_at": "2027-01-01T23:58:42Z",
   "branches": [
    {
     "branch": "android/release-2.4.0",
